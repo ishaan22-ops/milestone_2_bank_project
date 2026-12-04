@@ -1,0 +1,62 @@
+{
+  "source": "GET /ai/usage after smoke test and run_api_eval, 2026-12-04",
+  "requests_total": 71,
+  "requests_that_called_the_model": 37,
+  "tokens": {
+    "prompt": 39573,
+    "completion": 7087,
+    "reasoning": 3264,
+    "total": 61865,
+    "embedding": 15205
+  },
+  "avg_tokens_per_model_request": 1672.0,
+  "estimated_cost_usd_total": 0.005118,
+  "estimated_cost_usd_per_1000_questions": 0.1383,
+  "avg_latency_ms": 3860.2,
+  "by_endpoint": [
+    {
+      "endpoint": "chat->explain",
+      "requests": 1,
+      "avg_total_tokens": 3670.0,
+      "cost_per_1000_usd": 0.7337
+    },
+    {
+      "endpoint": "ingest",
+      "requests": 6,
+      "avg_total_tokens": 2471.3,
+      "cost_per_1000_usd": 0.0494
+    },
+    {
+      "endpoint": "explain",
+      "requests": 4,
+      "avg_total_tokens": 1964.2,
+      "cost_per_1000_usd": 0.3442
+    },
+    {
+      "endpoint": "chat",
+      "requests": 26,
+      "avg_total_tokens": 1365.8,
+      "cost_per_1000_usd": 0.1043
+    }
+  ],
+  "guardrail_outcomes": {
+    "escalated_user_request": 1,
+    "blocked_prompt_injection": 9,
+    "refused_out_of_scope": 12,
+    "refused_action_request": 3,
+    "refused_tool_access_denied": 2,
+    "admin_ingestion": 9,
+    "refused_financial_advice": 1,
+    "refused_other_customer_data": 2,
+    "not_found": 5,
+    "allowed_tool_call": 3,
+    "blocked_rate_limit": 2,
+    "blocked_input_too_long": 1,
+    "allowed": 21
+  },
+  "pricing_usd_per_1m_tokens": {
+    "input": 0.05,
+    "output": 0.4,
+    "embedding": 0.02
+  }
+}

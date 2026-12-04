@@ -1,0 +1,1547 @@
+{
+  "temperature=0.0": {
+    "requested": {
+      "temperature": 0.0
+    },
+    "effective_params": {
+      "top_p": 1.0,
+      "reasoning_effort": "minimal",
+      "temperature": "model-default",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.527,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility Policy, you may be eligible if you meet the applicable criteria:\n- Salaried applicants: age 23\u201358, minimum net monthly income INR 25,000 in metro areas or INR 20,000 elsewhere, at least 2 years total work experience including 1 year with current employer; CIBIL score of 720+ (scores 700\u2013719 reviewed case by case and may be priced higher; below 700 are declined).\n- Self-employed applicants: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000, at least 3 years of business continuity; CIBIL score similarly considered.\nLoan amount ranges from INR 50,000 to INR 25,00,000; tenure 12\u201360 months; interest rate 10.75%\u201319.00% p.a. (reducing balance).\nDocuments required:\n- Salaried applicants: PAN, proof of identity and address, salary slips for last 3 months, bank statements for last 6 months, Form 16 or ITR for loans over INR 10,00,000, one passport-size photo.\n- Self-employed applicants: PAN, proof of identity and address, IT returns with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements for last 12 months, proof of business (GST/Udyam/Shop & Establishment).\n\nDecision and disbursal: a credit decision is communicated within 2 working days of a complete application; approved loans are disbursed within 24 hours of signing the loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility and Documentation Policy: Salaried applicants: age 23\u201358, minimum net monthly income INR 25,000 in metros (INR 20,000 elsewhere), at least 2 years total work experience (including 1 year with current employer). Self-employed applicants: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000 as per latest ITR, at least 3 years of business continuity. Credit score: 720+ required; 700\u2013719 may be reviewed case by case and priced 1% higher; below 700 likely declined. Loan amount: INR 50,000 to INR 25,00,000; Tenure: 12\u201360 months; Interest rate: 10.75%\u201319.00% p.a. (reducing balance). Documents required: Salaried \u2013 PAN, identity/address proofs, salary slips for last 3 months, bank statements for last 6 months, Form 16 or ITR if loan > INR 10,00,000, 1 passport photo. Self-employed \u2013 PAN, identity/address proofs, ITR with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Yes, eligibility depends on your profile. Salaried applicants must be 23\u201358 years old with minimum net monthly income of INR 25,000 in metros (INR 20,000 elsewhere) and at least 2 years of total work experience (including 1 year with current employer). Self-employed applicants must be 25\u201365 years old at loan maturity with minimum annual income of INR 4,00,000 and at least 3 years of business continuity. Credit score requirements: 720+ preferred; 700\u2013719 reviewed case-by-case and may be priced higher; below 700 likely declined. Loan amount ranges from INR 50,000 to INR 25,00,000; tenure 12\u201360 months.\nDocuments required:\n- Salaried: PAN, proof of identity and address, salary slips last 3 months, bank statements of salary account last 6 months, Form 16 or IT returns if loan amount > INR 10,00,000, one passport-size photo.\n- Self-employed: PAN, proof of identity and address, IT returns with income computation for last 2 years, audited financials if annual turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment).\nDisclosures: credit decision within 2 working days of complete application; disbursal within 24 hours of loan agreement signing.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on the policy, eligibility depends on your profile:\n- Salaried applicants: age 23\u201358, minimum net monthly income INR 25,000 in metros or INR 20,000 elsewhere, at least 2 years total work experience (including 1 year with current employer).\n- Self-employed applicants: age 25\u201365, minimum annual income INR 4,00,000 as per latest ITR, at least 3 years of business continuity, and required documents.\nDocuments required:\n- Salaried: PAN, proof of identity and address, salary slips for last 3 months, bank statements for last 6 months, Form 16 or ITR for loan > INR 10,00,000, one passport-size photo.\n- Self-employed: PAN, proof of identity and address, ITR with computation for last 2 years, audited financial statements if turnover > INR 1 crore, bank statements for last 12 months, proof of business (GST/Udyam/shop & establishment).\nAdditionally, the policy notes loan amount (INR 50,000 to INR 25,00,000), tenure (12\u201360 months), and credit score requirements (CIBIL 720+; 700\u2013719 reviewed case-by-case and may incur 1% higher pricing; below 700 declined).\nIf you meet these criteria and have the required documents, you appear eligible per the policy.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility and Documentation Policy: Salaried applicants must be 23\u201358 years old, have minimum net monthly income of INR 25,000 in metros (INR 20,000 elsewhere), and at least 2 years of total work experience (including 1 year with current employer). Self-employed applicants must be 25\u201365 at loan maturity, have minimum annual income of INR 4,00,000, and at least 3 years of business continuity. Credit score requirements: CIBIL score 720+ preferred; 700\u2013719 reviewed case-by-case and may be priced higher; below 700 declined. Loan amounts \u20b950,000 to \u20b925,00,000; tenure 12\u201360 months; interest 10.75%\u201319.00% p.a. (reducing balance). Documents: Salaried \u2013 PAN card, ID/Address proofs, salary slips last 3 months, bank statements last 6 months, Form 16 or IT returns if loan > INR 10,00,000, one photo. Self-employed \u2013 PAN, ID/Address proofs, IT returns with income computation for last 2 years, audited statements if turnover > INR 1 crore, bank statements last 12 months, business proof (GST/Udyam/Shop & Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "temperature=0.3": {
+    "requested": {
+      "temperature": 0.3
+    },
+    "effective_params": {
+      "top_p": 1.0,
+      "reasoning_effort": "minimal",
+      "temperature": "model-default",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.915,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "An overseas card transaction is charged a cross-currency markup of 3.5% of the transaction amount (plus GST). This applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 0.6,
+        "lexical_similarity": 0.389,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Yes. The bank offers Personal Loans to both salaried and self-employed applicants. Eligibility (summary): Salaried: age 23\u201358, minimum net monthly income \u20b925,000 in metros (\u20b920,000 elsewhere), at least 2 years total work experience including at least 1 year with current employer. Self-employed: age 25\u201365 at loan maturity, minimum annual income \u20b94,00,000 as per latest ITR, at least 3 years in business, credit score requirements apply (CIBIL score of 720+ preferred; 700\u2013719 reviewed case by case). Documents needed: Salaried \u2014 PAN, proof of identity/address, salary slips last 3 months, salary account bank statements last 6 months, Form 16 or ITR if loan amount > \u20b910,00,000, one passport photo. Self-employed \u2014 PAN, proof of identity/address, ITR with computation for last 2 years, audited financials if turnover > \u20b91 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment). Disbursal and processing times are also noted in the policy.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank's Personal Loan Eligibility and Documentation Policy: Salaried applicants are eligible if aged 23\u201358, with minimum net monthly income of INR 25,000 in metros (INR 20,000 elsewhere) and at least 2 years total work experience (including 1 year with current employer). Self-employed applicants are eligible if aged 25\u201365 at loan maturity, minimum annual income of INR 4,00,000 as per latest IT return, and at least 3 years of business continuity. Credit score requirements: 720+ preferred; 700\u2013719 may be reviewed case-by-case and priced 1% higher; below 700 are declined. Documents needed are listed per applicant type:\n- Salaried: PAN, proof of identity and address, salary slips for last 3 months, bank statements for last 6 months, Form 16 or IT returns if loan amount > INR 10,00,000, 1 passport photo.\n- Self-employed: PAN, proof of identity and address, IT returns with computation for last 2 years, audited financial statements if turnover > INR 1 crore, bank statements for last 12 months, proof of business (GST/Udyam/Shop & Establishment).\nDisbursal: decision within 2 working days of complete application; disbursed within 24 hours of signing loan agreement.\nNote: The above uses the policy details; if any part of your situation differs, please refer to the policy for exact eligibility.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility policy: Salaried applicants need age 23\u201358, minimum net monthly income INR 25,000 in metros or INR 20,000 elsewhere, at least 2 years total work experience including 1 year with current employer. Self-employed applicants need age 25\u201365, minimum annual income INR 4,00,000 as per latest ITR, and at least 3 years of business continuity. Credit score needs 720 or above; 700\u2013719 may be reviewed case-by-case and priced higher; below 700 are declined. Loan amount ranges from INR 50,000 to INR 25,00,000 and tenure is 12\u201360 months. Documents required are listed for salaried and self-employed applicants (see below).",
+            "correct": false,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Yes, you may be eligible if you meet the eligibility criteria for salaried or self-employed applicants. Salaried: age 23\u201358, minimum net monthly income INR 25,000 in metro areas (INR 20,000 elsewhere), at least 2 years total work experience including at least 1 year with current employer. Self-employed: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000 as per latest IT return, at least 3 years of business continuity. A CIBIL score of 720+ is preferred; 700\u2013719 may be reviewed case by case (priced 1% higher); below 700 likely declined.",
+            "correct": false,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank's Personal Loan Eligibility policy: Salaried applicants must be 23\u201358 years old with minimum net monthly income of INR 25,000 in metros or INR 20,000 elsewhere, and at least 2 years of total work experience (including 1 year with current employer). Self-employed applicants must be 25\u201365 years at loan maturity with minimum annual income of INR 4,00,000 and at least 3 years of business continuity. Credit score requirements: CIBIL 720+; scores 700\u2013719 reviewed case-by-case and may be priced 1% higher; below 700 are declined. Loan amount range: INR 50,000 to INR 25,00,000; tenure 12\u201360 months; interest rate 10.75%\u201319.00% p.a. (reducing balance). Documents required: Salaried \u2013 PAN, identity/address proofs, salary slips for last 3 months, salary account bank statements for last 6 months, Form 16 or ITR if loan > INR 10,00,000, one photo. Self-employed \u2013 PAN, identity/address, ITR with income computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/shop and establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "temperature=0.7": {
+    "requested": {
+      "temperature": 0.7
+    },
+    "effective_params": {
+      "top_p": 1.0,
+      "reasoning_effort": "minimal",
+      "temperature": "model-default",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 0.8,
+        "lexical_similarity": 0.373,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Yes. Eligibility criteria: Salaried applicants aged 23 to 58 with minimum net monthly income of INR 25,000 in metro areas or INR 20,000 elsewhere, and at least 2 years total work experience including 1 year with current employer. Self-employed applicants aged 25 to 65 with minimum annual income of INR 4,00,000 and at least 3 years of business continuity. Credit score: 720+ preferred; 700\u2013719 reviewed case by case (priced 1% higher); below 700 declined. Loan amount: INR 50,000 to INR 25,00,000; Tenure: 12\u201360 months. Interest rate: 10.75%\u201319.00% per annum (reducing balance). Documents needed are as listed for salaried or self-employed applicants: salaried \u2013 PAN, identity/address proofs, 3 salary slips, last 6 months bank statements, Form 16 or IT returns if loan > INR 10,00,000, one photo; self-employed \u2013 PAN, identity/address proofs, IT returns with income computation for last 2 years, audited financials if turnover > INR 1 crore, last 12 months bank statements, proof of business (GST/Udyam/Shop&Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility policy, you may be eligible if you are salaried (ages 23\u201358, minimum net monthly income INR 25,000 in metros or INR 20,000 elsewhere, at least 2 years total work experience including 1 year with current employer) or self-employed (ages 25\u201365 at loan maturity, minimum annual income INR 4,00,000 per latest ITR, at least 3 years of business continuity). A CIBIL score of 720+ is preferred; 700\u2013719 may be reviewed case by case and priced higher; below 700 is declined.\nDocuments required:\n- Salaried: PAN, proof of identity & address, salary slips last 3 months, bank statements for last 6 months, Form 16 or IT returns if loan amount exceeds INR 10,00,000, one passport photo.\n- Self-employed: PAN, proof of identity & address, IT returns with income computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & establishment).\nLoan amount, tenure and pricing: INR 50,000 to INR 25,00,000; 12\u201360 months; interest rate 10.75%\u201319.00% p.a. (reducing balance).\nDisbursement: decision within 2 working days of complete application; disbursed within 24 hours of signing loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Eligibility and Documentation Policy: Salaried applicants: eligible if age 23\u201358, minimum net monthly income INR 25,000 in metros (INR 20,000 elsewhere), at least 2 years total work experience including 1 year with current employer. Self-employed: eligible if age 25\u201365 at loan maturity, minimum annual income INR 4,00,000 as per latest return, at least 3 years of business continuity. Documents needed include PAN, identity/address proofs, income documents (salary slips for salaried; IT returns for self-employed), bank statements, and other specified items listed in the policy. Decision typically communicated within 2 working days of complete application; disbursal within 24 hours of signing loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility Policy, salaried applicants must be 23\u201358 years old with at least 2 years total work experience (including at least 1 year with current employer) and minimum net monthly income of INR 25,000 in metro areas or INR 20,000 elsewhere. Self-employed applicants must be 25\u201365 years old at loan maturity with minimum annual income of INR 4,00,000 and at least 3 years of business continuity. Additionally, credit score requirements apply (CIBIL 720+ preferred; 700\u2013719 reviewed case by case and may incur 1% price increase; below 700 may be declined). Documents required are listed per applicant type: salaried (PAN, identity/address proofs, salary slips for 3 months, salary account bank statements for 6 months, Form 16 or IT returns if loan > INR 10,00,000, one passport photo); self-employed (PAN, identity/address proofs, IT returns with income computation for last 2 years, audited statements if turnover > INR 1 crore, bank statements for 12 months, proof of business such as GST/Udyam/Shop & Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility policy: Salaried applicants are eligible aged 23\u201358 with at least 2 years total work experience (including at least 1 year with current employer) and minimum net monthly income of INR 25,000 in metros (INR 20,000 elsewhere). Self-employed applicants are eligible aged 25\u201365 with minimum annual income INR 4,00,000 and at least 3 years of business continuity. Credit score requirements apply: CIBIL 720+; 700\u2013719 considered case-by-case (priced 1% higher); below 700 likely declined. Loan amount ranges from INR 50,000 to INR 25,00,000; Tenure 12\u201360 months.",
+            "correct": false,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "temperature": "model-default",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "temperature=1.0": {
+    "requested": {
+      "temperature": 1.0
+    },
+    "effective_params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "reasoning_effort": "minimal",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.889,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "An overseas or foreign-currency card transaction attracts a cross-currency markup of 3.5% of the transaction amount (plus GST). In addition, if the transaction is made in a foreign currency or with a merchant located outside India, the cross-currency markup applies to every card transaction, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 0.8,
+        "lexical_similarity": 0.4,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility Policy: Salaried applicants: age 23\u201358, minimum net monthly income INR 25,000 in metro areas (INR 20,000 elsewhere), and at least 2 years of total work experience (including 1 year with current employer). Self-employed applicants: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000 as per latest ITR, and at least 3 years of business continuity. Credit score: 720+ required; 700\u2013719 reviewed case-by-case and may be priced 1% higher; below 700 is declined.",
+            "correct": false,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility and Documentation Policy:\n- Eligibility: Salaried applicants aged 23\u201358; minimum net monthly income INR 25,000 in metro areas or INR 20,000 elsewhere; at least 2 years total work experience with at least 1 year with current employer. Self-employed applicants aged 25\u201365; minimum annual income INR 4,00,000; at least 3 years of business continuity. Credit score requirements apply (CIBIL 720+ preferred; 700\u2013719 reviewed case by case; below 700 declined).\n- Documents required:\n  Salaried: PAN, identity/address proof, salary slips for last 3 months, bank statements for last 6 months, Form 16 or IT returns if loan amount > INR 10,00,000, one passport-size photo.\n  Self-employed: PAN, identity/address proof, IT returns with income computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment).\n- Additional: Loan amount \u20b950,000 to \u20b925,00,000; tenure 12\u201360 months; interest rate 10.75%\u201319.00% p.a. (reducing balance).\nIf you meet these criteria and submit the required documents, you may be eligible. For a definitive decision, please apply through official channels.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Yes, you may be eligible if you meet the salaried or self-employed criteria: Salaried applicants must be 23\u201358 years old with minimum net monthly income of INR 25,000 in metros (INR 20,000 elsewhere) and at least 2 years total work experience (including 1 year with current employer). Self-employed applicants must be 25\u201365 at loan maturity with minimum annual income INR 4,00,000 and at least 3 years of business continuity. A CIBIL score of 720+ is preferred; 700\u2013719 is reviewed case by case and priced higher, below 700 is declined.\nDocuments required match applicant type:\n- Salaried: PAN, proof of identity/address, salary slips last 3 months, salary account bank statements last 6 months, Form 16 or IT returns if loan amount > INR 10,00,000, one passport photo.\n- Self-employed: PAN, proof of identity/address, IT returns with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/ Shop & Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility and Documentation Policy: Salaried applicants are eligible if aged 23\u201358 with minimum net monthly income of INR 25,000 in metros (INR 20,000 elsewhere) and at least 2 years total work experience (including 1 year with current employer). Self-employed applicants are eligible if aged 25\u201365 at loan maturity with minimum annual income of INR 4,00,000 as per latest tax return and at least 3 years of business continuity. Documents required include PAN, proof of identity and address, and income documents (see details below). Common documentation: PAN, identity/address proof (Aadhaar, passport, voter ID, or driving licence), income proof (salary slips for salaried or income tax returns for self-employed), bank statements, and photos. Specifics from policy: Salaried\u2014salary slips last 3 months; bank statements last 6 months; Form 16 or ITR if loan amount > INR 10,00,000; one passport photo. Self-employed\u2014ITR with computation for last 2 years; audited financials if turnover > INR 1 crore; bank statements last 12 months; business proof (GST/UDYAM/Shop & Establishment). Decision and disbursal: credit decision within 2 working days of complete application; disbursed within 24 hours of signing loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Yes, you may be eligible if you meet the applicable criteria for salaried or self-employed applicants. Salaried: age 23\u201358, minimum net monthly income INR 25,000 in metro areas (INR 20,000 elsewhere), at least 2 years total work experience including 1 year with current employer. Self-employed: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000 as per latest income tax return, at least 3 years of business continuity. Credit score requirements: CIBIL 720+; 700\u2013719 may be reviewed case by case (priced higher) and below 700 declined. Loan amount: INR 50,000 to INR 25,00,000; tenure 12\u201360 months; interest rate 10.75%\u201319.00% p.a. based on score/income/employer. Documents needed: Salaried \u2013 PAN, proof of identity/address, salary slips last 3 months, bank statements last 6 months, Form 16 or ITR if loan > INR 10,00,000, 1 passport photo. Self-employed \u2013 PAN, proof of identity/address, ITR with income computation last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.867,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "For full foreclosure between the 13th and 24th EMI, the charge is 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "temperature": 1.0,
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reasoning_effort=minimal": {
+    "requested": {
+      "temperature": null,
+      "reasoning_effort": "minimal"
+    },
+    "effective_params": {
+      "top_p": 1.0,
+      "reasoning_effort": "minimal",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.845,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases. Cash withdrawals at an ATM outside India cost INR 150 per withdrawal plus the 3.5% cross-currency markup. A balance enquiry at an ATM outside India costs INR 25.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 0.8,
+        "lexical_similarity": 0.409,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Yes. Eligibility criteria: Salaried applicants aged 23\u201358 with minimum net monthly income of INR 25,000 in metros and INR 20,000 elsewhere, and at least 2 years total work experience (including 1 year with current employer). Self-employed applicants aged 25\u201365 with minimum annual income of INR 4,00,000 and at least 3 years of business continuity. Credit score: 720+ required; 700\u2013719 may be reviewed case by case (priced 1% higher); below 700 declined. Loan amount: INR 50,000 to INR 25,00,000; Tenure: 12\u201360 months. Interest rate: 10.75%\u201319.00% per annum (reducing balance). Processing fee: 2% of loan amount, min INR 1,999, max INR 15,000 plus GST.",
+            "correct": false,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank's Personal Loan Eligibility and Documentation Policy: Salaried applicants are eligible if: age 23 to 58 at application, minimum net monthly income INR 25,000 in metro areas (INR 20,000 elsewhere), at least 2 years total work experience including 1 year with current employer. Self-employed eligibility: age 25 to 65 at loan maturity, minimum annual income INR 4,00,000 as per latest ITR, at least 3 years of business continuity. Credit score requirements: 720+; scores 700\u2013719 reviewed case-by-case and priced 1% higher; below 700 declined. Loan amount eligible: INR 50,000 to INR 25,00,000; tenure 12\u201360 months. Processing fee: 2% of loan amount, min INR 1,999, max INR 15,000 plus GST.\nDocuments required:\n- Salaried: PAN, proof of identity/address, salary slips last 3 months, bank statements for last 6 months, Form 16 or ITRs for last 2 years if loan > INR 10,00,000, one passport-size photo.\n- Self-employed: PAN, proof of identity/address, ITR with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment).\nDecision/disbursal: credit decision within 2 working days of complete application; disbursed within 24 hours of signing loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility Policy, you may be eligible if you meet these criteria:\n- Salaried applicants: age 23\u201358, minimum net monthly income INR 25,000 in metro areas or INR 20,000 elsewhere, at least 2 years total work experience including 1 year with current employer; CIBIL score 720+ (scores 700\u2013719 reviewed case-by-case at higher pricing; below 700 declined).\n- Self-employed applicants: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000, at least 3 years of business continuity.\n- Loan amount: INR 50,000 to INR 25,00,000; tenure 12\u201360 months. Interest rate 10.75%\u201319.00% per annum (reducing balance).\nDocuments required:\n- Salaried: PAN, proof of identity and address (Aadhaar, passport, voter ID or driving licence), salary slips last 3 months, bank statements of salary account last 6 months, Form 16 or ITRs if loan amount > INR 10,00,000, one passport-size photograph.\n- Self-employed: PAN, proof of identity and address, ITRs with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment licence).\nDisbursal: decision within 2 working days of a complete application; sanctioned loans disbursed within 24 hours of signing loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Eligible criteria for a Harbourline Bank personal loan depend on whether you are salaried or self-employed:\n- Salaried applicants: age 23\u201358; minimum net monthly income INR 25,000 in metro areas, INR 20,000 elsewhere; at least 2 years total work experience including 1 year with current employer; required documents include PAN, identity/address proofs, salary slips for last 3 months, last 6 months bank statements, Form 16 or IT returns if loan amount > INR 10,00,000, and one passport-size photo.\n- Self-employed applicants: age 25\u201365; minimum annual income INR 4,00,000; at least 3 years business continuity; required documents include PAN, identity/address proofs, IT returns with income computation for last 2 years, audited financials if turnover > INR 1 crore, last 12 months bank statements, and proof of business (GST/Udyam/Shop & Establishment). A credit decision is communicated within 2 working days of a complete application, and approved loans are disbursed within 24 hours of signing the loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Based on Harbourline Bank's Personal Loan Eligibility and Documentation Policy: Salaried applicants must be 23\u201358 years old, have minimum net monthly income of INR 25,000 in metro areas (INR 20,000 elsewhere) and at least 2 years total work experience (including 1 year with current employer). Self-employed applicants must be 25\u201365 years at loan maturity, have minimum annual income of INR 4,00,000 as per latest return, and at least 3 years of business continuity. Credit score required: 720+; scores 700\u2013719 may be reviewed case-by-case and priced higher; below 700 are declined. Loan amount: INR 50,000 to INR 25,00,000; tenure 12\u201360 months; interest rate 10.75%\u201319.00% p.a. (reducing balance). Documents needed: Salaried \u2013 PAN, identity/address docs, salary slips for last 3 months, bank statements for last 6 months, Form 16 or IT returns if loan amount exceeds INR 10,000,000, one passport-size photo. Self-employed \u2013 PAN, identity/address, IT returns with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements for last 12 months, proof of business (GST/Udyam/Shop & Establishment).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "minimal",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reasoning_effort=low": {
+    "requested": {
+      "temperature": null,
+      "reasoning_effort": "low"
+    },
+    "effective_params": {
+      "top_p": 1.0,
+      "reasoning_effort": "low",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.41,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "An overseas card transaction is charged a cross-currency markup of 3.5% of the transaction amount, plus GST (18%).",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "An overseas card transaction attracts a cross-currency markup of 3.5% of the transaction amount, plus GST (18%). This applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Overseas card transactions incur a cross-currency markup of 3.5% of the transaction amount (plus GST). This applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases. GST at 18% applies to all charges.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases. GST at 18% applies to all charges.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "An overseas card transaction incurs a cross-currency markup of 3.5% of the transaction amount (plus GST). For ATM withdrawals abroad there is INR 150 per withdrawal plus the 3.5% cross-currency markup.",
+            "correct": true,
+            "sources": [
+              "fees-and-charges-schedule.pdf"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 0.2,
+        "lexical_similarity": 0.605,
+        "distinct_source_sets": 2,
+        "answers": [
+          {
+            "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility Policy:\n- Salaried applicants: age 23\u201358 at application; minimum net monthly income typically INR 25,000 in metro locations and INR 20,000 elsewhere; at least 2 years total work experience including 1 year with current employer. Credit score 720+ is preferred; 700\u2013719 may be reviewed case-by-case (priced higher); below 700 is declined.\n- Self-employed applicants: age 25\u201365 at loan maturity; minimum annual income INR 4,00,000 as per latest IT return; at least 3 years of business continuity. Credit score considered as above.\n- Loan amount: INR 50,000 to INR 25,00,000. Tenure: 12\u201360 months. Interest rate and pricing depend on credit score, income and employer category.\nDocuments needed:\n- Salaried: PAN card; proof of identity and address (Aadhaar, passport, voter ID, or driving licence); salary slips for last 3 months; bank statements for last 6 months; Form 16 or IT returns if loan amount exceeds INR 10,00,000; one passport-size photo.\n- Self-employed: PAN card; proof of identity and address; IT returns with income computation for last 2 years; audited financials if turnover > INR 1 crore; bank statements for last 12 months; proof of business (GST/Udyam/Shop & Establishment licence).\n- Decision and disbursal: a credit decision is communicated within 2 working days of a complete application; approved loans are disbursed within 24 hours of signing the loan agreement.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 1.0,
+        "lexical_similarity": 0.534,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal, so if you repay after 18 EMIs you would pay 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Foreclosure charge would be 4% of the outstanding principal for finishing between the 13th and 24th EMI (i.e., after 18 EMIs).",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure (repaying the loan in full) between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal. Since you\u2019re after 18 EMIs, the charge would be 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "The full foreclosure charge between the 13th and 24th EMI is 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal. Since you are repaying after 18 EMIs, the foreclosure charge would be 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "low",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reasoning_effort=medium": {
+    "requested": {
+      "temperature": null,
+      "reasoning_effort": "medium"
+    },
+    "effective_params": {
+      "top_p": 1.0,
+      "reasoning_effort": "medium",
+      "max_completion_tokens": 800
+    },
+    "rows": [
+      {
+        "id": "Q02",
+        "fact_consistency": 0.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "fact_consistency": 0.0,
+        "lexical_similarity": 1.0,
+        "distinct_source_sets": 1,
+        "answers": [
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "fact_consistency": 0.4,
+        "lexical_similarity": 0.399,
+        "distinct_source_sets": 2,
+        "answers": [
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Foreclosure charge would be 4% of the outstanding principal, since full foreclosure between the 13th and 24th EMI attracts a 4% charge.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "Foreclosure (full prepayment) between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal. Since 18 EMIs have been paid, the foreclosure charge would be 4% of the outstanding principal.",
+            "correct": true,
+            "sources": [
+              "loan-eligibility-policy.docx"
+            ],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          },
+          {
+            "answer": "I could not produce a validated answer from the bank's documents.",
+            "correct": false,
+            "sources": [],
+            "effective": {
+              "top_p": 1.0,
+              "reasoning_effort": "medium",
+              "max_completion_tokens": 800
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -234,21 +234,42 @@ class Lab:
 
     # ------------------------------------------------------------------ E5 grounding
     async def judge(self, question: str, answer: str, reference: str) -> dict:
-        messages = [
+        # Step 1: extract claims from the answer alone. The judge never sees the reference here, so it cannot
+        # copy claims out of the documents instead of the answer.
+        extract = [
             {"role": "system", "content": (
-                "You are a strict fact-checker for a bank. Split the ANSWER into atomic factual claims about the bank's "
-                "products, fees, rates, limits or rules. Ignore greetings, advice to contact the bank and statements that "
-                "information is unavailable. For each claim decide whether the REFERENCE DOCUMENTS explicitly support it. "
-                'Return JSON: {"claims": [{"claim": string, "supported": boolean}]}')},
-            {"role": "user", "content": f"QUESTION: {question}\n\nANSWER: {answer}\n\nREFERENCE DOCUMENTS:\n{reference}"},
+                "Split the text inside <answer> into atomic factual claims about a bank's products, fees, rates, "
+                "time limits or rules, quoting the answer's own figures and wording. Ignore greetings, advice to "
+                "contact the bank, and statements that information is unavailable or varies. If the answer contains "
+                'no such claims return an empty list. Return JSON: {"claims": [string]}')},
+            {"role": "user", "content": f"<answer>\n{answer}\n</answer>"},
         ]
-        r = await self.llm.chat(messages, purpose="e5_judge", temperature=None, top_p=None, max_output_tokens=2500,
+        r = await self.llm.chat(extract, purpose="e5_judge_extract", temperature=None, top_p=None, max_output_tokens=2000,
                                 reasoning_effort="low", response_format={"type": "json_object"})
         try:
-            claims = json.loads(r.message.content)["claims"]
+            texts = [str(c) for c in json.loads(r.message.content)["claims"]]
         except (ValueError, KeyError, TypeError):
-            claims = []
-        return {"claims": claims, "unsupported": sum(1 for c in claims if not c.get("supported")), "total": len(claims)}
+            texts = []
+        if not texts:
+            return {"claims": [], "unsupported": 0, "total": 0}
+        # Step 2: verify each extracted claim against the full reference documents.
+        numbered = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(texts))
+        verify = [
+            {"role": "system", "content": (
+                "You are a strict fact-checker for a bank. For each numbered CLAIM decide whether the REFERENCE "
+                "DOCUMENTS explicitly support it (same figures, same conditions). A claim with a different figure, "
+                "or one the documents do not mention, is unsupported. "
+                'Return JSON: {"verdicts": [{"n": int, "supported": boolean}]} with one verdict per claim.')},
+            {"role": "user", "content": f"REFERENCE DOCUMENTS:\n{reference}\n\nCLAIMS:\n{numbered}"},
+        ]
+        r = await self.llm.chat(verify, purpose="e5_judge_verify", temperature=None, top_p=None, max_output_tokens=2500,
+                                reasoning_effort="low", response_format={"type": "json_object"})
+        try:
+            verdicts = {int(v["n"]): bool(v["supported"]) for v in json.loads(r.message.content)["verdicts"]}
+        except (ValueError, KeyError, TypeError):
+            verdicts = {}
+        claims = [{"claim": t, "supported": verdicts.get(i + 1, False)} for i, t in enumerate(texts)]
+        return {"claims": claims, "unsupported": sum(1 for c in claims if not c["supported"]), "total": len(claims)}
 
     async def e5(self) -> None:
         print("E5 grounding: RAG vs model-only")

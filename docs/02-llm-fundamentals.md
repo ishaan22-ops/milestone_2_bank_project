@@ -54,8 +54,8 @@ in layers rather than trusted to the prompt alone:
 | Parameter | Value (RAG / explainer) | Reason |
 |---|---|---|
 | `temperature` | 0.0 / 0.3 requested, **model default (1) applied** | gpt-5-nano is a reasoning model and accepts only its default temperature. The client tries the configured value; when Azure rejects it, the client stops sending it and records `"temperature": "model-default"` in `effective_params` and the audit log. It never claims a value that was not applied. Determinism comes from grounding, the JSON schema and `reasoning_effort` instead (E2). |
-| `top_p` | 1.0 | not tuned; with a fixed sampling temperature, narrowing top-p did not help in E2 |
-| `reasoning_effort` | `minimal` / `low` | E2: `minimal` gave the same accuracy and consistency as `low`/`medium` for look-up questions, with fewer output tokens and lower latency; the explainer uses `low` because it combines several transactions |
+| `top_p` | 1.0 | left at the default; not tuned separately, because the sampling temperature cannot be changed on this deployment |
+| `reasoning_effort` | `minimal` / `low` | E2: `minimal` scored 0.93 accuracy with ~170 output tokens. `low` and `medium` spend 430 and 770 output tokens on hidden reasoning, run into the 800-token cap, and their truncated JSON is rejected (accuracy 0.73 and 0.13, cost ×1.7 and ×2.7). Look-up questions do not need reasoning. The explainer uses `low` with a 1,200-token budget because it combines several transactions |
 | `max_completion_tokens` | 800 / 1,200 | answers are short (avg ~100 tokens). Reasoning tokens count against this cap, so it is set with headroom; a truncated answer fails JSON validation and is escalated rather than shown |
 | `response_format` | strict `json_schema` | 100% format compliance in E1/E4; parsed and validated with Pydantic |
 | Input limit | 2,000 characters **and** 400 tokens | blocks prompt-stuffing and cost abuse; a real banking question is under 100 tokens |
@@ -80,7 +80,7 @@ Measured with the production configuration (E4, top-k 4, prompt v3, 14 questions
 | **Total** | **~1,436** | **≈ 0.000106** |
 
 **≈ USD 0.11 per 1,000 RAG questions.** A transaction explanation (two model calls plus tool results)
-costs about 3–4× as much; see `GET /ai/usage` for live figures by endpoint. Ingesting the whole corpus
+costs about 3× as much. Live figures from `GET /ai/usage` after the smoke test and API evaluation ([`evidence/usage-summary.json`](evidence/usage-summary.json)): `/ai/chat` **USD 0.104** per 1,000 (1,366 tokens on average), `/ai/explain-transactions` **USD 0.344** per 1,000 (1,964 tokens over two model calls). Of 71 AI requests, only 37 reached the model; the rest were refused or blocked first. Ingesting the whole corpus
 (24 chunks, ≈ 3,500 tokens) costs less than USD 0.0001. Questions stopped by the guardrails or the
 threshold gate cost nothing, because the chat model is not called.
 

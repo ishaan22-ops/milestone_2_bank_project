@@ -125,7 +125,7 @@ live in the demo (`--with-demo` seeds it too).
 ## 6. Smoke test
 
 ```bash
-python scripts/smoke_test.py                       # 37 checks: B1-B7, Blob upload, ingestion, RAG, tool call, guardrails, audit
+python scripts/smoke_test.py                       # 32 checks: B1-B7, Blob upload, ingestion, RAG, tool call, guardrails, audit
 python scripts/smoke_test.py --skip-ai             # core banking only
 python scripts/smoke_test.py --evidence docs/evidence/smoke-run.json
 ```

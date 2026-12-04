@@ -13,4 +13,12 @@ date,experiment,variable,value,configuration,questions,accuracy,format_complianc
 2026-12-04 10:19,E4,top_k,2,chunk200/30 threshold0.35 v3 json_schema,14,0.857,1.0,0.917,0.917,,,1033.6,106.7,1140.3,0.0946,2296.0,
 2026-12-04 10:19,E4,top_k,4,chunk200/30 threshold0.35 v3 json_schema,14,0.929,1.0,1.0,1.0,,,1321.7,100.2,1421.9,0.1065,2341,
 2026-12-04 10:20,E4,top_k,8,chunk200/30 threshold0.35 v3 json_schema,14,0.929,1.0,1.0,1.0,,,1605.5,108.1,1713.6,0.1238,2266.0,
-2026-12-04 10:21,E5,grounding,model_only,"no retrieval, minimal system prompt",12,0.0,,,,,2/71 claims,42.3,106.1,148.4,0.0445,1414.0,
+2026-12-04 10:23,E2,temperature,0.0,"rag_answer.v3 json_schema; effective={""top_p"": 1.0, ""reasoning_effort"": ""minimal"", ""temperature"": ""model-default"", ""max_completion_tokens"": 800}",3x5,1.0,,,,0.842,,1411.3,176.3,1587.6,0.1414,2873.0,deployment rejected temperature -> model default 1.0 used
+2026-12-04 10:24,E2,temperature,0.3,"rag_answer.v3 json_schema; effective={""top_p"": 1.0, ""reasoning_effort"": ""minimal"", ""temperature"": ""model-default"", ""max_completion_tokens"": 800}",3x5,0.867,,,,0.768,,1411.3,153.7,1565.0,0.1323,2741.0,deployment rejected temperature -> model default 1.0 used
+2026-12-04 10:24,E2,temperature,0.7,"rag_answer.v3 json_schema; effective={""top_p"": 1.0, ""reasoning_effort"": ""minimal"", ""temperature"": ""model-default"", ""max_completion_tokens"": 800}",3x5,0.933,,,,0.791,,1397.3,151.7,1549.1,0.1308,2923.0,deployment rejected temperature -> model default 1.0 used
+2026-12-04 10:25,E2,temperature,1.0,"rag_answer.v3 json_schema; effective={""temperature"": 1.0, ""top_p"": 1.0, ""reasoning_effort"": ""minimal"", ""max_completion_tokens"": 800}",3x5,0.933,,,,0.719,,1411.3,162.7,1574.0,0.1359,2750.0,
+2026-12-04 10:26,E2,reasoning_effort,minimal,"rag_answer.v3 json_schema; effective={""top_p"": 1.0, ""reasoning_effort"": ""minimal"", ""max_completion_tokens"": 800}",3x5,0.933,,,,0.751,,1411.3,172.5,1583.9,0.1399,2589.0,
+2026-12-04 10:27,E2,reasoning_effort,low,"rag_answer.v3 json_schema; effective={""top_p"": 1.0, ""reasoning_effort"": ""low"", ""max_completion_tokens"": 800}",3x5,0.733,,,,0.516,,1411.3,426.6,1837.9,0.2415,3403.0,
+2026-12-04 10:28,E2,reasoning_effort,medium,"rag_answer.v3 json_schema; effective={""top_p"": 1.0, ""reasoning_effort"": ""medium"", ""max_completion_tokens"": 800}",3x5,0.133,,,,0.8,,1411.3,773.3,2184.7,0.3802,5956.0,
+2026-12-04 10:30,E5,grounding,model_only,"no retrieval, minimal system prompt",12,0.167,,,,,35/48 claims,42.3,117.6,159.9,0.0491,2251.0,
+2026-12-04 10:32,E5,grounding,rag,v3 json_schema top_k4,12,1.0,,,,,1/36 claims,1454.3,118.3,1572.7,0.1204,2497.0,
