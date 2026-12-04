@@ -3,6 +3,7 @@ import base64
 import csv
 import re
 import subprocess
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -87,7 +88,12 @@ def test_no_programme_or_vendor_names():
     for path in tracked_files():
         if path.suffix.lower() in {".pdf", ".docx", ".png", ".jpg"} or not path.is_file():
             continue
-        text = path.read_text(encoding="utf-8", errors="ignore")
+        if path.suffix.lower() == ".pptx":
+            # a zip: compressed bytes can spell anything, so check the XML inside
+            with zipfile.ZipFile(path) as z:
+                text = "\n".join(z.read(n).decode("utf-8", "ignore") for n in z.namelist() if n.endswith(".xml"))
+        else:
+            text = path.read_text(encoding="utf-8", errors="ignore")
         if re.search(rf"\b{words[0]}\b", text) or re.search(words[1], text, re.I):
             offenders.append(str(path.relative_to(ROOT)))
     assert not offenders, offenders
