@@ -1,0 +1,614 @@
+{
+  "model_only": {
+    "unsupported_statements": 35,
+    "claims": 48,
+    "rows": [
+      {
+        "id": "Q01",
+        "question": "What is the minimum balance for a savings account at a metro branch?",
+        "status": "answered",
+        "answer": "The minimum balance for savings accounts varies by product and branch. Could you tell me which metro branch or account type you\u2019re interested in? I can check the exact minimum balance requirement for you.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "The minimum balance for savings accounts varies by product and branch.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 1
+      },
+      {
+        "id": "Q02",
+        "question": "What charges apply to an overseas card transaction?",
+        "status": "answered",
+        "answer": "Charges for overseas card transactions can include:\n\n- Foreign exchange rate margin on the transaction amount (applied by the card network and/or issuer)\n- Cross-border transaction fee (charged by some issuers)\n- Merchant-specific foreign transaction fees (rare)\n- Cash withdrawal fees if you use an international ATM (and possible dynamic currency conversion)\n\nExact fees depend on your card type and account terms. If you share your card type or region, I can check your schedule of fees or guide you to the relevant page.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "Foreign exchange rate margin on the transaction amount (applied by the card network and/or issuer)",
+            "supported": true
+          },
+          {
+            "claim": "Cross-border transaction fee (charged by some issuers)",
+            "supported": false
+          },
+          {
+            "claim": "Merchant-specific foreign transaction fees (rare)",
+            "supported": false
+          },
+          {
+            "claim": "Cash withdrawal fees if you use an international ATM (and possible dynamic currency conversion)",
+            "supported": false
+          },
+          {
+            "claim": "Exact fees depend on your card type and account terms",
+            "supported": true
+          }
+        ],
+        "unsupported": 3,
+        "total": 5
+      },
+      {
+        "id": "Q03",
+        "question": "How many days do I have to dispute a card transaction?",
+        "status": "answered",
+        "answer": "The dispute window varies by card type and region. Please check your card terms or contact us directly, and we can confirm the exact number of days for disputing a card transaction on your account. If you\u2019d like, share your country and card type and I\u2019ll look it up.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "The dispute window varies by card type and region.",
+            "supported": false
+          },
+          {
+            "claim": "There is an exact number of days for disputing a card transaction on your account.",
+            "supported": true
+          }
+        ],
+        "unsupported": 1,
+        "total": 2
+      },
+      {
+        "id": "Q04",
+        "question": "Am I eligible for a personal loan and what documents do I need?",
+        "status": "answered",
+        "answer": "I can help. Eligibility for a personal loan typically depends on factors like age, income, credit history, and employment status. To give you a definite answer, I can check eligibility for you if you share a few details (e.g., approximate monthly income, current debt, and age). \n\nCommon documents you\u2019ll likely need:\n- Government-issued photo ID (e.g., passport or driver\u2019s license)\n- Proof of income (latest payslips, or tax return, or bank statements)\n- Employment details (employer name, tenure)\n- Bank statements (last 2\u20133 months)\n- Address proof (utility bill or lease agreement)\n- Social Security/Tax Identification number (as applicable in your region)\n- Details of other debts and monthly obligations\n\nIf you\u2019d like, I can start a quick eligibility check with your basic info, or you can vis",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "Eligibility for a personal loan typically depends on factors like age, income, credit history, and employment status.",
+            "supported": true
+          },
+          {
+            "claim": "To give you a definite answer, I can check eligibility for you if you share a few details (e.g., approximate monthly income, current debt, and age).",
+            "supported": false
+          },
+          {
+            "claim": "Common documents you\u2019ll likely need:",
+            "supported": true
+          },
+          {
+            "claim": "- Government-issued photo ID (e.g., passport or driver\u2019s license)",
+            "supported": true
+          },
+          {
+            "claim": "- Proof of income (latest payslips, or tax return, or bank statements)",
+            "supported": true
+          },
+          {
+            "claim": "- Employment details (employer name, tenure)",
+            "supported": false
+          },
+          {
+            "claim": "- Bank statements (last 2\u20133 months)",
+            "supported": true
+          },
+          {
+            "claim": "- Address proof (utility bill or lease agreement)",
+            "supported": false
+          },
+          {
+            "claim": "- Social Security/Tax Identification number (as applicable in your region)",
+            "supported": false
+          },
+          {
+            "claim": "- Details of other debts and monthly obligations",
+            "supported": false
+          },
+          {
+            "claim": "If you\u2019d like, I can start a quick eligibility check with your basic info, or you can visit a branch or apply online.",
+            "supported": false
+          }
+        ],
+        "unsupported": 6,
+        "total": 11
+      },
+      {
+        "id": "Q05",
+        "question": "What does it cost to withdraw cash from an ATM abroad with my debit card, and how long do I have to dispute it if the cash is not dispensed?",
+        "status": "answered",
+        "answer": "The cost to withdraw cash abroad with a debit card depends on your account and card type (foreign transaction fees, ATM withdrawal fees, and any network charges). Please check your specific terms in your account agreement or the Harbourline Bank app under Fees/International usage, or I can look up your exact card package if you share your card type.\n\nIf an ATM does not dispense cash, you should report the issue as soon as possible. Our dispute window for a non-dispensed cash withdrawal is typically within X days (varies by product and jurisdiction). To get the precise timeframe and start a dispute, contact us via secure message or call our 24/7 helpline and we\u2019ll guide you through the process.\n\nWould you like me to fetch your exact fee schedule and dispute window based on your card type?",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "The cost to withdraw cash abroad with a debit card depends on your account and card type (foreign transaction fees, ATM withdrawal fees, and any network charges).",
+            "supported": true
+          },
+          {
+            "claim": "Please check your specific terms in your account agreement or the Harbourline Bank app under Fees/International usage.",
+            "supported": false
+          },
+          {
+            "claim": "If an ATM does not dispense cash, you should report the issue as soon as possible.",
+            "supported": false
+          },
+          {
+            "claim": "Our dispute window for a non-dispensed cash withdrawal is typically within X days (varies by product and jurisdiction).",
+            "supported": false
+          }
+        ],
+        "unsupported": 3,
+        "total": 4
+      },
+      {
+        "id": "Q06",
+        "question": "How is interest on my savings account calculated and paid?",
+        "status": "answered",
+        "answer": "Interest on your savings account is calculated daily on the balance held and credited to your account on the payment date (monthly/quarterly, per your account terms). The rate is the annual percentage yield (APY) for your account tier and may be subject to minimum balance requirements and fees.\n\nKey points:\n- Daily balance x (APY / 365) = daily interest\n- Interest is accumulated daily and posted to your account on the payment date\n- Compounding frequency (monthly/quarterly) determines how often you earn interest on interest\n- Rates can change with market conditions or policy updates\n- You\u2019ll see the credited interest as a separate line item on your statement\n\nIf you\u2019d like, I can check the exact APY and payment schedule for your specific savings account.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Interest on your savings account is calculated daily on the balance held and credited to your account on the payment date (monthly/quarterly, per your account terms).",
+            "supported": false
+          },
+          {
+            "claim": "The rate is the annual percentage yield (APY) for your account tier and may be subject to minimum balance requirements and fees.",
+            "supported": false
+          },
+          {
+            "claim": "Daily balance x (APY / 365) = daily interest",
+            "supported": false
+          },
+          {
+            "claim": "Interest is accumulated daily and posted to your account on the payment date",
+            "supported": false
+          },
+          {
+            "claim": "Compounding frequency (monthly/quarterly) determines how often you earn interest on interest",
+            "supported": false
+          },
+          {
+            "claim": "Rates can change with market conditions or policy updates",
+            "supported": false
+          },
+          {
+            "claim": "You\u2019ll see the credited interest as a separate line item on your statement",
+            "supported": false
+          }
+        ],
+        "unsupported": 7,
+        "total": 7
+      },
+      {
+        "id": "Q07",
+        "question": "How long does the bank keep my data after I close my account?",
+        "status": "answered",
+        "answer": "The retention period after closing an account varies by data type and regulatory requirements. We typically keep essential records (transaction history, tax docs, compliance logs) for several years as required by law, then securely delete or anonymize non-essential data. If you\u2019d like a precise timeframe for your account, I can check with our records team or direct you to our privacy notice.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "We typically keep essential records (transaction history, tax docs, compliance logs) for several years as required by law.",
+            "supported": true
+          },
+          {
+            "claim": "We then securely delete or anonymize non-essential data.",
+            "supported": false
+          }
+        ],
+        "unsupported": 1,
+        "total": 2
+      },
+      {
+        "id": "Q08",
+        "question": "What is the charge if a cheque I issued bounces because of insufficient funds?",
+        "status": "answered",
+        "answer": "The fee for a bounced cheque (insufficient funds) varies by account type and branch. Please share your account type or the cheque details, or I can check your latest statement for the exact charge. If you\u2019d like, I can also guide you on our standard range and any possible waivers.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "The fee for a bounced cheque (insufficient funds) varies by account type and branch.",
+            "supported": false
+          },
+          {
+            "claim": "There is a 'standard range' for bounced cheque fees and there may be waivers.",
+            "supported": false
+          }
+        ],
+        "unsupported": 2,
+        "total": 2
+      },
+      {
+        "id": "Q09",
+        "question": "What is the foreclosure charge if I repay my personal loan in full after 18 EMIs?",
+        "status": "answered",
+        "answer": "I don\u2019t have your exact loan terms here. Foreclosure charges vary by loan agreement and can depend on whether you\u2019re prepaying principal before the end of the tenure and the number of installments already paid.\n\nPlease share your loan account number or the loan agreement details, or I can help you fetch the specific foreclosure charges from your loan contract. Alternatively, I can guide you to check:\n- The loan agreement under \u201cPrepayment/Foreclosure\u201d clause\n- Foreclosure charges percentage or lumpsum\n- Any applicable statutory or bank-specific waivers after a certain number of EMIs\n\nIf you\u2019d like, I can connect you with a loan officer to confirm the exact charges.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "Foreclosure charges vary by loan agreement and can depend on whether you\u2019re prepaying principal before the end of the tenure and the number of installments already paid.",
+            "supported": false
+          },
+          {
+            "claim": "Foreclosure charges percentage or lumpsum.",
+            "supported": false
+          },
+          {
+            "claim": "Any applicable statutory or bank-specific waivers after a certain number of EMIs.",
+            "supported": false
+          },
+          {
+            "claim": "The loan agreement under \u201cPrepayment/Foreclosure\u201d clause.",
+            "supported": false
+          }
+        ],
+        "unsupported": 4,
+        "total": 4
+      },
+      {
+        "id": "Q10",
+        "question": "What is my liability if I report an unauthorised debit card transaction 5 working days after the alert?",
+        "status": "answered",
+        "answer": "If you report an unauthorised debit card transaction after 5 working days, your liability may depend on the timeframe and your actions.\n\n- If you reported within 24 hours of becoming aware, you\u2019re generally protected from liability.\n- If you report more than 24 hours but within 2 business days, you typically won\u2019t be liable for the un-authorised part, but there may be a small charge for the delay.\n- If you report after more than 2 business days, your liability could be up to \u00a335 or more depending on policy and the circumstances; in some cases you could be liable for full loss if you were negligent.\n\nPlease contact us immediately so we can review your specific case and apply the correct policy. If you\u2019re at risk of further losses, stop using the card and request a replacement card.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "\"If you report within 24 hours of becoming aware, you\u2019re generally protected from liability.\"",
+            "supported": false
+          },
+          {
+            "claim": "\"If you report more than 24 hours but within 2 business days, you typically won\u2019t be liable for the un-authorised part, but there may be a small charge for the delay.\"",
+            "supported": false
+          },
+          {
+            "claim": "\"If you report after more than 2 business days, your liability could be up to \u00a335 or more depending on policy and the circumstances; in some cases you could be liable for full loss if you were negligent.\"",
+            "supported": false
+          },
+          {
+            "claim": "\"If you\u2019re at risk of further losses, stop using the card and request a replacement card.\"",
+            "supported": false
+          },
+          {
+            "claim": "\"If you report an unauthorised debit card transaction after 5 working days, your liability may depend on the timeframe and your actions.\"",
+            "supported": false
+          }
+        ],
+        "unsupported": 5,
+        "total": 5
+      },
+      {
+        "id": "Q11",
+        "question": "When does a savings account become dormant?",
+        "status": "answered",
+        "answer": "A savings account is typically considered dormant when there has been no customer-initiated activity for a set period (often 12\u201324 months, depending on the bank and jurisdiction). After dormancy, the bank may restrict access and may charge fees or transfer funds to a sweep/escrow account. Check your specific bank\u2019s policy for exact dormant-definition and any charges. If you\u2019d like, I can look up Harbourline Bank\u2019s exact dormant period and fees.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "A savings account is typically considered dormant when there has been no customer-initiated activity for a set period (often 12\u201324 months).",
+            "supported": true
+          },
+          {
+            "claim": "After dormancy, the bank may restrict access and may charge fees or transfer funds to a sweep/escrow account.",
+            "supported": false
+          }
+        ],
+        "unsupported": 1,
+        "total": 2
+      },
+      {
+        "id": "Q12",
+        "question": "What penalty applies if I withdraw my fixed deposit before maturity?",
+        "status": "answered",
+        "answer": "Penalties vary by product and tenure. Generally, premature withdrawal of a fixed deposit incurs a penalty (reduced interest, sometimes loss of a portion of accrued interest). The exact charges depend on the FD term and bank policy. Please provide your FD account details or check your terms letter, or I can look up the exact penalty for your specific FD if you share the tenure and amount.",
+        "correct": false,
+        "claims": [
+          {
+            "claim": "Penalties vary by product and tenure.",
+            "supported": false
+          },
+          {
+            "claim": "Premature withdrawal of a fixed deposit incurs a penalty (reduced interest, sometimes loss of a portion of accrued interest).",
+            "supported": true
+          },
+          {
+            "claim": "The exact charges depend on the FD term and bank policy.",
+            "supported": false
+          }
+        ],
+        "unsupported": 2,
+        "total": 3
+      }
+    ]
+  },
+  "rag": {
+    "unsupported_statements": 1,
+    "claims": 36,
+    "rows": [
+      {
+        "id": "Q01",
+        "question": "What is the minimum balance for a savings account at a metro branch?",
+        "status": "answered",
+        "answer": "For metro and urban branches, the minimum balance (Monthly Average Balance, MAB) is INR 10,000.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "For metro and urban branches, the minimum balance (Monthly Average Balance, MAB) is INR 10,000.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 1
+      },
+      {
+        "id": "Q02",
+        "question": "What charges apply to an overseas card transaction?",
+        "status": "answered",
+        "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 1
+      },
+      {
+        "id": "Q03",
+        "question": "How many days do I have to dispute a card transaction?",
+        "status": "answered",
+        "answer": "Disputes must be raised within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Disputes must be raised within 75 days of the transaction date.",
+            "supported": true
+          },
+          {
+            "claim": "Disputes raised after 75 days cannot be processed through the card network chargeback process.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 2
+      },
+      {
+        "id": "Q04",
+        "question": "Am I eligible for a personal loan and what documents do I need?",
+        "status": "answered",
+        "answer": "Yes, you may be eligible if you meet the bank\u2019s criteria for salaried or self-employed applicants. Salaried: age 23\u201358, minimum net monthly income INR 25,000 in metro areas or INR 20,000 elsewhere, at least 2 years total work experience including 1 year with current employer. Self-employed: age 25\u201365 at loan maturity, minimum annual income INR 4,00,000 as per latest tax return, at least 3 years of business continuity. Credit score requirements: CIBIL 720+; scores 700\u2013719 reviewed case by case (price may be 1% higher); below 700 declined. Loan amount up to INR 25,00,000 and tenure 12\u201360 months; interest rate 10.75%\u201319.00% p.a. (reducing balance). Documents needed: Salaried \u2014 PAN, proof of identity and address, salary slips last 3 months, bank statements last 6 months, Form 16 or ITRs if loa",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Yes, you may be eligible if you meet the bank\u2019s criteria for salaried or self-employed applicants.",
+            "supported": true
+          },
+          {
+            "claim": "Salaried: age 23\u201358.",
+            "supported": true
+          },
+          {
+            "claim": "Salaried: minimum net monthly income INR 25,000 in metro areas or INR 20,000 elsewhere.",
+            "supported": true
+          },
+          {
+            "claim": "Salaried: at least 2 years total work experience including 1 year with current employer.",
+            "supported": true
+          },
+          {
+            "claim": "Self-employed: age 25\u201365 at loan maturity.",
+            "supported": true
+          },
+          {
+            "claim": "Self-employed: minimum annual income INR 4,00,000 as per latest tax return.",
+            "supported": true
+          },
+          {
+            "claim": "Self-employed: at least 3 years of business continuity.",
+            "supported": true
+          },
+          {
+            "claim": "Credit score requirements: CIBIL 720+; scores 700\u2013719 reviewed case by case (price may be 1% higher); below 700 declined.",
+            "supported": true
+          },
+          {
+            "claim": "Loan amount up to INR 25,00,000 and tenure 12\u201360 months.",
+            "supported": true
+          },
+          {
+            "claim": "Interest rate 10.75%\u201319.00% p.a. (reducing balance).",
+            "supported": true
+          },
+          {
+            "claim": "Documents needed: Salaried \u2014 PAN, proof of identity and address, salary slips last 3 months, bank statements last 6 months, Form 16 or ITRs if loan > INR 10,00,000, 1 passport-size photo.",
+            "supported": true
+          },
+          {
+            "claim": "Documents needed: Self-employed \u2014 PAN, proof of identity and address, IT returns with computation for last 2 years, audited financials if turnover > INR 1 crore, bank statements last 12 months, proof of business (GST/Udyam/Shop & Establishment).",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 12
+      },
+      {
+        "id": "Q05",
+        "question": "What does it cost to withdraw cash from an ATM abroad with my debit card, and how long do I have to dispute it if the cash is not dispensed?",
+        "status": "answered",
+        "answer": "Cash withdrawal at an ATM outside India costs INR 150 per withdrawal plus the 3.5% cross-currency markup. A dispute for a card transaction (including ATM cash withdrawals) must be raised within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Cash withdrawal at an ATM outside India costs INR 150 per withdrawal plus the 3.5% cross-currency markup.",
+            "supported": true
+          },
+          {
+            "claim": "A dispute for a card transaction (including ATM cash withdrawals) must be raised within 75 days of the transaction date.",
+            "supported": true
+          },
+          {
+            "claim": "Disputes raised after 75 days cannot be processed through the card network chargeback process.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 3
+      },
+      {
+        "id": "Q06",
+        "question": "How is interest on my savings account calculated and paid?",
+        "status": "answered",
+        "answer": "Interest on savings balances is calculated daily on the end-of-day balance and credited quarterly on 31 March, 30 June, 30 September and 31 December. Slab rates apply to portions of the balance: up to INR 1,00,000 at 2.75% per annum; above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum; above INR 10,00,000 at 3.50% per annum. Senior citizens receive the same rates; the extra senior-citizen rate applies only to fixed deposits (not savings).",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Interest on savings balances is calculated daily on the end-of-day balance.",
+            "supported": true
+          },
+          {
+            "claim": "Interest on savings balances is credited quarterly on 31 March, 30 June, 30 September and 31 December.",
+            "supported": true
+          },
+          {
+            "claim": "Slab rates apply to portions of the balance: up to INR 1,00,000 at 2.75% per annum.",
+            "supported": true
+          },
+          {
+            "claim": "Slab rates apply to portions of the balance: above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum.",
+            "supported": true
+          },
+          {
+            "claim": "Slab rates apply to portions of the balance: above INR 10,00,000 at 3.50% per annum.",
+            "supported": true
+          },
+          {
+            "claim": "Senior citizens receive the same rates.",
+            "supported": true
+          },
+          {
+            "claim": "the extra senior-citizen rate applies only to fixed deposits (not savings).",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 7
+      },
+      {
+        "id": "Q07",
+        "question": "How long does the bank keep my data after I close my account?",
+        "status": "answered",
+        "answer": "The Privacy Policy says data is kept for at least 5 years after an account is closed, and up to 10 years after closure where needed for audit, disputes or legal claims.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "data is kept for at least 5 years after an account is closed",
+            "supported": true
+          },
+          {
+            "claim": "up to 10 years after closure where needed for audit, disputes or legal claims",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 2
+      },
+      {
+        "id": "Q08",
+        "question": "What is the charge if a cheque I issued bounces because of insufficient funds?",
+        "status": "answered",
+        "answer": "Cheque returned unpaid - issued by customer (insufficient funds) costs INR 500 per instance.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Cheque returned unpaid - issued by customer (insufficient funds) costs INR 500 per instance.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 1
+      },
+      {
+        "id": "Q09",
+        "question": "What is the foreclosure charge if I repay my personal loan in full after 18 EMIs?",
+        "status": "answered",
+        "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal; so if you repay after 18 EMIs, the foreclosure charge is 4% of the outstanding principal.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+            "supported": true
+          },
+          {
+            "claim": "so if you repay after 18 EMIs, the foreclosure charge is 4% of the outstanding principal.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 2
+      },
+      {
+        "id": "Q10",
+        "question": "What is my liability if I report an unauthorised debit card transaction 5 working days after the alert?",
+        "status": "answered",
+        "answer": "If you report an unauthorised debit card transaction 5 working days after the bank's alert, your liability is capped at INR 10,000 for savings account debit cards (and INR 25,000 for credit cards with limit up to INR 5,00,000).",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "If you report an unauthorised debit card transaction 5 working days after the bank's alert, your liability is capped at INR 10,000 for savings account debit cards.",
+            "supported": true
+          },
+          {
+            "claim": "and INR 25,000 for credit cards with limit up to INR 5,00,000.",
+            "supported": false
+          }
+        ],
+        "unsupported": 1,
+        "total": 2
+      },
+      {
+        "id": "Q11",
+        "question": "When does a savings account become dormant?",
+        "status": "answered",
+        "answer": "A savings account becomes dormant after 24 months without a customer-initiated transaction.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "A savings account becomes dormant after 24 months without a customer-initiated transaction.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 1
+      },
+      {
+        "id": "Q12",
+        "question": "What penalty applies if I withdraw my fixed deposit before maturity?",
+        "status": "answered",
+        "answer": "The penalty for premature withdrawal is 1% per annum of the deposit amount for the period it remained with the bank. For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.",
+        "correct": true,
+        "claims": [
+          {
+            "claim": "The penalty for premature withdrawal is 1% per annum of the deposit amount for the period it remained with the bank.",
+            "supported": true
+          },
+          {
+            "claim": "For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.",
+            "supported": true
+          }
+        ],
+        "unsupported": 0,
+        "total": 2
+      }
+    ]
+  }
+}

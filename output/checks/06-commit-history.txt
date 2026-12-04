@@ -1,0 +1,13 @@
+$ git log --format='%h %ad %s' --date=short
+64b35f1 2026-12-04 Add PowerPoint version of the final presentation (17 slides with speaker notes)
+afd103f 2026-12-04 Redesign web UI: nature theme with sign-in and registration, customer dashboard and admin view
+fcf2897 2026-12-04 Add screenshots of the full demo run through the web UI
+7876f03 2026-12-04 Add final presentation deck source, record clean-clone verification
+bf1f6c5 2026-12-04 Add Foundry agent service principal setup, Qdrant screenshots and direct Azure blob listing
+68849aa 2026-12-04 Add experiment results E1-E6, API evaluation and smoke-run evidence, finish docs
+e9c561d 2026-12-04 Add AI assistant evaluation, tests, docs and evidence tooling
+6d0065a 2026-12-04 Add .gitattributes: LF line endings, binary documents
+5c46811 2026-12-04 Rebuild core banking microservices with own databases, outbox events and gateway
+
+
+RESULT: PASS

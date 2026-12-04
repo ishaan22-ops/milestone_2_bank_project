@@ -1,0 +1,81 @@
+Clean-clone verification, 2026-12-04 11:43 UTC
+
+$ git clone <repo> cleanclone   (local repository, commit bacf126)
+cloned: 10 commits, 149 files
+$ copy .env (the only file added; it is git-ignored)
+
+(main stack stopped to free ports 8000/6333/15672; its volumes are kept)
+$ docker compose build --no-cache
+build exit code: 0
+$ docker compose up -d
+up exit code: 0
+$ docker compose ps
+SERVICE                STATUS
+account-db             Up 56 seconds (healthy)
+account-service        Up 39 seconds (healthy)
+ai-assistant-service   Up 20 seconds (healthy)
+ai-db                  Up About a minute (healthy)
+api-gateway            Up 7 seconds (healthy)
+auth-db                Up 56 seconds (healthy)
+auth-service           Up 26 seconds (healthy)
+customer-db            Up About a minute (healthy)
+customer-service       Up 46 seconds (healthy)
+document-service       Up About a minute (healthy)
+notification-db        Up About a minute (healthy)
+notification-service   Up 27 seconds (healthy)
+qdrant                 Up About a minute (healthy)
+rabbitmq               Up About a minute (healthy)
+transaction-db         Up About a minute (healthy)
+transaction-service    Up 26 seconds (healthy)
+healthy containers: 16 / 16
+
+$ curl -s localhost:8000/health
+{"status":"ok","service":"api-gateway","services":{"auth":{"status":"ok","checks":{"database":true,"broker":true}},"customer":{"status":"ok","checks":{"database":true}},"account":{"status":"ok","checks":{"database":true}},"transaction":{"status":"ok","checks":{"database":true,"broker":true}},"notifi
+
+$ python scripts/seed_documents.py
+      "chunks": 4
+    },
+    {
+      "blob_path": "bank-policies/savings-account-terms.pdf",
+      "chunks": 4
+    }
+  ]
+}
+
+$ python scripts/smoke_test.py
+[PASS] all services healthy (GET /health)
+[PASS] B1 protected endpoint without token -> 401
+[PASS] B1 protected endpoint with valid token -> 200
+[PASS] B1 invalid token -> 401
+[PASS] B2 open accounts (number generated, balance 0.00)
+[PASS] B3 deposit updates balance
+[PASS] B3 withdrawal updates balance
+[PASS] B3 withdrawal above balance rejected with clear message
+[PASS] B4 transfer moves money atomically (A 6500.00, B 2500.00)
+[PASS] B4 same requestId replayed, no double debit
+[PASS] B5 statement newest first with running balance (date filtered)
+[PASS] B5 date filter excludes out-of-range entries
+[PASS] B6 notification recorded for both parties (via RabbitMQ)
+[PASS] B6 login event recorded as notification
+[PASS] B7 customer A reading customer B's account -> 403
+[PASS] B7 customer A reading customer B's statement -> 403
+[PASS] B7 customer A withdrawing from B's account -> 403
+[PASS] internal routes are not exposed by the gateway
+[PASS] customer cannot upload documents (ADMIN only) -> 403
+[PASS] ingestion of base documents
+[PASS] ADMIN uploads new policy document to Blob
+[PASS] new document chunks indexed in vector DB
+[PASS] re-ingestion does not duplicate chunks
+[PASS] AI answers from the new document with citation
+[PASS] question not in documents -> safe 'not found'
+[PASS] explain transactions uses get_recent_transactions tool
+[PASS] agent cannot read another customer's account (tool scoped to caller)
+[PASS] PII + injection message is blocked
+[PASS] card number masked before model (pii_masked = CARD_NUMBER)
+[PASS] audit log entries written for blocked + masked requests
+[PASS] audit log contains no unmasked card number
+[PASS] token usage aggregated
+
+32/32 checks passed
+smoke exit code: 0
+main stack restarted

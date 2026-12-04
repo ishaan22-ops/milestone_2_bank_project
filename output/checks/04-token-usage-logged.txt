@@ -1,0 +1,7 @@
+audit records read: 102
+records with token counts: 59
+answered requests (model was called) without token counts: 0
+requests refused by a guardrail before the model record 0 tokens by design (no model call)
+usage summary: GET /ai/usage -> {"requests_total": 102, "requests_that_called_the_model": 59, "tokens": {"prompt": 62743, "completion": 15807, "reasoning": 9152, "total": 98382, "embedding": 19832}, "avg_tokens_per_model_request": 1667.5, "estimated_cost_usd_total": 0.009857, "estimated_cost_usd_per_1000_questions": 0.1671, "avg_latency_ms": 4786.5, "by_endpoint": [{"endpoint": "chat->explain", "requests": 2, "avg_total_tokens": 3239.5, "cost_per_1000_usd": 0.6}, {"endpoint": "ingest", "requests": 9, "avg_total_tokens": 2148.0, "cost_per_1000_usd": 0.043}, {"endpoint": "explain", "requests": 12, "avg_total_tokens": 2158.4, "cost_per_1000_usd": 0.3979}, {"endpoint": "chat", "requests": 36, "avg_total_tokens": 1296.4, "cost_
+
+RESULT: PASS

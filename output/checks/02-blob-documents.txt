@@ -1,0 +1,10 @@
+GET /documents (document-service, reads the Azure Blob container) -> HTTP 200
+documents: 6
+  - card-dispute-procedure.pdf
+  - fees-and-charges-schedule.pdf
+  - fixed-deposit-policy.pdf
+  - loan-eligibility-policy.docx
+  - privacy-policy.txt
+  - savings-account-terms.pdf
+
+RESULT: PASS

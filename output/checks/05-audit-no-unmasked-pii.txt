@@ -1,0 +1,5 @@
+live audit records scanned: 102; records where PII was masked: 13
+unmasked card / Aadhaar / email / phone found in live records: 0
+docs/evidence/audit-sample.json unmasked card / Aadhaar / phone: 0
+
+RESULT: PASS

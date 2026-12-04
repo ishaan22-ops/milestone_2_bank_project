@@ -1,0 +1,7 @@
+points before re-ingestion: 24 (collection bank_policies, status green)
+POST /ai/ingest -> HTTP 200
+ingestion report: {"summary": {"blobs_seen": 6, "by_status": {"unchanged": 6}, "removed_blobs": 0, "points_in_collection": 24}, "documents": [{"document": "card-dispute-procedure.pdf", "status": "unchanged", "chunks": 4}, {"document": "fees-and-charges-schedule.pdf", "status": "unchanged", "chunks": 5}, {"document": "fixed-deposit-policy.pdf", "status": "unchanged", "chunks": 3}, {"document": "loan-eligibility-policy.docx", "status": "unchanged", "chunks": 4}, {"document": "privacy-policy.txt", "status": "unchanged", "chunks": 4}, {"document": "savings-account-terms.pdf", "status": "unchanged", "chunks": 4}], "removed": [], "container": "bank-policies", "collection": "bank_policies", "duration_ms": 1561.6, "usage": {"prompt_tokens": 0, "completion_tokens": 0, "reasoning_tokens": 0, "total_tokens": 0, "embedding_tokens": 0, "model_calls": 0, "estimated_cost_usd": 0.0}, "chunking": {"size_tokens": 200, "ove
+points after re-ingestion: 24
+same count: unchanged blobs are skipped by ETag and chunk IDs are uuid5(blob path + chunk index)
+
+RESULT: PASS

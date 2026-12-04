@@ -180,6 +180,10 @@ Self-registration always creates a CUSTOMER.
 
 ## 9. Evidence for the submission
 
+**Start with [`output/`](output/README.md):** the submission checklist with every item ticked and linked
+to its evidence, fresh verification reports (`output/checks/`), all screenshots (web UI, demo run,
+Azure, Docker, Swagger, RabbitMQ, Qdrant, test runs) and the final presentation as PPTX and PDF.
+
 All evidence is in [`docs/evidence/`](docs/evidence/): smoke run, RAG test results, guardrail results,
 audit sample, usage and cost, ingestion log, vector DB stats, a blob listing taken straight from Azure,
 Qdrant dashboard screenshots (`screenshots/`), and 14 screenshots of the 10-step demo run through

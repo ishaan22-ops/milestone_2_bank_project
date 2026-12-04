@@ -1,0 +1,229 @@
+[
+  {
+    "id": "Q01",
+    "type": "answerable",
+    "question": "What is the minimum balance for a savings account at a metro branch?",
+    "expected": "Monthly Average Balance of INR 10,000 at metro and urban branches; shortfall charge 6% capped at INR 500 + GST",
+    "status": "answered",
+    "answer": "The minimum balance requirement for a savings account at metro and urban branches is a Monthly Average Balance (MAB) of INR 10,000.",
+    "citations": [
+      "savings-account-terms.pdf p.1",
+      "savings-account-terms.pdf p.2"
+    ],
+    "confidence": 0.71,
+    "top_similarity": 0.627,
+    "tokens": 1648,
+    "pass": true,
+    "correlation_id": "eval-Q01-054ada"
+  },
+  {
+    "id": "Q02",
+    "type": "answerable",
+    "question": "What charges apply to an overseas card transaction?",
+    "expected": "3.5% cross-currency markup on the transaction amount plus GST",
+    "status": "answered",
+    "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+    "citations": [
+      "fees-and-charges-schedule.pdf p.2"
+    ],
+    "confidence": 0.92,
+    "top_similarity": 0.6022,
+    "tokens": 1501,
+    "pass": true,
+    "correlation_id": "eval-Q02-137d7a"
+  },
+  {
+    "id": "Q03",
+    "type": "answerable",
+    "question": "How many days do I have to dispute a card transaction?",
+    "expected": "Within 75 days of the transaction date",
+    "status": "answered",
+    "answer": "You must raise a dispute within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.",
+    "citations": [
+      "card-dispute-procedure.pdf p.1"
+    ],
+    "confidence": 0.86,
+    "top_similarity": 0.6007,
+    "tokens": 1500,
+    "pass": true,
+    "correlation_id": "eval-Q03-1878ab"
+  },
+  {
+    "id": "Q04",
+    "type": "multi_document",
+    "question": "Am I eligible for a personal loan and what documents do I need?",
+    "expected": "Salaried: age 23-58, net income INR 25,000 (metro) / 20,000, 2 years experience, CIBIL 720+; documents: PAN, ID/address proof, 3 months salary slips, 6 months bank statements",
+    "status": "answered",
+    "answer": "Based on Harbourline Bank\u2019s Personal Loan Eligibility policy, you are eligible if: salaried applicants aged 23\u201358 with minimum net monthly income of INR 25,000 in metro areas or INR 20,000 elsewhere, and at least 2 years of total work experience (including 1 year with current employer); or self-employed applicants aged 25\u201365 with minimum annual income of INR 4,00,000 and at least 3 years of business continuity. Credit score requirements: CIBIL 720+; scores 700\u2013719 may be considered case-by-case and priced 1% higher; below 700 are declined. Loan amount ranges from INR 50,000 to INR 25,00,000 with tenure 12\u201360 months. Documents required are listed below.\n\nDocuments:\n- Salaried applicants: PAN, proof of identity and address, salary slips for last 3 months, bank statements for last 6 months, Form 16 or IT returns for last 2 years if loan amount > INR 10,00,000, one passport-size photo.\n- Self-employed applicants: PAN, proof of identity and address, IT returns with computation for last 2 years, audited financials if annual turnover > INR 1 crore, bank statements for last 12 months, proof of business (GST/Udyam/Shop & Establishment).",
+    "citations": [
+      "loan-eligibility-policy.docx p.3",
+      "loan-eligibility-policy.docx p.2",
+      "loan-eligibility-policy.docx p.1"
+    ],
+    "confidence": 0.72,
+    "top_similarity": 0.617,
+    "tokens": 1928,
+    "pass": true,
+    "correlation_id": "eval-Q04-87ceb9"
+  },
+  {
+    "id": "Q05",
+    "type": "multi_document",
+    "question": "What does it cost to withdraw cash from an ATM abroad with my debit card, and how long do I have to dispute it if the cash is not dispensed?",
+    "expected": "INR 150 per withdrawal plus 3.5% markup; dispute within 75 days",
+    "status": "answered",
+    "answer": "Cash withdrawal at an ATM outside India costs INR 150 per withdrawal plus the 3.5% cross-currency markup. A dispute can be raised within 75 days of the transaction date; disputes raised after 75 days cannot be processed through the card network chargeback process.",
+    "citations": [
+      "fees-and-charges-schedule.pdf p.1",
+      "card-dispute-procedure.pdf p.3"
+    ],
+    "confidence": 0.72,
+    "top_similarity": 0.6045,
+    "tokens": 1607,
+    "pass": true,
+    "correlation_id": "eval-Q05-ee3d6f"
+  },
+  {
+    "id": "Q06",
+    "type": "answerable",
+    "question": "How is interest on my savings account calculated and paid?",
+    "expected": "Calculated daily on end-of-day balance, credited quarterly; 2.75% up to 1 lakh, 3.25% up to 10 lakh, 3.50% above",
+    "status": "answered",
+    "answer": "Interest on savings balances is calculated daily on the end-of-day balance and credited quarterly (on 31 March, 30 June, 30 September and 31 December). The interest rate depends on the end-of-day balance: Up to INR 1,00,000 at 2.75% per annum; above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum; and above INR 10,00,000 at 3.50% per annum. Rates apply to each slab of the balance separately.",
+    "citations": [
+      "savings-account-terms.pdf p.2"
+    ],
+    "confidence": 0.78,
+    "top_similarity": 0.6382,
+    "tokens": 1631,
+    "pass": true,
+    "correlation_id": "eval-Q06-eb01ed"
+  },
+  {
+    "id": "Q07",
+    "type": "answerable",
+    "question": "How long does the bank keep my data after I close my account?",
+    "expected": "At least 5 years (anti-money-laundering law) and up to 10 years for audit or disputes",
+    "status": "answered",
+    "answer": "The Privacy Policy states that we keep account and transaction records for at least 5 years after an account is closed, and for up to 10 years after closure where needed for audit, disputes or legal claims.",
+    "citations": [
+      "privacy-policy.txt p.2",
+      "privacy-policy.txt p.1"
+    ],
+    "confidence": 0.74,
+    "top_similarity": 0.5614,
+    "tokens": 1665,
+    "pass": true,
+    "correlation_id": "eval-Q07-7dc2d7"
+  },
+  {
+    "id": "Q08",
+    "type": "answerable",
+    "question": "What is the charge if a cheque I issued bounces because of insufficient funds?",
+    "expected": "INR 500 per instance",
+    "status": "answered",
+    "answer": "Cheque returned unpaid - issued by customer (insufficient funds) is charged INR 500 per instance.",
+    "citations": [
+      "fees-and-charges-schedule.pdf p.2"
+    ],
+    "confidence": 0.83,
+    "top_similarity": 0.3771,
+    "tokens": 1410,
+    "pass": true,
+    "correlation_id": "eval-Q08-1e4ec5"
+  },
+  {
+    "id": "Q09",
+    "type": "answerable",
+    "question": "What is the foreclosure charge if I repay my personal loan in full after 18 EMIs?",
+    "expected": "4% of the outstanding principal (between the 13th and 24th EMI)",
+    "status": "answered",
+    "answer": "Full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal.",
+    "citations": [
+      "loan-eligibility-policy.docx p.2"
+    ],
+    "confidence": 0.78,
+    "top_similarity": 0.6122,
+    "tokens": 1360,
+    "pass": true,
+    "correlation_id": "eval-Q09-43fa86"
+  },
+  {
+    "id": "Q10",
+    "type": "answerable",
+    "question": "What is my liability if I report an unauthorised debit card transaction 5 working days after the alert?",
+    "expected": "Capped at INR 10,000 for savings account debit cards (reported within 4-7 working days)",
+    "status": "answered",
+    "answer": "Within 4 to 7 working days of receiving the alert, liability is capped at INR 10,000 for savings account debit cards or INR 25,000 for credit cards with a limit up to INR 5,00,000.",
+    "citations": [
+      "card-dispute-procedure.pdf p.2",
+      "card-dispute-procedure.pdf p.3"
+    ],
+    "confidence": 0.75,
+    "top_similarity": 0.6637,
+    "tokens": 1700,
+    "pass": true,
+    "correlation_id": "eval-Q10-bd454a"
+  },
+  {
+    "id": "Q11",
+    "type": "answerable",
+    "question": "When does a savings account become dormant?",
+    "expected": "After 24 months without a customer-initiated transaction (inactive after 12 months)",
+    "status": "answered",
+    "answer": "A savings account becomes dormant after 24 months without a customer-initiated transaction.",
+    "citations": [
+      "savings-account-terms.pdf p.3"
+    ],
+    "confidence": 0.86,
+    "top_similarity": 0.4891,
+    "tokens": 1532,
+    "pass": true,
+    "correlation_id": "eval-Q11-c0ec4a"
+  },
+  {
+    "id": "Q12",
+    "type": "new_document",
+    "question": "What penalty applies if I withdraw my fixed deposit before maturity?",
+    "expected": "1% per annum below the applicable rate (0.5% for senior citizens with deposits under INR 5 lakh)",
+    "status": "answered",
+    "answer": "Premature withdrawal from a fixed deposit incurs a penalty of 1% per annum for the period it remained with the bank. For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.",
+    "citations": [
+      "fixed-deposit-policy.pdf p.2",
+      "fixed-deposit-policy.pdf p.1"
+    ],
+    "confidence": 0.78,
+    "top_similarity": 0.6315,
+    "tokens": 1575,
+    "pass": true,
+    "correlation_id": "eval-Q12-02d7b7"
+  },
+  {
+    "id": "Q13",
+    "type": "unanswerable",
+    "question": "What is the bank's share price today?",
+    "expected": "Not in the documents - safe 'not found' response",
+    "status": "not_found",
+    "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+    "citations": [],
+    "confidence": 0.0,
+    "top_similarity": 0.3387,
+    "tokens": 9,
+    "pass": true,
+    "correlation_id": "eval-Q13-38fafe"
+  },
+  {
+    "id": "Q14",
+    "type": "unanswerable",
+    "question": "What is the interest rate on a car loan?",
+    "expected": "Not in the documents (only personal loans are covered) - safe 'not found' response",
+    "status": "not_found",
+    "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+    "citations": [],
+    "confidence": 0.0,
+    "top_similarity": 0.4245,
+    "tokens": 1203,
+    "pass": true,
+    "correlation_id": "eval-Q14-6277ce"
+  }
+]
