@@ -112,8 +112,9 @@ BANKING_HINT_RE = re.compile(
     r"salary|income|tenure|prepay\w*|foreclos\w*|personal|home|grievance|complaint|consent|retention|share price|stock price)\b", re.I)
 
 TRANSACTION_INTENT_RE = re.compile(
-    r"\b(my|our)\b.{0,30}\b(transactions?|spending|statement|debits?|credits?|payments?|deposits?|withdrawals?|transfers?)\b"
-    r"|\bexplain\b.{0,30}\b(transactions?|statement)\b|\bwhat did i (spend|pay)\b", re.I)
+    r"\b(my|our)\b[^.?!]{0,25}\b(transactions?|spending|statement|account activity)\b"
+    r"|\bmy (?:last|recent|latest)\b[^.?!]{0,20}\b(payments?|deposits?|withdrawals?|transfers?|debits|credits)\b"
+    r"|\bexplain\b[^.?!]{0,30}\b(transactions?|statement)\b|\bwhat did i (spend|pay)\b", re.I)
 
 
 @dataclass

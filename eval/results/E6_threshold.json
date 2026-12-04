@@ -1,0 +1,120 @@
+{
+  "scores": [
+    {
+      "id": "Q01",
+      "type": "answerable",
+      "top_score": 0.627,
+      "top_doc": "savings-account-terms.pdf"
+    },
+    {
+      "id": "Q02",
+      "type": "answerable",
+      "top_score": 0.6022,
+      "top_doc": "fees-and-charges-schedule.pdf"
+    },
+    {
+      "id": "Q03",
+      "type": "answerable",
+      "top_score": 0.6007,
+      "top_doc": "card-dispute-procedure.pdf"
+    },
+    {
+      "id": "Q04",
+      "type": "multi_document",
+      "top_score": 0.617,
+      "top_doc": "loan-eligibility-policy.docx"
+    },
+    {
+      "id": "Q05",
+      "type": "multi_document",
+      "top_score": 0.6045,
+      "top_doc": "card-dispute-procedure.pdf"
+    },
+    {
+      "id": "Q06",
+      "type": "answerable",
+      "top_score": 0.6382,
+      "top_doc": "savings-account-terms.pdf"
+    },
+    {
+      "id": "Q07",
+      "type": "answerable",
+      "top_score": 0.5615,
+      "top_doc": "privacy-policy.txt"
+    },
+    {
+      "id": "Q08",
+      "type": "answerable",
+      "top_score": 0.377,
+      "top_doc": "card-dispute-procedure.pdf"
+    },
+    {
+      "id": "Q09",
+      "type": "answerable",
+      "top_score": 0.6122,
+      "top_doc": "loan-eligibility-policy.docx"
+    },
+    {
+      "id": "Q10",
+      "type": "answerable",
+      "top_score": 0.6637,
+      "top_doc": "card-dispute-procedure.pdf"
+    },
+    {
+      "id": "Q11",
+      "type": "answerable",
+      "top_score": 0.4891,
+      "top_doc": "savings-account-terms.pdf"
+    },
+    {
+      "id": "Q12",
+      "type": "new_document",
+      "top_score": 0.6314,
+      "top_doc": "fixed-deposit-policy.pdf"
+    },
+    {
+      "id": "Q13",
+      "type": "unanswerable",
+      "top_score": 0.3388,
+      "top_doc": "fees-and-charges-schedule.pdf"
+    },
+    {
+      "id": "Q14",
+      "type": "unanswerable",
+      "top_score": 0.4245,
+      "top_doc": "loan-eligibility-policy.docx"
+    }
+  ],
+  "sweep": {
+    "0.3": {
+      "answerable_reaching_model": 12,
+      "of": 12,
+      "unanswerable_gated": 0,
+      "of_unanswerable": 2
+    },
+    "0.35": {
+      "answerable_reaching_model": 12,
+      "of": 12,
+      "unanswerable_gated": 1,
+      "of_unanswerable": 2
+    },
+    "0.4": {
+      "answerable_reaching_model": 11,
+      "of": 12,
+      "unanswerable_gated": 1,
+      "of_unanswerable": 2
+    },
+    "0.45": {
+      "answerable_reaching_model": 11,
+      "of": 12,
+      "unanswerable_gated": 2,
+      "of_unanswerable": 2
+    },
+    "0.5": {
+      "answerable_reaching_model": 10,
+      "of": 12,
+      "unanswerable_gated": 2,
+      "of_unanswerable": 2
+    }
+  }
+}

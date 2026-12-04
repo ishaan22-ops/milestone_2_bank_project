@@ -50,10 +50,10 @@ class Settings:
     collection: str = field(default_factory=lambda: os.getenv("QDRANT_COLLECTION", "bank_policies"))
 
     # RAG
-    chunk_size_tokens: int = field(default_factory=lambda: _int("CHUNK_SIZE_TOKENS", 600))
-    chunk_overlap_tokens: int = field(default_factory=lambda: _int("CHUNK_OVERLAP_TOKENS", 80))
+    chunk_size_tokens: int = field(default_factory=lambda: _int("CHUNK_SIZE_TOKENS", 200))
+    chunk_overlap_tokens: int = field(default_factory=lambda: _int("CHUNK_OVERLAP_TOKENS", 30))
     top_k: int = field(default_factory=lambda: _int("TOP_K", 4))
-    similarity_threshold: float = field(default_factory=lambda: _float("SIMILARITY_THRESHOLD", 0.40))
+    similarity_threshold: float = field(default_factory=lambda: _float("SIMILARITY_THRESHOLD", 0.35))
 
     # Generation: policy Q&A (RAG)
     temperature: float | None = field(default_factory=lambda: _opt_float("TEMPERATURE", 0.0))

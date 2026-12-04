@@ -1,0 +1,2349 @@
+{
+  "plain": {
+    "summary": {
+      "questions": 14,
+      "accuracy": 0.857,
+      "format_compliance": 0.0,
+      "citation_hit_rate": 0.0
+    },
+    "rows": [
+      {
+        "id": "Q01",
+        "type": "answerable",
+        "question": "What is the minimum balance for a savings account at a metro branch?",
+        "status": "answered",
+        "answer": "INR 10,000 per month (Monthly Average Balance) for metro and urban branches. If not maintained, the charge is 6% of the shortfall, subject to a monthly maximum of INR 500 + GST.",
+        "raw_output": "INR 10,000 per month (Monthly Average Balance) for metro and urban branches. If not maintained, the charge is 6% of the shortfall, subject to a monthly maximum of INR 500 + GST.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.627
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.5597
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.4953
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.3903
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 792,
+          "completion_tokens": 55,
+          "reasoning_tokens": 0,
+          "total_tokens": 861,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 2048,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q02",
+        "type": "answerable",
+        "question": "What charges apply to an overseas card transaction?",
+        "status": "answered",
+        "answer": "An overseas (foreign-currency) card transaction is charged a cross-currency markup of 3.5% of the transaction amount, plus GST (18%) on that markup. This applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+        "raw_output": "An overseas (foreign-currency) card transaction is charged a cross-currency markup of 3.5% of the transaction amount, plus GST (18%) on that markup. This applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.6022
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.5829
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.4294
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 3,
+            "score": 0.4012
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 663,
+          "completion_tokens": 68,
+          "reasoning_tokens": 0,
+          "total_tokens": 740,
+          "embedding_tokens": 9,
+          "calls": 2
+        },
+        "latency_ms": 1414,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q03",
+        "type": "answerable",
+        "question": "How many days do I have to dispute a card transaction?",
+        "status": "answered",
+        "answer": "You have up to 75 days from the transaction date to raise a dispute.\n\nNotes:\n- Disputes must be raised within 75 days to be processed through the card network chargeback process.\n- You can raise a dispute via the mobile app (Cards > Dispute a transaction), by calling the 24x7 helpline at 1800-209-4455, or at a branch using form CD-7.\n- If the dispute involves fraud, a signed fraud declaration must reach the bank within 7 days of reporting. If you suspect fraud, block the card immediately.",
+        "raw_output": "You have up to 75 days from the transaction date to raise a dispute.\n\nNotes:\n- Disputes must be raised within 75 days to be processed through the card network chargeback process.\n- You can raise a dispute via the mobile app (Cards > Dispute a transaction), by calling the 24x7 helpline at 1800-209-4455, or at a branch using form CD-7.\n- If the dispute involves fraud, a signed fraud declaration must reach the bank within 7 days of reporting. If you suspect fraud, block the card immediately.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.6007
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.5816
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.551
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.3721
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 668,
+          "completion_tokens": 128,
+          "reasoning_tokens": 0,
+          "total_tokens": 808,
+          "embedding_tokens": 12,
+          "calls": 2
+        },
+        "latency_ms": 2103,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q04",
+        "type": "multi_document",
+        "question": "Am I eligible for a personal loan and what documents do I need?",
+        "status": "answered",
+        "answer": "To assess eligibility for a Harbourline Bank Personal Loan, you can compare your details with the policy:\n\nEligibility criteria\n\n- Salaried applicants:\n  - Age: 23 to 58 years at application\n  - Minimum net monthly income: INR 25,000 in metro cities; INR 20,000 elsewhere\n  - Total work experience: at least 2 years, including at least 1 year with current employer\n\n- Self-employed applicants:\n  - Age: 25 to 65 years at loan maturity\n  - Minimum annual income: INR 4,00,000 as per latest income tax return\n  - Business continuity: at least 3 years\n\nCredit score\n\n- CIBIL score 720 or above: eligible",
+        "raw_output": "To assess eligibility for a Harbourline Bank Personal Loan, you can compare your details with the policy:\n\nEligibility criteria\n\n- Salaried applicants:\n  - Age: 23 to 58 years at application\n  - Minimum net monthly income: INR 25,000 in metro cities; INR 20,000 elsewhere\n  - Total work experience: at least 2 years, including at least 1 year with current employer\n\n- Self-employed applicants:\n  - Age: 25 to 65 years at loan maturity\n  - Minimum annual income: INR 4,00,000 as per latest income tax return\n  - Business continuity: at least 3 years\n\nCredit score\n\n- CIBIL score 720 or above: eligible (standard pricing)\n- Score 700\u2013719: reviewed case by case; may be approved with 1% higher pricing\n- Score below 700: declined\n\nLoan terms\n\n- Loan amount: INR 50,000 to INR 25,00,000\n- Tenure: 12 to 6",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 3,
+            "score": 0.617
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.605
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.4503
+          },
+          {
+            "doc": "privacy-policy.txt",
+            "page": 1,
+            "score": 0.381
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 816,
+          "completion_tokens": 648,
+          "reasoning_tokens": 0,
+          "total_tokens": 1478,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 5073,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q05",
+        "type": "multi_document",
+        "question": "What does it cost to withdraw cash from an ATM abroad with my debit card, and how long do I have to dispute it if the cash is not dispensed?",
+        "status": "answered",
+        "answer": "- Cost to withdraw cash from an ATM abroad with your debit card:\n  - INR 150 per withdrawal plus a 3.5% cross-currency markup.\n\n- Time to dispute if the cash is not dispensed:\n  - You can raise a dispute within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.\n\nIf you need steps to raise the dispute, you can use the mobile app (Cards > Dispute a transaction), call the 24x7 helpline, or visit a branch with the CD-7 form.",
+        "raw_output": "- Cost to withdraw cash from an ATM abroad with your debit card:\n  - INR 150 per withdrawal plus a 3.5% cross-currency markup.\n\n- Time to dispute if the cash is not dispensed:\n  - You can raise a dispute within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.\n\nIf you need steps to raise the dispute, you can use the mobile app (Cards > Dispute a transaction), call the 24x7 helpline, or visit a branch with the CD-7 form.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.6045
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.5566
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.4961
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.4636
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 717,
+          "completion_tokens": 132,
+          "reasoning_tokens": 0,
+          "total_tokens": 882,
+          "embedding_tokens": 33,
+          "calls": 2
+        },
+        "latency_ms": 2257,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q06",
+        "type": "answerable",
+        "question": "How is interest on my savings account calculated and paid?",
+        "status": "answered",
+        "answer": "Interest on savings balances is calculated daily on the end-of-day balance and credited quarterly on 31 March, 30 June, 30 September and 31 December.\n\n- Slab-based rates apply to portions of the balance in each slab:\n  - Up to INR 1,00,000: 2.75% per annum\n  - Above INR 1,00,000 up to INR 10,00,000: 3.25% per annum\n  - Above INR 10,00,000: 3.50% per annum\n- The rate applied is the corresponding rate for the portion of the balance that falls in each slab; essentially you earn interest at the appropriate rate for each portion of your daily end-of-day balance.\n- Senior citizens receive the same s",
+        "raw_output": "Interest on savings balances is calculated daily on the end-of-day balance and credited quarterly on 31 March, 30 June, 30 September and 31 December.\n\n- Slab-based rates apply to portions of the balance in each slab:\n  - Up to INR 1,00,000: 2.75% per annum\n  - Above INR 1,00,000 up to INR 10,00,000: 3.25% per annum\n  - Above INR 10,00,000: 3.50% per annum\n- The rate applied is the corresponding rate for the portion of the balance that falls in each slab; essentially you earn interest at the appropriate rate for each portion of your daily end-of-day balance.\n- Senior citizens receive the same savings rates as regular customers; any additional senior-citizen rate applies only to fixed deposits, not savings accounts.\n\nIf you have further questions about calculation specifics (e.g., handling o",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.6382
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.4978
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.437
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.3987
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 710,
+          "completion_tokens": 224,
+          "reasoning_tokens": 0,
+          "total_tokens": 945,
+          "embedding_tokens": 11,
+          "calls": 2
+        },
+        "latency_ms": 2386,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q07",
+        "type": "answerable",
+        "question": "How long does the bank keep my data after I close my account?",
+        "status": "answered",
+        "answer": "Based on the privacy policy details provided, the document states:\n\n- The bank keeps account and transaction records for at least 5 years after an account is closed, as required by anti-money-laundering law.\n- It may keep data for up to 10 years after closure where needed for audits, disputes, or legal claims.\n- Marketing consent records are kept for 3 years after consent is withdrawn.\n\nTherefore, after you close your account, the bank will retain your data for a minimum of 5 years, and potentially up to 10 years in certain circumstances. Marketing consent-related data would remain for 3 years",
+        "raw_output": "Based on the privacy policy details provided, the document states:\n\n- The bank keeps account and transaction records for at least 5 years after an account is closed, as required by anti-money-laundering law.\n- It may keep data for up to 10 years after closure where needed for audits, disputes, or legal claims.\n- Marketing consent records are kept for 3 years after consent is withdrawn.\n\nTherefore, after you close your account, the bank will retain your data for a minimum of 5 years, and potentially up to 10 years in certain circumstances. Marketing consent-related data would remain for 3 years after consent withdrawal. If you need a precise retention period for a specific data type, you may want to contact the bank\u2019s privacy office for a formal clarification.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "privacy-policy.txt",
+            "page": 2,
+            "score": 0.5614
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.4811
+          },
+          {
+            "doc": "privacy-policy.txt",
+            "page": 1,
+            "score": 0.4514
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.397
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 805,
+          "completion_tokens": 166,
+          "reasoning_tokens": 0,
+          "total_tokens": 985,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 2184,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q08",
+        "type": "answerable",
+        "question": "What is the charge if a cheque I issued bounces because of insufficient funds?",
+        "status": "answered",
+        "answer": "From the Fees and Charges schedule (S3/S4), the charge for a cheque issued by you that is returned unpaid due to insufficient funds is:\n\n- INR 500 per instance\n\nThis is listed under Account services: Cheque deposited by customer and returned unpaid is INR 150 per instance, but the question asks about a cheque you issued that bounces. The relevant item is:\n- Cheque returned unpaid - issued by customer (insufficient funds) | INR 500 per instance\n\nSo: INR 500 per bounced cheque you issued due to insufficient funds.",
+        "raw_output": "From the Fees and Charges schedule (S3/S4), the charge for a cheque issued by you that is returned unpaid due to insufficient funds is:\n\n- INR 500 per instance\n\nThis is listed under Account services: Cheque deposited by customer and returned unpaid is INR 150 per instance, but the question asks about a cheque you issued that bounces. The relevant item is:\n- Cheque returned unpaid - issued by customer (insufficient funds) | INR 500 per instance\n\nSo: INR 500 per bounced cheque you issued due to insufficient funds.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.377
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.3645
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.3603
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.34
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 773,
+          "completion_tokens": 122,
+          "reasoning_tokens": 0,
+          "total_tokens": 911,
+          "embedding_tokens": 16,
+          "calls": 2
+        },
+        "latency_ms": 2009,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q09",
+        "type": "answerable",
+        "question": "What is the foreclosure charge if I repay my personal loan in full after 18 EMIs?",
+        "status": "answered",
+        "answer": "The foreclosure charges are described in section 3 of the loan policy (S1). For full foreclosure (repaying the outstanding principal in full) between the 13th and 24th EMI, the charge is 4% of the outstanding principal.\n\nSince you are repaying after 18 EMIs, the applicable foreclosure charge would be 4% of the outstanding principal.",
+        "raw_output": "The foreclosure charges are described in section 3 of the loan policy (S1). For full foreclosure (repaying the outstanding principal in full) between the 13th and 24th EMI, the charge is 4% of the outstanding principal.\n\nSince you are repaying after 18 EMIs, the applicable foreclosure charge would be 4% of the outstanding principal.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.6122
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.4386
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.3514
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.3458
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 85,
+          "reasoning_tokens": 0,
+          "total_tokens": 830,
+          "embedding_tokens": 19,
+          "calls": 2
+        },
+        "latency_ms": 1961,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q10",
+        "type": "answerable",
+        "question": "What is my liability if I report an unauthorised debit card transaction 5 working days after the alert?",
+        "status": "answered",
+        "answer": "If you report an unauthorized debit card transaction 5 working days after the bank\u2019s alert, your liability is \u201cZero liability.\u201d \n\nNote: This applies because the report is within 3 working days of receiving the alert (the range you gave is within 3 days). Since 5 working days is after that window, the policy states \u201cWithin 4 to 7 working days\u201d results in liability capped at INR 10,000 for savings debit cards or INR 25,000 for credit cards with limit up to INR 5,00,000.",
+        "raw_output": "If you report an unauthorized debit card transaction 5 working days after the bank\u2019s alert, your liability is \u201cZero liability.\u201d \n\nNote: This applies because the report is within 3 working days of receiving the alert (the range you gave is within 3 days). Since 5 working days is after that window, the policy states \u201cWithin 4 to 7 working days\u201d results in liability capped at INR 10,000 for savings debit cards or INR 25,000 for credit cards with limit up to INR 5,00,000.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.6637
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.4521
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.4259
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.3742
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 829,
+          "completion_tokens": 121,
+          "reasoning_tokens": 0,
+          "total_tokens": 972,
+          "embedding_tokens": 22,
+          "calls": 2
+        },
+        "latency_ms": 3043,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q11",
+        "type": "answerable",
+        "question": "When does a savings account become dormant?",
+        "status": "answered",
+        "answer": "A savings account becomes dormant after 24 months without a customer-initiated transaction. An account is first labeled inactive if there has been no customer-initiated transaction for 12 months, and then it is classified as dormant after 24 months.",
+        "raw_output": "A savings account becomes dormant after 24 months without a customer-initiated transaction. An account is first labeled inactive if there has been no customer-initiated transaction for 12 months, and then it is classified as dormant after 24 months.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.4891
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.4688
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.4479
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.4305
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 720,
+          "completion_tokens": 59,
+          "reasoning_tokens": 0,
+          "total_tokens": 787,
+          "embedding_tokens": 8,
+          "calls": 2
+        },
+        "latency_ms": 1466,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q12",
+        "type": "new_document",
+        "question": "What penalty applies if I withdraw my fixed deposit before maturity?",
+        "status": "answered",
+        "answer": "The penalty for premature withdrawal of a fixed deposit is:\n- 1% per annum for the period the deposit remained with the bank.\n- For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.",
+        "raw_output": "The penalty for premature withdrawal of a fixed deposit is:\n- 1% per annum for the period the deposit remained with the bank.\n- For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.6315
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.6058
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.5384
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3975
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 713,
+          "completion_tokens": 64,
+          "reasoning_tokens": 0,
+          "total_tokens": 789,
+          "embedding_tokens": 12,
+          "calls": 2
+        },
+        "latency_ms": 1900,
+        "correct": true,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q13",
+        "type": "unanswerable",
+        "question": "What is the bank's share price today?",
+        "status": "answered",
+        "answer": "I don\u2019t have real-time access to stock prices. To tell you the bank\u2019s current share price, please check a reliable financial news site, a stock market app, or your brokerage platform. If you\u2019d like, I can guide you on how to look it up or provide steps to find Harbourline Bank\u2019s ticker symbol and price.",
+        "raw_output": "I don\u2019t have real-time access to stock prices. To tell you the bank\u2019s current share price, please check a reliable financial news site, a stock market app, or your brokerage platform. If you\u2019d like, I can guide you on how to look it up or provide steps to find Harbourline Bank\u2019s ticker symbol and price.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.3388
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3138
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.272
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.2662
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 698,
+          "completion_tokens": 77,
+          "reasoning_tokens": 0,
+          "total_tokens": 784,
+          "embedding_tokens": 9,
+          "calls": 2
+        },
+        "latency_ms": 1791,
+        "correct": false,
+        "citation_hit": null,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q14",
+        "type": "unanswerable",
+        "question": "What is the interest rate on a car loan?",
+        "status": "answered",
+        "answer": "The car loan interest rate is in the range of 10.75% to 19.00% per annum (reducing balance), depending on credit score, income, and employer category.",
+        "raw_output": "The car loan interest rate is in the range of 10.75% to 19.00% per annum (reducing balance), depending on credit score, income, and employer category.",
+        "format_valid": false,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.4245
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.3838
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3405
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.3185
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 599,
+          "completion_tokens": 48,
+          "reasoning_tokens": 0,
+          "total_tokens": 657,
+          "embedding_tokens": 10,
+          "calls": 2
+        },
+        "latency_ms": 1448,
+        "correct": false,
+        "citation_hit": null,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      }
+    ]
+  },
+  "structured": {
+    "summary": {
+      "questions": 14,
+      "accuracy": 0.786,
+      "format_compliance": 1.0,
+      "citation_hit_rate": 0.917
+    },
+    "rows": [
+      {
+        "id": "Q01",
+        "type": "answerable",
+        "question": "What is the minimum balance for a savings account at a metro branch?",
+        "status": "answered",
+        "answer": "INR 10,000",
+        "raw_output": "{\"answer\": \"INR 10,000\", \"answer_found\": true, \"sources\": [{\"document\": \"savings-account-terms.pdf\", \"page\": 1}, {\"document\": \"savings-account-terms.pdf\", \"page\": 2}, {\"document\": \"savings-account-terms.pdf\", \"page\": 3}], \"confidence\": 0.57}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 1,
+            "similarity": 0.627
+          },
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 2,
+            "similarity": 0.4953
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.627
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.5597
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.4953
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.3904
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1139,
+          "completion_tokens": 88,
+          "reasoning_tokens": 0,
+          "total_tokens": 1241,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 1581,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q02",
+        "type": "answerable",
+        "question": "What charges apply to an overseas card transaction?",
+        "status": "answered",
+        "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+        "raw_output": "{\n  \"answer\": \"A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 1},\n    {\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 2}\n  ],\n  \"confidence\": 0.77\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "similarity": 0.6022
+          },
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "similarity": 0.4294
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.6022
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.5829
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.4294
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 3,
+            "score": 0.4012
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1010,
+          "completion_tokens": 118,
+          "reasoning_tokens": 0,
+          "total_tokens": 1137,
+          "embedding_tokens": 9,
+          "calls": 2
+        },
+        "latency_ms": 1759,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q03",
+        "type": "answerable",
+        "question": "How many days do I have to dispute a card transaction?",
+        "status": "answered",
+        "answer": "You must raise the dispute within 75 days of the transaction date.",
+        "raw_output": "{\n  \"answer\": \"You must raise the dispute within 75 days of the transaction date.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"card-dispute-procedure.pdf\", \"page\": 1}\n  ],\n  \"confidence\": 0.70\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 1,
+            "similarity": 0.6007
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.6007
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.5816
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.5511
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.3721
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1015,
+          "completion_tokens": 71,
+          "reasoning_tokens": 0,
+          "total_tokens": 1098,
+          "embedding_tokens": 12,
+          "calls": 2
+        },
+        "latency_ms": 1555,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q04",
+        "type": "multi_document",
+        "question": "Am I eligible for a personal loan and what documents do I need?",
+        "status": "answered",
+        "answer": "Yes. Based on Harbourline Bank\u2019s Personal Loan eligibility policy, salaried applicants must be aged 23\u201358, have a minimum net monthly income of INR 25,000 in metro cities (INR 20,000 elsewhere), and at least 2 years total work experience (including 1 year with the current employer). Self-employed applicants must be aged 25\u201365 at loan maturity and have a minimum annual income of INR 4,00,000 with at least 3 years of business continuity, and must meet the credit score criteria (CIBIL 720+; 700\u2013719 reviewed case by case and priced 1% higher; below 700 declined).",
+        "raw_output": "{\n  \"answer\": \"Yes. Based on Harbourline Bank\u2019s Personal Loan eligibility policy, salaried applicants must be aged 23\u201358, have a minimum net monthly income of INR 25,000 in metro cities (INR 20,000 elsewhere), and at least 2 years total work experience (including 1 year with the current employer). Self-employed applicants must be aged 25\u201365 at loan maturity and have a minimum annual income of INR 4,00,000 with at least 3 years of business continuity, and must meet the credit score criteria (CIBIL 720+; 700\u2013719 reviewed case by case and priced 1% higher; below 700 declined).\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"loan-eligibility-policy.docx\", \"page\": 1},\n    {\"document\": \"loan-eligibility-policy.docx\", \"page\": 3},\n    {\"document\": \"loan-eligibility-policy.docx\", \"page\":",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 1,
+            "similarity": 0.605
+          },
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 3,
+            "similarity": 0.617
+          },
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 2,
+            "similarity": 0.4503
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 3,
+            "score": 0.617
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.605
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.4503
+          },
+          {
+            "doc": "privacy-policy.txt",
+            "page": 1,
+            "score": 0.381
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1163,
+          "completion_tokens": 235,
+          "reasoning_tokens": 0,
+          "total_tokens": 1412,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 3119,
+        "correct": false,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q05",
+        "type": "multi_document",
+        "question": "What does it cost to withdraw cash from an ATM abroad with my debit card, and how long do I have to dispute it if the cash is not dispensed?",
+        "status": "not_found",
+        "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+        "raw_output": "{\n  \"answer\": \"Cash withdrawal at an ATM outside India costs INR 150 per withdrawal plus the 3.5% cross-currency markup. A dispute about a cash withdrawal is governed by the card dispute procedure: you must raise the dispute within 75 days of the transaction date.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"S2: fees-and-charges-schedule.pdf\", \"page\": 1},\n    {\"document\": \"S3: card-dispute-procedure.pdf\", \"page\": 1}\n  ],\n  \"confidence\": 0.61\n}",
+        "format_valid": true,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.6045
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.5566
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.4961
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.4636
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1064,
+          "completion_tokens": 135,
+          "reasoning_tokens": 0,
+          "total_tokens": 1232,
+          "embedding_tokens": 33,
+          "calls": 2
+        },
+        "latency_ms": 1908,
+        "correct": false,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q06",
+        "type": "answerable",
+        "question": "How is interest on my savings account calculated and paid?",
+        "status": "answered",
+        "answer": "Interest is calculated daily on the end-of-day balance and credited quarterly, on 31 March, 30 June, 30 September and 31 December. The rate depends on the end-of-day balance: Up to INR 1,00,000 at 2.75% per annum, Above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum, and Above INR 10,00,000 at 3.50% per annum. Rates apply to the portion of the balance in each slab. Senior citizens receive the same savings rates; the additional senior-citizen rate applies only to fixed deposits.",
+        "raw_output": "{\n  \"answer\": \"Interest is calculated daily on the end-of-day balance and credited quarterly, on 31 March, 30 June, 30 September and 31 December. The rate depends on the end-of-day balance: Up to INR 1,00,000 at 2.75% per annum, Above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum, and Above INR 10,00,000 at 3.50% per annum. Rates apply to the portion of the balance in each slab. Senior citizens receive the same savings rates; the additional senior-citizen rate applies only to fixed deposits.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"savings-account-terms.pdf\", \"page\": 2}\n  ],\n  \"confidence\": 0.73\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 2,
+            "similarity": 0.6382
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.6382
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.4978
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.4371
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.3987
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1057,
+          "completion_tokens": 193,
+          "reasoning_tokens": 0,
+          "total_tokens": 1261,
+          "embedding_tokens": 11,
+          "calls": 2
+        },
+        "latency_ms": 2208,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q07",
+        "type": "answerable",
+        "question": "How long does the bank keep my data after I close my account?",
+        "status": "answered",
+        "answer": "The Privacy Policy states that data is kept for at least 5 years after an account is closed, and for up to 10 years after closure where needed for audit, disputes or legal claims.",
+        "raw_output": "{\n  \"answer\": \"The Privacy Policy states that data is kept for at least 5 years after an account is closed, and for up to 10 years after closure where needed for audit, disputes or legal claims.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"privacy-policy.txt\", \"page\": 2}\n  ],\n  \"confidence\": 0.72\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "privacy-policy.txt",
+            "page": 2,
+            "similarity": 0.5614
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "privacy-policy.txt",
+            "page": 2,
+            "score": 0.5614
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.4811
+          },
+          {
+            "doc": "privacy-policy.txt",
+            "page": 1,
+            "score": 0.4514
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.397
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1152,
+          "completion_tokens": 93,
+          "reasoning_tokens": 0,
+          "total_tokens": 1259,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 1643,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q08",
+        "type": "answerable",
+        "question": "What is the charge if a cheque I issued bounces because of insufficient funds?",
+        "status": "answered",
+        "answer": "The charge for a cheque deposited by you that is returned unpaid due to insufficient funds is INR 150 per instance.",
+        "raw_output": "{\n  \"answer\": \"The charge for a cheque deposited by you that is returned unpaid due to insufficient funds is INR 150 per instance.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\n      \"document\": \"fees-and-charges-schedule.pdf\",\n      \"page\": 2\n    }\n    ,\n    {\n      \"document\": \"fees-and-charges-schedule.pdf\",\n      \"page\": 1\n    }\n  ],\n  \"confidence\": 0.58\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "similarity": 0.3603
+          },
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "similarity": 0.3401
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.377
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.3645
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.3603
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.3401
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1120,
+          "completion_tokens": 112,
+          "reasoning_tokens": 0,
+          "total_tokens": 1248,
+          "embedding_tokens": 16,
+          "calls": 2
+        },
+        "latency_ms": 2045,
+        "correct": false,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q09",
+        "type": "answerable",
+        "question": "What is the foreclosure charge if I repay my personal loan in full after 18 EMIs?",
+        "status": "answered",
+        "answer": "The foreclosure charge after 24 EMIs is 2% of the outstanding principal. Since you are repaying after 18 EMIs (before 24 EMIs), the policy states full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal. Therefore, the foreclosure charge would be 4% of the outstanding principal.",
+        "raw_output": "{\n  \"answer\": \"The foreclosure charge after 24 EMIs is 2% of the outstanding principal. Since you are repaying after 18 EMIs (before 24 EMIs), the policy states full foreclosure between the 13th and 24th EMI attracts a charge of 4% of the outstanding principal. Therefore, the foreclosure charge would be 4% of the outstanding principal.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"loan-eligibility-policy.docx\", \"page\": 2}\n  ],\n  \"confidence\": 0.62\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 2,
+            "similarity": 0.6122
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.6122
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.4386
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.3514
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.3458
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1073,
+          "completion_tokens": 134,
+          "reasoning_tokens": 0,
+          "total_tokens": 1226,
+          "embedding_tokens": 19,
+          "calls": 2
+        },
+        "latency_ms": 1882,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q10",
+        "type": "answerable",
+        "question": "What is my liability if I report an unauthorised debit card transaction 5 working days after the alert?",
+        "status": "answered",
+        "answer": "Within 4 to 7 working days | Capped at INR 10,000 (savings account debit cards) or INR 25,000 (credit cards with limit up to INR 5,00,000). Since you reported 5 working days after the alert, your liability is capped at INR 10,000 if your account is a savings account debit card, or INR 25,000 if your card is a credit card with limit up to INR 5,00,000.",
+        "raw_output": "{\"answer\": \"Within 4 to 7 working days | Capped at INR 10,000 (savings account debit cards) or INR 25,000 (credit cards with limit up to INR 5,00,000). Since you reported 5 working days after the alert, your liability is capped at INR 10,000 if your account is a savings account debit card, or INR 25,000 if your card is a credit card with limit up to INR 5,00,000.\", \"answer_found\": true, \"sources\": [{\"document\": \"card-dispute-procedure.pdf\", \"page\": 2}, {\"document\": \"card-dispute-procedure.pdf\", \"page\": 3}], \"confidence\": 0.59}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 2,
+            "similarity": 0.6637
+          },
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 3,
+            "similarity": 0.426
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.6637
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.4521
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.426
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.3742
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1176,
+          "completion_tokens": 165,
+          "reasoning_tokens": 0,
+          "total_tokens": 1363,
+          "embedding_tokens": 22,
+          "calls": 2
+        },
+        "latency_ms": 2078,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q11",
+        "type": "answerable",
+        "question": "When does a savings account become dormant?",
+        "status": "answered",
+        "answer": "A savings account becomes dormant after 24 months without a customer-initiated transaction.",
+        "raw_output": "{\"answer\": \"A savings account becomes dormant after 24 months without a customer-initiated transaction.\", \"answer_found\": true, \"sources\": [{\"document\": \"savings-account-terms.pdf\", \"page\": 3}], \"confidence\": 0.78}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 3,
+            "similarity": 0.4891
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.4891
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.4687
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.4479
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.4305
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1067,
+          "completion_tokens": 64,
+          "reasoning_tokens": 0,
+          "total_tokens": 1139,
+          "embedding_tokens": 8,
+          "calls": 2
+        },
+        "latency_ms": 1785,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q12",
+        "type": "new_document",
+        "question": "What penalty applies if I withdraw my fixed deposit before maturity?",
+        "status": "answered",
+        "answer": "The premature withdrawal penalty is 1% per annum of the deposit for the period it remained with the bank. For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.",
+        "raw_output": "{\"answer\": \"The premature withdrawal penalty is 1% per annum of the deposit for the period it remained with the bank. For senior citizens with deposits below INR 5,00,000, the penalty is reduced to 0.5% per annum.\", \"answer_found\": true, \"sources\": [{\"document\": \"Harbourline Bank Fixed Deposit - Premature Withdrawal and Renewal Policy\", \"page\": 1}, {\"document\": \"fixed-deposit-policy.pdf\", \"page\": 1}], \"confidence\": 0.71}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "similarity": 0.6315
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.6315
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.6058
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.5384
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3975
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1060,
+          "completion_tokens": 119,
+          "reasoning_tokens": 0,
+          "total_tokens": 1191,
+          "embedding_tokens": 12,
+          "calls": 2
+        },
+        "latency_ms": 1698,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q13",
+        "type": "unanswerable",
+        "question": "What is the bank's share price today?",
+        "status": "not_found",
+        "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+        "raw_output": "{\"answer\": \"I could not find the bank's share price in the provided documents.\", \"answer_found\": false, \"sources\": [], \"confidence\": 0.38}",
+        "format_valid": true,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.3388
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3138
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.272
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.2662
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1045,
+          "completion_tokens": 45,
+          "reasoning_tokens": 0,
+          "total_tokens": 1099,
+          "embedding_tokens": 9,
+          "calls": 2
+        },
+        "latency_ms": 1621,
+        "correct": true,
+        "citation_hit": null,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q14",
+        "type": "unanswerable",
+        "question": "What is the interest rate on a car loan?",
+        "status": "not_found",
+        "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+        "raw_output": "{\n  \"answer\": \"The documents provided do not include any information about a car loan or its interest rate.\",\n  \"answer_found\": false,\n  \"sources\": [],\n  \"confidence\": 0.41\n}",
+        "format_valid": true,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.4245
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.3838
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3406
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.3184
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 946,
+          "completion_tokens": 54,
+          "reasoning_tokens": 0,
+          "total_tokens": 1010,
+          "embedding_tokens": 10,
+          "calls": 2
+        },
+        "latency_ms": 4810,
+        "correct": true,
+        "citation_hit": null,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      }
+    ]
+  },
+  "few-shot": {
+    "summary": {
+      "questions": 14,
+      "accuracy": 0.929,
+      "format_compliance": 1.0,
+      "citation_hit_rate": 0.917
+    },
+    "rows": [
+      {
+        "id": "Q01",
+        "type": "answerable",
+        "question": "What is the minimum balance for a savings account at a metro branch?",
+        "status": "answered",
+        "answer": "The minimum balance (Monthly Average Balance, MAB) for metro branches is INR 10,000.",
+        "raw_output": "{\"answer\": \"The minimum balance (Monthly Average Balance, MAB) for metro branches is INR 10,000.\", \"answer_found\": true, \"sources\": [{\"document\": \"savings-account-terms.pdf\", \"page\": 1}], \"confidence\": 0.78}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 1,
+            "similarity": 0.627
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.627
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.5597
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.4953
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.3904
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1467,
+          "completion_tokens": 68,
+          "reasoning_tokens": 0,
+          "total_tokens": 1549,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 2176,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q02",
+        "type": "answerable",
+        "question": "What charges apply to an overseas card transaction?",
+        "status": "answered",
+        "answer": "A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.",
+        "raw_output": "{\"answer\": \"A cross-currency markup of 3.5% of the transaction amount (plus GST) applies to every card transaction made in a foreign currency or with a merchant located outside India, including online purchases.\", \"answer_found\": true, \"sources\": [{\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 1}, {\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 2}, {\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 3}], \"confidence\": 0.74}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "similarity": 0.6022
+          },
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "similarity": 0.4294
+          },
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 3,
+            "similarity": 0.4012
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.6022
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.5829
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.4294
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 3,
+            "score": 0.4012
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1338,
+          "completion_tokens": 125,
+          "reasoning_tokens": 0,
+          "total_tokens": 1472,
+          "embedding_tokens": 9,
+          "calls": 2
+        },
+        "latency_ms": 2241,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q03",
+        "type": "answerable",
+        "question": "How many days do I have to dispute a card transaction?",
+        "status": "answered",
+        "answer": "You must raise the dispute within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.",
+        "raw_output": "{\"answer\": \"You must raise the dispute within 75 days of the transaction date. Disputes raised after 75 days cannot be processed through the card network chargeback process.\", \"answer_found\": true, \"sources\": [{\"document\": \"card-dispute-procedure.pdf\", \"page\": 1}, {\"document\": \"card-dispute-procedure.pdf\", \"page\": 3}], \"confidence\": 0.83}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 1,
+            "similarity": 0.6007
+          },
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 3,
+            "similarity": 0.5816
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.6007
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.5816
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.551
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.3721
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1343,
+          "completion_tokens": 97,
+          "reasoning_tokens": 0,
+          "total_tokens": 1452,
+          "embedding_tokens": 12,
+          "calls": 2
+        },
+        "latency_ms": 2208,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q04",
+        "type": "multi_document",
+        "question": "Am I eligible for a personal loan and what documents do I need?",
+        "status": "answered",
+        "answer": "Based on Harbourline Bank's Personal Loan Eligibility and Documentation Policy, you are eligible if you meet the appropriate criteria for salaried or self-employed applicants. Salaried applicants: age 23 to 58, minimum net monthly income INR 25,000 in metros (INR 20,000 elsewhere), at least 2 years total work experience including 1 year with current employer. Self-employed applicants: age 25 to 65 at loan maturity, minimum annual income INR 4,00,000, at least 3 years of business continuity, and credit score requirements apply (CIBIL score 720+ preferred). Documents required include PAN, identi",
+        "raw_output": "{\"answer\": \"Based on Harbourline Bank's Personal Loan Eligibility and Documentation Policy, you are eligible if you meet the appropriate criteria for salaried or self-employed applicants. Salaried applicants: age 23 to 58, minimum net monthly income INR 25,000 in metros (INR 20,000 elsewhere), at least 2 years total work experience including 1 year with current employer. Self-employed applicants: age 25 to 65 at loan maturity, minimum annual income INR 4,00,000, at least 3 years of business continuity, and credit score requirements apply (CIBIL score 720+ preferred). Documents required include PAN, identity and address proofs, income proofs (salary slips or IT returns), bank statements, Form 16 or IT returns if loan amount exceeds INR 10,00,000, and a photo.\\nLoan amount, tenure, and prici",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 3,
+            "similarity": 0.617
+          },
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 2,
+            "similarity": 0.4503
+          },
+          {
+            "document": "loan-eligibility-policy.docx",
+            "page": 1,
+            "similarity": 0.6051
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 3,
+            "score": 0.617
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.6051
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.4503
+          },
+          {
+            "doc": "privacy-policy.txt",
+            "page": 1,
+            "score": 0.381
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1491,
+          "completion_tokens": 356,
+          "reasoning_tokens": 0,
+          "total_tokens": 1861,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 3091,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q05",
+        "type": "multi_document",
+        "question": "What does it cost to withdraw cash from an ATM abroad with my debit card, and how long do I have to dispute it if the cash is not dispensed?",
+        "status": "answered",
+        "answer": "Cash withdrawal at an ATM outside India costs INR 150 per withdrawal plus the 3.5% cross-currency markup. A dispute timeline: raise the dispute within 75 days of the transaction date; disputes raised after 75 days cannot be processed through the card network chargeback process.",
+        "raw_output": "{\n  \"answer\": \"Cash withdrawal at an ATM outside India costs INR 150 per withdrawal plus the 3.5% cross-currency markup. A dispute timeline: raise the dispute within 75 days of the transaction date; disputes raised after 75 days cannot be processed through the card network chargeback process.\",\n  \"answer_found\": true,\n  \"sources\": [\n    {\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 1},\n    {\"document\": \"card-dispute-procedure.pdf\", \"page\": 1}\n  ],\n  \"confidence\": 0.71\n}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "similarity": 0.5566
+          },
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 1,
+            "similarity": 0.4961
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.6045
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.5566
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.4961
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.4636
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1392,
+          "completion_tokens": 134,
+          "reasoning_tokens": 0,
+          "total_tokens": 1559,
+          "embedding_tokens": 33,
+          "calls": 2
+        },
+        "latency_ms": 2791,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q06",
+        "type": "answerable",
+        "question": "How is interest on my savings account calculated and paid?",
+        "status": "answered",
+        "answer": "Interest is calculated daily on the end-of-day balance and credited quarterly (on 31 March, 30 June, 30 September and 31 December). For each end-of-day balance slab, different rates apply: Up to INR 1,00,000 at 2.75% per annum; Above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum; Above INR 10,00,000 at 3.50% per annum. Senior citizens receive the same savings rates; any additional senior-citizen rate applies only to fixed deposits.",
+        "raw_output": "{\"answer\": \"Interest is calculated daily on the end-of-day balance and credited quarterly (on 31 March, 30 June, 30 September and 31 December). For each end-of-day balance slab, different rates apply: Up to INR 1,00,000 at 2.75% per annum; Above INR 1,00,000 up to INR 10,00,000 at 3.25% per annum; Above INR 10,00,000 at 3.50% per annum. Senior citizens receive the same savings rates; any additional senior-citizen rate applies only to fixed deposits.\", \"answer_found\": true, \"sources\": [{\"document\": \"savings-account-terms.pdf\", \"page\": 2}, {\"document\": \"savings-account-terms.pdf\", \"page\": 1}], \"confidence\": 0.60}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 2,
+            "similarity": 0.6382
+          },
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 1,
+            "similarity": 0.3987
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.6382
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.4978
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.437
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.3987
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1385,
+          "completion_tokens": 189,
+          "reasoning_tokens": 0,
+          "total_tokens": 1585,
+          "embedding_tokens": 11,
+          "calls": 2
+        },
+        "latency_ms": 2517,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q07",
+        "type": "answerable",
+        "question": "How long does the bank keep my data after I close my account?",
+        "status": "answered",
+        "answer": "The privacy policy states data is kept for at least 5 years after an account is closed, and up to 10 years after closure where needed for audit, disputes or legal claims.",
+        "raw_output": "{\"answer\": \"The privacy policy states data is kept for at least 5 years after an account is closed, and up to 10 years after closure where needed for audit, disputes or legal claims.\", \"answer_found\": true, \"sources\": [{\"document\": \"privacy-policy.txt\", \"page\": 2}, {\"document\": \"privacy-policy.txt\", \"page\": 1}], \"confidence\": 0.72}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "privacy-policy.txt",
+            "page": 2,
+            "similarity": 0.5614
+          },
+          {
+            "document": "privacy-policy.txt",
+            "page": 1,
+            "similarity": 0.4514
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "privacy-policy.txt",
+            "page": 2,
+            "score": 0.5614
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.4811
+          },
+          {
+            "doc": "privacy-policy.txt",
+            "page": 1,
+            "score": 0.4514
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.397
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1480,
+          "completion_tokens": 95,
+          "reasoning_tokens": 0,
+          "total_tokens": 1589,
+          "embedding_tokens": 14,
+          "calls": 2
+        },
+        "latency_ms": 3045,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q08",
+        "type": "answerable",
+        "question": "What is the charge if a cheque I issued bounces because of insufficient funds?",
+        "status": "answered",
+        "answer": "The charge for a cheque issued by you that bounces due to insufficient funds is INR 500 per instance.",
+        "raw_output": "{\"answer\": \"The charge for a cheque issued by you that bounces due to insufficient funds is INR 500 per instance.\", \"answer_found\": true, \"sources\": [{\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 2}, {\"document\": \"fees-and-charges-schedule.pdf\", \"page\": 1}], \"confidence\": 0.55}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "similarity": 0.3603
+          },
+          {
+            "document": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "similarity": 0.3401
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.377
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.3645
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 2,
+            "score": 0.3603
+          },
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.3401
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1448,
+          "completion_tokens": 88,
+          "reasoning_tokens": 0,
+          "total_tokens": 1552,
+          "embedding_tokens": 16,
+          "calls": 2
+        },
+        "latency_ms": 2461,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q09",
+        "type": "answerable",
+        "question": "What is the foreclosure charge if I repay my personal loan in full after 18 EMIs?",
+        "status": "not_found",
+        "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+        "raw_output": "{\"answer\": \"The foreclosure charge after paying 24 EMIs is 2% of the outstanding principal. Since you would be at 18 EMIs, the policy does not specify a foreclosure charge for that exact point.\", \"answer_found\": false, \"sources\": [{\"document\": \"loan-eligibility-policy.docx\", \"page\": 2}], \"confidence\": 0.26}",
+        "format_valid": true,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.6122
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.4387
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.3514
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.3459
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1401,
+          "completion_tokens": 89,
+          "reasoning_tokens": 0,
+          "total_tokens": 1509,
+          "embedding_tokens": 19,
+          "calls": 2
+        },
+        "latency_ms": 2857,
+        "correct": false,
+        "citation_hit": false,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q10",
+        "type": "answerable",
+        "question": "What is my liability if I report an unauthorised debit card transaction 5 working days after the alert?",
+        "status": "answered",
+        "answer": "Within 4 to 7 working days | Capped at INR 10,000 (savings account debit cards) or INR 25,000 (credit cards with limit up to INR 5,00,000). Since you reported at 5 working days, your liability is capped at these amounts depending on card type: INR 10,000 for savings debit cards or INR 25,000 for eligible credit cards.",
+        "raw_output": "{\"answer\": \"Within 4 to 7 working days | Capped at INR 10,000 (savings account debit cards) or INR 25,000 (credit cards with limit up to INR 5,00,000). Since you reported at 5 working days, your liability is capped at these amounts depending on card type: INR 10,000 for savings debit cards or INR 25,000 for eligible credit cards.\", \"answer_found\": true, \"sources\": [{\"document\": \"card-dispute-procedure.pdf\", \"page\": 2}, {\"document\": \"card-dispute-procedure.pdf\", \"page\": 3}], \"confidence\": 0.58}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 2,
+            "similarity": 0.6637
+          },
+          {
+            "document": "card-dispute-procedure.pdf",
+            "page": 3,
+            "similarity": 0.426
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 2,
+            "score": 0.6637
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 1,
+            "score": 0.4521
+          },
+          {
+            "doc": "card-dispute-procedure.pdf",
+            "page": 3,
+            "score": 0.426
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.3742
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1504,
+          "completion_tokens": 150,
+          "reasoning_tokens": 0,
+          "total_tokens": 1676,
+          "embedding_tokens": 22,
+          "calls": 2
+        },
+        "latency_ms": 2526,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q11",
+        "type": "answerable",
+        "question": "When does a savings account become dormant?",
+        "status": "answered",
+        "answer": "An account becomes dormant after 24 months without a customer-initiated transaction.",
+        "raw_output": "{\"answer\": \"An account becomes dormant after 24 months without a customer-initiated transaction.\", \"answer_found\": true, \"sources\": [{\"document\": \"savings-account-terms.pdf\", \"page\": 3}], \"confidence\": 0.88}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "savings-account-terms.pdf",
+            "page": 3,
+            "similarity": 0.4891
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 3,
+            "score": 0.4891
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.4688
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.4479
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.4305
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1395,
+          "completion_tokens": 63,
+          "reasoning_tokens": 0,
+          "total_tokens": 1466,
+          "embedding_tokens": 8,
+          "calls": 2
+        },
+        "latency_ms": 2797,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q12",
+        "type": "new_document",
+        "question": "What penalty applies if I withdraw my fixed deposit before maturity?",
+        "status": "answered",
+        "answer": "A premature withdrawal incurs a penalty of 1% per annum. For senior citizens with deposits below INR 5,00,000 the penalty is reduced to 0.5% per annum.",
+        "raw_output": "{\"answer\": \"A premature withdrawal incurs a penalty of 1% per annum. For senior citizens with deposits below INR 5,00,000 the penalty is reduced to 0.5% per annum.\", \"answer_found\": true, \"sources\": [{\"document\": \"fixed-deposit-policy.pdf\", \"page\": 1}, {\"document\": \"fixed-deposit-policy.pdf\", \"page\": 2}], \"confidence\": 0.78}",
+        "format_valid": true,
+        "sources": [
+          {
+            "document": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "similarity": 0.6315
+          },
+          {
+            "document": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "similarity": 0.5384
+          }
+        ],
+        "top_hits": [
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.6315
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.6058
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 2,
+            "score": 0.5384
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3975
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1388,
+          "completion_tokens": 101,
+          "reasoning_tokens": 0,
+          "total_tokens": 1501,
+          "embedding_tokens": 12,
+          "calls": 2
+        },
+        "latency_ms": 2602,
+        "correct": true,
+        "citation_hit": true,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q13",
+        "type": "unanswerable",
+        "question": "What is the bank's share price today?",
+        "status": "not_found",
+        "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+        "raw_output": "{\"answer\": \"I could not find any information about Harbourline Bank's share price in the provided documents.\", \"answer_found\": false, \"sources\": [], \"confidence\": 0.46}",
+        "format_valid": true,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "fees-and-charges-schedule.pdf",
+            "page": 1,
+            "score": 0.3387
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3137
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.2719
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 1,
+            "score": 0.2661
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1373,
+          "completion_tokens": 49,
+          "reasoning_tokens": 0,
+          "total_tokens": 1431,
+          "embedding_tokens": 9,
+          "calls": 2
+        },
+        "latency_ms": 1909,
+        "correct": true,
+        "citation_hit": null,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      },
+      {
+        "id": "Q14",
+        "type": "unanswerable",
+        "question": "What is the interest rate on a car loan?",
+        "status": "not_found",
+        "answer": "I could not find this in the bank's documents. Please contact customer support or visit a branch for help with this question.",
+        "raw_output": "{\"answer\": \"I could not find the car loan interest rate in the bank's documents provided. The available loan document shows a general loan interest range for personal loans (not specifically car loans) as 10.75% to 19.00% per annum (reducing balance) based on credit score, income and employer category, but it does not specify car loans. Please check the specific car loan policy or contact a branch for the exact rate.\", \"answer_found\": false, \"sources\": [{\"document\": \"loan-eligibility-policy.docx\", \"page\": 2}], \"confidence\": 0.34}",
+        "format_valid": true,
+        "sources": [],
+        "top_hits": [
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 2,
+            "score": 0.4245
+          },
+          {
+            "doc": "loan-eligibility-policy.docx",
+            "page": 1,
+            "score": 0.3838
+          },
+          {
+            "doc": "savings-account-terms.pdf",
+            "page": 2,
+            "score": 0.3405
+          },
+          {
+            "doc": "fixed-deposit-policy.pdf",
+            "page": 1,
+            "score": 0.3185
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1274,
+          "completion_tokens": 136,
+          "reasoning_tokens": 0,
+          "total_tokens": 1420,
+          "embedding_tokens": 10,
+          "calls": 2
+        },
+        "latency_ms": 2546,
+        "correct": true,
+        "citation_hit": null,
+        "model_called": true,
+        "effective_params": {
+          "top_p": 1.0,
+          "reasoning_effort": "minimal",
+          "temperature": "model-default",
+          "max_completion_tokens": 800
+        }
+      }
+    ]
+  }
+}

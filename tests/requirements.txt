@@ -1,1 +1,5 @@
-pytest==8.3.4
+# test-only dependencies (run: pip install -r tests/requirements.txt && python -m pytest)
+-r ../services/ai-assistant-service/requirements.txt
+pytest>=8
+pytest-asyncio>=0.24
+pyyaml>=6

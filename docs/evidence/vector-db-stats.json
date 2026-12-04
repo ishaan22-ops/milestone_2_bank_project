@@ -1,0 +1,35 @@
+{
+  "captured_at": "2026-12-04 10:19 UTC",
+  "http_status": 200,
+  "collection": "bank_policies",
+  "points_count": 24,
+  "status": "green",
+  "vector_size": 1536,
+  "distance": "cosine",
+  "documents": [
+    {
+      "blob_path": "bank-policies/card-dispute-procedure.pdf",
+      "chunks": 4
+    },
+    {
+      "blob_path": "bank-policies/fees-and-charges-schedule.pdf",
+      "chunks": 5
+    },
+    {
+      "blob_path": "bank-policies/fixed-deposit-policy.pdf",
+      "chunks": 3
+    },
+    {
+      "blob_path": "bank-policies/loan-eligibility-policy.docx",
+      "chunks": 4
+    },
+    {
+      "blob_path": "bank-policies/privacy-policy.txt",
+      "chunks": 4
+    },
+    {
+      "blob_path": "bank-policies/savings-account-terms.pdf",
+      "chunks": 4
+    }
+  ]
+}

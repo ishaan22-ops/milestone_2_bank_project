@@ -13,6 +13,7 @@ Retrieval: embed the question, take top-k by cosine similarity, keep hits above 
 """
 from __future__ import annotations
 
+import bisect
 import hashlib
 import io
 import re
@@ -57,7 +58,14 @@ def extract_pages(name: str, data: bytes) -> list[tuple[int, str]]:
     lower = name.lower()
     if lower.endswith(".pdf"):
         reader = PdfReader(io.BytesIO(data))
-        return [(i + 1, (page.extract_text() or "").strip()) for i, page in enumerate(reader.pages)]
+        pages = []
+        for i, page in enumerate(reader.pages):
+            # layout mode keeps table rows on one line; runs of spaces between columns become " | "
+            # (plain mode flattens tables into alternating lines and the model mis-pairs cells - see E3)
+            raw = page.extract_text(extraction_mode="layout") or ""
+            lines = [re.sub(r" {3,}", " | ", line.strip()) for line in raw.splitlines() if line.strip()]
+            pages.append((i + 1, "\n".join(lines)))
+        return pages
     if lower.endswith(".docx"):
         doc = DocxDocument(io.BytesIO(data))
         pages: list[list[str]] = [[]]
@@ -87,41 +95,40 @@ class Chunk:
 
 
 def chunk_pages(pages: list[tuple[int, str]], size: int, overlap: int) -> list[Chunk]:
-    """Paragraph-aware token chunking with overlap.
+    """Page-bounded token-window chunking with overlap, snapped to paragraph boundaries.
 
-    Paragraphs are packed greedily up to ``size`` tokens; the last ``overlap`` tokens of a
-    chunk are carried into the next one. Paragraphs longer than ``size`` are split by tokens.
-    The chunk's ``page`` is the page where it starts; ``pages`` lists every page it spans.
+    Each page is tokenised (cl100k_base, the embedding model's tokenizer) separately, so a
+    chunk never spans two pages and every citation points at the exact page.
+    Windows hold at most ``size`` tokens; a window ends at the last paragraph boundary in its
+    final 40% when one exists, otherwise at ``size``. The next window starts ``overlap`` tokens
+    before the previous end, so consecutive chunks of a page share ``overlap`` tokens.
     """
     if overlap >= size:
         raise ValueError("overlap must be smaller than chunk size")
-    units: list[tuple[int, list[int]]] = []  # (page, tokens) per paragraph piece
-    for page, text in pages:
-        for para in re.split(r"\n\s*\n|\n(?=[A-Z0-9][^\n]{0,80}\n)", text):
-            para = re.sub(r"[ \t]+", " ", para).strip()
-            if not para:
-                continue
-            toks = ENCODING.encode(para + "\n")
-            for start in range(0, len(toks), size):
-                units.append((page, toks[start:start + size]))
-
     chunks: list[Chunk] = []
-    buf: list[tuple[int, int]] = []  # (page, token)
-
-    def flush() -> None:
-        if not buf:
-            return
-        toks = [t for _, t in buf]
-        pages_in = sorted({p for p, _ in buf})
-        chunks.append(Chunk(len(chunks), ENCODING.decode(toks).strip(), buf[0][0], pages_in, len(toks)))
-
-    for page, toks in units:
-        if buf and len(buf) + len(toks) > size:
-            flush()
-            buf = buf[-overlap:] if overlap else []
-        buf.extend((page, t) for t in toks)
-    flush()
-    return [c for c in chunks if c.text]
+    for page, text in pages:
+        tokens: list[int] = []
+        boundaries: list[int] = []  # token index just after each paragraph
+        for para in re.split(r"\n\s*\n|\n", text):
+            para = re.sub(r"[ \t]+", " ", para).strip()
+            if para:
+                tokens.extend(ENCODING.encode(para + "\n"))
+                boundaries.append(len(tokens))
+        start, n = 0, len(tokens)
+        while start < n:
+            end = min(start + size, n)
+            if end < n:
+                lo = bisect.bisect_left(boundaries, start + int(size * 0.6))
+                hi = bisect.bisect_right(boundaries, end)
+                if hi > lo:
+                    end = boundaries[hi - 1]
+            piece = ENCODING.decode(tokens[start:end]).strip()
+            if piece:
+                chunks.append(Chunk(len(chunks), piece, page, [page], end - start))
+            if end >= n:
+                break
+            start = max(end - overlap, start + 1)
+    return chunks
 
 
 # ----------------------------------------------------------------------------- vector store
@@ -212,7 +219,7 @@ class Ingestor:
         return self._blob_service
 
     def config_signature(self, size: int, overlap: int) -> str:
-        return f"cl100k:{size}:{overlap}:{self.settings.embedding_deployment}:{self.settings.embedding_dimensions}"
+        return f"cl100k-page-window-v4:{size}:{overlap}:{self.settings.embedding_deployment}:{self.settings.embedding_dimensions}"
 
     async def run(self, *, blob_name: str | None = None, force: bool = False, collection: str | None = None,
                   chunk_size: int | None = None, chunk_overlap: int | None = None) -> IngestReport:
