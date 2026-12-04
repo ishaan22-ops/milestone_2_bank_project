@@ -1,0 +1,38 @@
+Harbourline Bank Privacy Policy
+Document PRIV-2026.1 | Effective 1 February 2026
+
+1. Personal data we collect
+We collect identity and contact details (name, date of birth, address, phone number, email), KYC documents (PAN, Aadhaar
+or passport details), account and transaction data, device and app usage data, and information from credit information
+companies when you apply for credit.
+
+2. How we use personal data
+We use personal data to open and operate accounts, process payments, meet legal and regulatory obligations (including
+KYC and anti-money-laundering checks), prevent fraud, assess credit applications and, only with your consent, to send
+marketing messages.
+3. Sharing of personal data
+We share data only with: regulators and government authorities where the law requires it; credit information companies
+(credit bureaus) for credit applications and monthly reporting of loan and card accounts; card networks and payment
+systems to process your transactions; and service providers bound by contracts that require confidentiality and security.
+We never sell personal data.
+
+4. How long we keep data
+We keep account and transaction records for at least 5 years after an account is closed, as required by anti-money-
+laundering law, and for up to 10 years after closure where needed for audit, disputes or legal claims. Marketing consent
+records are kept for 3 years after consent is withdrawn.
+
+5. Where data is stored and how it is protected
+All customer data is stored in data centres located in India. Data is encrypted at rest using AES-256 and in transit
+using TLS 1.2 or higher. Access is restricted to staff who need it for their role and is logged.
+6. Your rights
+You may ask for a copy of the personal data we hold about you, ask us to correct inaccurate data, and withdraw consent for
+marketing at any time. Correction requests are completed within 15 working days. To stop marketing messages, use the
+Privacy settings in the mobile app or send an SMS with the word STOP to 56161.
+
+7. Data breaches
+If a personal data breach is likely to harm you, we will notify you within 72 hours of becoming aware of it and tell you
+what steps to take.
+
+8. Contact and grievances
+Our Data Protection Officer can be contacted at dpo@harbourline.example. We respond to privacy requests and complaints
+within 30 days. If you are not satisfied with our response you may escalate to the Grievance Redressal Officer.

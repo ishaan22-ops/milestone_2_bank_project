@@ -1,0 +1,17 @@
+{
+  "info": {"name": "Bank Capstone", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name":"Register","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/auth/register","body":{"mode":"raw","raw":"{\"email\":\"customer@example.com\",\"password\":\"StrongPass123!\",\"role\":\"CUSTOMER\"}"}}},
+    {"name":"Login","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/auth/login","body":{"mode":"raw","raw":"{\"email\":\"customer@example.com\",\"password\":\"StrongPass123!\"}"}}},
+    {"name":"Create Profile","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/customers","body":{"mode":"raw","raw":"{\"full_name\":\"Sample Customer\",\"kyc_status\":\"VERIFIED\"}"}}},
+    {"name":"Open Account","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/accounts","body":{"mode":"raw","raw":"{\"account_type\":\"SAVINGS\"}"}}},
+    {"name":"Deposit","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/transactions/deposit","body":{"mode":"raw","raw":"{\"account_id\":1,\"amount\":5000}"}}},
+    {"name":"Withdraw","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/transactions/withdraw","body":{"mode":"raw","raw":"{\"account_id\":1,\"amount\":100}"}}},
+    {"name":"Transfer","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/transactions/transfer","body":{"mode":"raw","raw":"{\"from_account_id\":1,\"to_account_id\":2,\"amount\":100,\"requestId\":\"demo-request-1\"}"}}},
+    {"name":"Statement","request":{"method":"GET","header":[{"key":"Authorization","value":"Bearer {{token}}"}],"url":"http://localhost:8000/transactions/accounts/1/statement"}},
+    {"name":"List Documents","request":{"method":"GET","header":[{"key":"Authorization","value":"Bearer {{token}}"}],"url":"http://localhost:8000/documents"}},
+    {"name":"Ingest","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"}],"url":"http://localhost:8000/ai/ingest"}},
+    {"name":"Chat","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/ai/chat","body":{"mode":"raw","raw":"{\"question\":\"What is the minimum opening balance for a savings account?\"}"}}},
+    {"name":"Explain Transactions","request":{"method":"POST","header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}],"url":"http://localhost:8000/ai/explain-transactions","body":{"mode":"raw","raw":"{\"question\":\"Explain my recent transactions\",\"account_id\":1}"}}}
+  ]
+}

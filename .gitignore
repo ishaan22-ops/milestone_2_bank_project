@@ -1,0 +1,13 @@
+# secrets - never commit
+.env
+*.pem
+*.key
+
+# local environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+.vscode/
+.idea/

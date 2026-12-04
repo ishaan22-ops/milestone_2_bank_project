@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbourline Bank – demo client</title>
+<style>
+  :root { --ink:#1d2433; --muted:#5d6b82; --line:#d9dee8; --bg:#f5f7fa; --accent:#0f5fa8; --ok:#1d7a46; --warn:#a15c00; --bad:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:12px 24px; display:flex; gap:16px; align-items:center; }
+  header h1 { font-size:17px; margin:0; flex:1; }
+  main { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; padding:16px 24px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  h2 { font-size:14px; margin:0 0 10px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  label { display:block; font-size:12px; color:var(--muted); margin-top:6px; }
+  input, select, textarea { width:100%; padding:7px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  textarea { min-height:64px; resize:vertical; }
+  button { margin-top:8px; padding:7px 12px; border:0; border-radius:6px; background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
+  button.secondary { background:#e8eef7; color:var(--accent); }
+  .row { display:flex; gap:8px; } .row > * { flex:1; }
+  pre { background:#0f1729; color:#d6e2ff; padding:10px; border-radius:6px; max-height:320px; overflow:auto; font-size:12px; white-space:pre-wrap; }
+  .answer { border-left:3px solid var(--accent); padding:6px 10px; margin:8px 0; background:#f2f6fb; }
+  .status { display:inline-block; font-size:11px; padding:1px 7px; border-radius:10px; background:#e8eef7; color:var(--accent); }
+  .status.refused,.status.blocked { background:#fde8e6; color:var(--bad); } .status.not_found,.status.escalated { background:#fff1dc; color:var(--warn); }
+  .muted { color:var(--muted); font-size:12px; }
+  #who { color:var(--muted); }
+</style>
+</head>
+<body>
+<header><h1>Harbourline Bank · microservices + AI assistant demo</h1><span id="who">not signed in</span></header>
+<main>
+  <section>
+    <h2>Sign in</h2>
+    <label>Email</label><input id="email" value="customer.a@example.com">
+    <label>Password</label><input id="password" type="password" value="Passw0rd!A">
+    <div class="row"><button onclick="register()" class="secondary">Register</button><button onclick="login()">Log in</button></div>
+    <label>Full name (for profile)</label><input id="fullname" value="Asha Rao">
+    <button class="secondary" onclick="call('POST','/customers',{full_name:v('fullname')})">Create profile</button>
+  </section>
+  <section>
+    <h2>Accounts</h2>
+    <div class="row"><select id="atype"><option>SAVINGS</option><option>CURRENT</option></select>
+      <button onclick="call('POST','/accounts',{account_type:v('atype')})">Open account</button></div>
+    <button class="secondary" onclick="call('GET','/accounts')">List my accounts</button>
+    <div class="row"><div><label>Account id</label><input id="acc" value="1"></div><div><label>Amount</label><input id="amt" value="5000"></div></div>
+    <div class="row"><button onclick="call('POST','/transactions/deposit',{account_id:+v('acc'),amount:v('amt')})">Deposit</button>
+      <button onclick="call('POST','/transactions/withdraw',{account_id:+v('acc'),amount:v('amt')})">Withdraw</button></div>
+    <div class="row"><div><label>Transfer to account id</label><input id="to" value="2"></div></div>
+    <button onclick="call('POST','/transactions/transfer',{from_account_id:+v('acc'),to_account_id:+v('to'),amount:v('amt'),requestId:crypto.randomUUID()})">Transfer</button>
+    <div class="row"><button class="secondary" onclick="call('GET','/accounts/'+v('acc')+'/statement')">Statement</button>
+      <button class="secondary" onclick="call('GET','/notifications')">Notifications</button></div>
+  </section>
+  <section>
+    <h2>AI assistant</h2>
+    <textarea id="q">What is the minimum balance for a savings account in a metro branch?</textarea>
+    <div class="row"><button onclick="ask()">Ask</button><button class="secondary" onclick="explain()">Explain my last 3 transactions</button></div>
+    <div id="answer"></div>
+  </section>
+  <section>
+    <h2>Admin (documents & audit)</h2>
+    <input type="file" id="file">
+    <div class="row"><button onclick="upload()">Upload to Blob</button><button onclick="call('POST','/ai/ingest',{})">Run ingestion</button></div>
+    <div class="row"><button class="secondary" onclick="call('GET','/documents')">List documents</button>
+      <button class="secondary" onclick="call('GET','/ai/index/stats')">Vector stats</button></div>
+    <div class="row"><button class="secondary" onclick="call('GET','/ai/audit?limit=10')">Audit log</button>
+      <button class="secondary" onclick="call('GET','/ai/usage')">Token usage</button></div>
+  </section>
+  <section style="grid-column:1/-1">
+    <h2>Last response <span class="muted" id="cid"></span></h2>
+    <pre id="out">–</pre>
+  </section>
+</main>
+<script>
+let token = sessionStorage.getItem('token') || '';
+const v = id => document.getElementById(id).value;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function show(res, body) {
+  document.getElementById('cid').textContent = `HTTP ${res.status} · correlation ${res.headers.get('X-Correlation-ID') || ''}`;
+  document.getElementById('out').textContent = typeof body === 'string' ? body : JSON.stringify(body, null, 2);
+}
+async function call(method, path, body, raw) {
+  const opts = { method, headers: {} };
+  if (token) opts.headers.Authorization = 'Bearer ' + token;
+  if (raw) opts.body = raw; else if (body !== undefined && method !== 'GET') { opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
+  const res = await fetch(path, opts);
+  const text = await res.text(); let data; try { data = JSON.parse(text); } catch { data = text; }
+  show(res, data); return data;
+}
+async function register() { await call('POST', '/auth/register', { email: v('email'), password: v('password') }); }
+async function login() {
+  const d = await call('POST', '/auth/login', { email: v('email'), password: v('password') });
+  if (d.access_token) { token = d.access_token; sessionStorage.setItem('token', token); document.getElementById('who').textContent = `${v('email')} (${d.role})`; }
+}
+function render(d) {
+  const el = document.getElementById('answer');
+  if (!d || !d.status) { el.innerHTML = `<div class="answer">${esc((d && d.error && d.error.message) || 'Error')}</div>`; return; }
+  const src = (d.sources || []).map(s => `${esc(s.document)}, page ${esc(s.page)}`).join('; ');
+  const tools = (d.tool_calls || []).map(t => `${esc(t.tool)}(${esc(JSON.stringify(t.arguments))}) → ${esc(t.status)}`).join('<br>');
+  el.innerHTML = `<div class="answer"><span class="status ${esc(d.status)}">${esc(d.status)}</span><p>${esc(d.answer)}</p>` +
+    (src ? `<div class="muted">Sources: ${src}</div>` : '') + (tools ? `<div class="muted">Tool calls:<br>${tools}</div>` : '') +
+    (d.escalation ? `<div class="muted">Escalation ${esc(d.escalation.reference)}: ${esc(d.escalation.message)}</div>` : '') +
+    `<div class="muted">Tokens: ${esc(d.usage ? d.usage.total_tokens : 0)} · ${esc(d.disclaimer)}</div></div>`;
+}
+async function ask() { render(await call('POST', '/ai/chat', { question: v('q') })); }
+async function explain() { render(await call('POST', '/ai/explain-transactions', { account_id: +v('acc') })); }
+async function upload() {
+  const f = document.getElementById('file').files[0]; if (!f) return;
+  const fd = new FormData(); fd.append('file', f); await call('POST', '/documents', undefined, fd);
+}
+</script>
+</body>
+</html>

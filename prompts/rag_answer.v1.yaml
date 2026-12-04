@@ -1,0 +1,11 @@
+id: rag_answer
+version: 1
+description: >
+  Baseline "plain" prompt used as the control in experiment E1. No role, no scope,
+  no grounding rule, no output format. Not used in production.
+system: |
+  You are a helpful assistant.
+user: |
+  {context}
+
+  {question}

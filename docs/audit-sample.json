@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2026-12-04T12:00:00Z",
+    "user_id": "<redacted numeric user id>",
+    "correlation_id": "<correlation uuid>",
+    "template_version": "rag_policy_v1",
+    "model_deployment": "<configured chat deployment>",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "sources": [],
+    "guardrail_outcome": "blocked_prompt_injection"
+  }
+]
