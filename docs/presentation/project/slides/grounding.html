@@ -1,0 +1,11 @@
+<section id="grounding" class="statement">
+<p class="eyebrow">E5 · RAG vs model only</p>
+<h2 style="font-size:72px;">Without the bank’s documents, the model got 2 of 12 right</h2>
+<div class="cards two" style="gap:64px;">
+<div class="rise d1"><p class="num" style="font-size:120px;">17%</p><p class="label">correct with the model alone<br>35 of 48 claims unsupported by the documents</p></div>
+<div class="rise d2"><p class="num" style="font-size:120px;">100%</p><p class="label">correct with RAG<br>0 unsupported claims after review (the judge flagged 1; the PDF confirms it)</p></div>
+</div>
+<div class="spacer"></div>
+<p class="rise d3" style="font-size:30px;">Model alone, asked about card fraud liability: <i>“report within 24 hours … up to $35”</i>, a US rule in the wrong currency. The bank’s rule is zero liability within 3 working days.</p>
+<aside>The checker extracted every factual claim from each answer and verified it against the full text of all six documents downloaded from Blob. This is the strongest argument for the architecture: the model is fluent but knows nothing about this bank.</aside>
+</section>

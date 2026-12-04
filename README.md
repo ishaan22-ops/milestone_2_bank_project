@@ -22,6 +22,7 @@ Foundry** resource. Everything else runs locally with **one `docker compose` com
 | [docs/05-experiments.md](docs/05-experiments.md) | experiments E1–E6, evaluation set, final configuration |
 | [docs/06-governance.md](docs/06-governance.md) | Responsible AI note, guardrails, audit, deployment |
 | [docs/demo-script.md](docs/demo-script.md) | the 10-step live demonstration with exact commands |
+| [docs/presentation/](docs/presentation/project/deck.json) | source of the 16-slide final presentation (problem, architecture, AI design, experiments, guardrails, demo) |
 | [postman/](postman/bank-capstone.postman_collection.json) | 46-request collection covering every core and AI endpoint |
 
 ## Architecture at a glance

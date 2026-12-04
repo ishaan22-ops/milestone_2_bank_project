@@ -1,0 +1,12 @@
+<section id="prompts-tools">
+<p class="eyebrow">Prompt engineering and model APIs</p>
+<h2>Prompts are versioned files; the model can read but never write</h2>
+<div class="cards">
+<div class="card rise d1"><h3>Versioned templates</h3><p class="txt">prompts/rag_answer.v1 plain<br>v2 structured system prompt<br><b>v3 + two few-shot examples (production)</b><br>transaction_explainer.v1<br><br>Role, tone, scope, refusal rule and “answer only from the provided context”.</p></div>
+<div class="card rise d2"><h3>Validated JSON</h3><p class="txt">Strict JSON schema:<br><span class="mono">answer · answer_found · citations · confidence</span><br><br>Parsed with Pydantic. Every cited document and page must be one that was retrieved. Invalid output is never shown; it escalates.</p></div>
+<div class="card hl rise d3"><h3>Tool calling</h3><p class="txt">The model asks for <span class="mono">get_recent_transactions(account_id)</span>; the service checks the caller owns the account, then runs it.<br><br>Foundry Agent Service when authorised, otherwise the same agent through chat-completions tools.</p></div>
+</div>
+<div class="spacer"></div>
+<p class="note">Errors: 429 waits for retry-after · timeouts and 5xx back off exponentially (3 retries, 30 s) · a content-filter result becomes a polite refusal and is never retried. Each path has a unit test.</p>
+<aside>The tools are read-only: list_my_accounts and get_recent_transactions. There is no write tool, so even a successful prompt injection could not move money. A tool call for someone else’s account number is denied and logged.</aside>
+</section>

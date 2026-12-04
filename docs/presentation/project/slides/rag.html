@@ -1,0 +1,31 @@
+<section id="rag">
+<p class="eyebrow">RAG and vector database</p>
+<h2>From Azure Blob Storage to a cited answer</h2>
+<p class="rowlabel">Ingestion · POST /ai/ingest (ADMIN)</p>
+<div class="flow rise d1" style="margin-bottom:40px;">
+<div class="step"><h3>Blob</h3><p class="txt">bank-policies container, 6 documents</p></div>
+<div class="arrow">→</div>
+<div class="step"><h3>Extract</h3><p class="txt">page by page: PDF tables kept, DOCX, TXT</p></div>
+<div class="arrow">→</div>
+<div class="step"><h3>Chunk</h3><p class="txt">200 tokens, 30 overlap, never across pages</p></div>
+<div class="arrow">→</div>
+<div class="step"><h3>Embed</h3><p class="txt">text-embedding-3-small, 1,536 dims</p></div>
+<div class="arrow">→</div>
+<div class="step hl"><h3>Qdrant</h3><p class="txt">24 chunks + name, path, page, chunk ID, date</p></div>
+</div>
+<p class="rowlabel">Query · POST /ai/chat</p>
+<div class="flow rise d2">
+<div class="step"><h3>Guardrails</h3><p class="txt">mask PII, block injection</p></div>
+<div class="arrow">→</div>
+<div class="step"><h3>Top-4</h3><p class="txt">cosine similarity</p></div>
+<div class="arrow">→</div>
+<div class="step hl"><h3>Gate 0.35</h3><p class="txt">nothing passes: “not found”, no model call</p></div>
+<div class="arrow">→</div>
+<div class="step"><h3>gpt-5-nano</h3><p class="txt">prompt v3, JSON schema</p></div>
+<div class="arrow">→</div>
+<div class="step"><h3>Validate</h3><p class="txt">no source, no answer</p></div>
+</div>
+<div class="spacer"></div>
+<p class="note">Re-ingestion: blob ETag + config signature skip unchanged files; IDs are uuid5(blob path + chunk index), so the same chunk can never be stored twice.</p>
+<aside>Documents enter only through document-service, ADMIN only, and the ingestion job reads only from Blob, never local disk. Page-bounded chunks make page citations exact. The threshold gate means an off-topic question costs nothing and can’t be guessed at.</aside>
+</section>

@@ -1,0 +1,22 @@
+<section id="architecture">
+<p class="eyebrow">Architecture</p>
+<h2>Eight services, each owning its own data</h2>
+<div class="flow rise d1" style="margin-bottom:16px;">
+<div class="step" style="flex:1;"><h3>Client</h3><p class="txt">Web UI · Postman · smoke-test scripts</p></div>
+<div class="arrow">→</div>
+<div class="step hl" style="flex:2.2;"><h3>api-gateway</h3><p class="txt">Single entry point · validates JWT with auth-service · rate limit · X-Correlation-ID · blocks /internal routes</p></div>
+</div>
+<div class="cards four">
+<div class="card rise d2" style="padding:24px;"><h3 style="font-size:26px;">auth-service</h3><p class="txt">users · JWT · CUSTOMER / ADMIN<br><b>auth-db</b></p></div>
+<div class="card rise d2" style="padding:24px;"><h3 style="font-size:26px;">customer-service</h3><p class="txt">profile · KYC status<br><b>customer-db</b></p></div>
+<div class="card rise d2" style="padding:24px;"><h3 style="font-size:26px;">account-service</h3><p class="txt">accounts · balances · postings<br><b>account-db</b></p></div>
+<div class="card rise d2" style="padding:24px;"><h3 style="font-size:26px;">transaction-service</h3><p class="txt">ledger · statement · outbox<br><b>transaction-db</b></p></div>
+<div class="card rise d3" style="padding:24px;"><h3 style="font-size:26px;">notification-service</h3><p class="txt">consumes events<br><b>notification-db</b></p></div>
+<div class="card rise d3" style="padding:24px;"><h3 style="font-size:26px;">document-service</h3><p class="txt">ADMIN upload / list / fetch<br><b>Azure Blob Storage</b></p></div>
+<div class="card hl rise d3" style="padding:24px;"><h3 style="font-size:26px;">ai-assistant-service</h3><p class="txt">RAG · prompts · tools · guardrails<br><b>Qdrant · ai-db audit</b></p></div>
+<div class="card rise d3" style="padding:24px;"><h3 style="font-size:26px;">RabbitMQ</h3><p class="txt">exchange bank.events<br><b>transfer.completed · user.login</b></p></div>
+</div>
+<div class="spacer"></div>
+<p class="note">16 containers · Python 3.12 + FastAPI · 6 PostgreSQL databases, none shared · REST with timeouts between services · /health and structured JSON errors everywhere</p>
+<aside>Point out data ownership: balances live only in account-db, the ledger only in transaction-db. No service reads another’s tables; it calls the owning service’s API with a timeout. The gateway holds no data. A contract test fails the build if two services share a database.</aside>
+</section>

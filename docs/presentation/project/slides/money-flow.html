@@ -1,0 +1,22 @@
+<section id="money-flow">
+<p class="eyebrow">Core banking · B1–B7</p>
+<h2>Transfers are atomic and idempotent; notifications follow by event</h2>
+<div style="display:flex;gap:64px;">
+<div style="flex:1.35;">
+<p class="rowlabel">A transfer, step by step</p>
+<ol class="clean" style="margin:0;padding-left:40px;">
+<li style="font-size:26px;line-height:1.4;color:#4A5568;margin-bottom:14px;"><b>POST /transactions/transfer</b> with a <b>requestId</b>; a repeat returns the first result, with no second debit</li>
+<li style="font-size:26px;line-height:1.4;color:#4A5568;margin-bottom:14px;">account-service posts both legs in <b>one database transaction</b> with row locks; insufficient funds returns a clear 422</li>
+<li style="font-size:26px;line-height:1.4;color:#4A5568;margin-bottom:14px;">Ledger entries and an <b>outbox</b> row commit together</li>
+<li style="font-size:26px;line-height:1.4;color:#4A5568;margin-bottom:14px;">A relay publishes <b>transfer.completed</b> to RabbitMQ</li>
+<li style="font-size:26px;line-height:1.4;color:#4A5568;margin-bottom:14px;">notification-service records it for both parties; the API never waits</li>
+</ol>
+</div>
+<div class="card hl rise d3" style="flex:1;">
+<h3>Checked by the smoke test</h3>
+<p class="txt">B1 401 without a token, 200 with one<br>B2 account number generated, balance 0.00<br>B3 deposit, withdraw, overdraft refused<br>B4 atomic transfer, replay safe<br>B5 statement newest first, running balance<br>B6 notifications for both parties<br>B7 another customer’s account → 403</p>
+<p class="txt" style="margin-top:16px;"><b>32 / 32 checks passed</b></p>
+</div>
+</div>
+<aside>The outbox pattern means a transfer can never be committed without its event, and the event is never published for a transfer that rolled back. Ownership is checked again inside the owning service, not only at the gateway, so B7 holds even for internal callers.</aside>
+</section>

@@ -1,0 +1,9 @@
+<section id="next">
+<p class="eyebrow">Limits and next steps</p>
+<h2>What we would do before production</h2>
+<div class="cards two">
+<div class="card rise d1"><h3>Open in this prototype</h3><p class="txt"><b>Foundry Agent Service:</b> the service principal is ready, but the “Foundry User” role needs an Owner to assign it. Until then the same agent runs through chat-completions tool calling, and every response says which backend answered.<br><br><b>gpt-5-nano temperature</b> is fixed at 1, so wording varies between runs while the facts stay the same.</p></div>
+<div class="card hl rise d2"><h3>Production hardening</h3><p class="txt">Managed identity and Key Vault instead of keys<br>Azure AI Language PII detection for names and addresses<br>Prompt Shields scan of documents at upload<br>Redis or API Management for rate limits<br>Case-management UI for escalations<br>Encrypted, retained audit store</p></div>
+</div>
+<aside>Be direct about the agent role: it is an Azure permission the build account does not have, not a code gap. The code switches to Foundry Agent Service automatically once the role exists.</aside>
+</section>

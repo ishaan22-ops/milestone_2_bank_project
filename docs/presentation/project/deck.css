@@ -1,0 +1,85 @@
+:root {
+  --ink: #14213D;
+  --paper: #F7F6F2;
+  --card: #FDFDFB;
+  --line: #DDDAD0;
+  --body: #4A5568;
+  --teal: #0F766E;
+  --teal-soft: #E3F1EF;
+  --amber: #E8A33D;
+  --mint: #5EEAD4;
+  --mist: #C9D4E5;
+}
+
+section {
+  padding: 128px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+section.dark { background: var(--ink); color: var(--paper); }
+section.statement { background: var(--amber); color: var(--ink); }
+
+h1 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 104px; font-weight: 700; line-height: 1.05; margin: 0; }
+h2 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 60px; font-weight: 700; line-height: 1.1; margin: 0 0 48px; }
+h3 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 32px; font-weight: 600; line-height: 1.2; margin: 0 0 12px; color: var(--ink); }
+p { font-size: 28px; line-height: 1.4; margin: 0; color: var(--body); }
+.dark p { color: var(--mist); }
+.dark h3 { color: var(--paper); }
+.statement p { color: var(--ink); }
+
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin: 0 0 24px; }
+.dark .eyebrow { color: var(--mint); }
+.statement .eyebrow { color: var(--ink); }
+
+/* cards */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.cards.two { grid-template-columns: repeat(2, 1fr); }
+.cards.four { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 40px; }
+.card .txt { font-size: 24px; line-height: 1.45; color: var(--body); }
+.card.hl { border-color: var(--teal); background: var(--teal-soft); }
+.dark .card { background: #1D2C4F; border-color: #34466F; }
+.dark .card .txt { color: var(--mist); }
+
+/* big numbers */
+.num { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 88px; font-weight: 700; line-height: 1; color: var(--teal); margin: 0 0 12px; }
+.statement .num { color: var(--ink); }
+.label { font-size: 24px; line-height: 1.4; color: var(--body); }
+.statement .label { color: var(--ink); }
+
+/* tables */
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 24px; font-weight: 600; color: var(--teal); border-bottom: 3px solid var(--ink); padding: 12px 16px; }
+td { font-size: 24px; line-height: 1.35; color: var(--ink); border-bottom: 1px solid var(--line); padding: 14px 16px; vertical-align: top; }
+td.win { background: var(--teal-soft); font-weight: 600; }
+
+/* pipeline */
+.flow { display: flex; align-items: stretch; gap: 0; }
+.step { flex: 1; background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 24px 22px; }
+.step .txt { font-size: 24px; line-height: 1.35; color: var(--body); }
+.step h3 { font-size: 26px; margin: 0 0 8px; }
+.step.hl { border-color: var(--teal); background: var(--teal-soft); }
+.arrow { width: 44px; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 32px; color: var(--teal); }
+.rowlabel { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); margin: 0 0 16px; }
+
+/* lists */
+ul.clean { margin: 0; padding-left: 32px; }
+ul.clean li { font-size: 26px; line-height: 1.45; color: var(--body); margin-bottom: 10px; }
+.dark ul.clean li { color: var(--mist); }
+ol.steps { margin: 0; padding-left: 44px; columns: 2; column-gap: 72px; }
+ol.steps li { font-size: 26px; line-height: 1.4; color: var(--body); margin-bottom: 18px; break-inside: avoid; }
+
+.note { font-size: 24px; color: var(--body); margin-top: 32px; }
+.mono { font-family: 'Courier New', monospace; }
+.spacer { flex: 1; }
+
+/* motion: the plain rule is the finished look */
+.rise { animation: rise 0.6s ease-out both; }
+.d1 { animation-delay: 0.1s; }
+.d2 { animation-delay: 0.25s; }
+.d3 { animation-delay: 0.4s; }
+.d4 { animation-delay: 0.55s; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }

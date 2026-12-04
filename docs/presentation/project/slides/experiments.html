@@ -1,0 +1,15 @@
+<section id="experiments">
+<p class="eyebrow">GenAI experimentation · 14-question evaluation set</p>
+<h2>One variable at a time, measured on live Azure</h2>
+<table class="rise d1">
+<tr><th style="width:17%;">Experiment</th><th style="width:43%;">Result (accuracy)</th><th style="width:24%;">What we learned</th><th>Chosen</th></tr>
+<tr><td><b>E1 Prompt</b></td><td>plain 0.86 (0% valid JSON) · structured 0.79 · few-shot <b>0.93</b></td><td>Plain prompt invented a car-loan rate</td><td class="win">v3 few-shot</td></tr>
+<tr><td><b>E2 Temperature</b></td><td>effort minimal <b>0.93</b> · low 0.73 · medium 0.13</td><td>Higher effort ran out of output tokens</td><td class="win">minimal</td></tr>
+<tr><td><b>E3 Chunk size</b></td><td>100 → 1.00 · 200 → <b>1.00</b> · 400 → 0.93</td><td>400 mixed rows of a table</td><td class="win">200 / 30</td></tr>
+<tr><td><b>E4 Top-k</b></td><td>2 → 0.86 · 4 → <b>0.93</b> · 8 → 0.93 (+16% cost)</td><td>k=2 missed the second document</td><td class="win">4</td></tr>
+<tr><td><b>E6 Threshold</b></td><td>0.35 keeps 12/12 answerable; 0.40 loses one</td><td>Embedding scores run 0.38–0.66, not 0.75</td><td class="win">0.35</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="note">Temperature itself could not be varied: Azure applies 1.0 for all four requested values, so reasoning effort was tested as the controllable alternative. Runs differ by about one question, so smaller gaps are not treated as meaningful.</p>
+<aside>Everything is in eval/results/experiment_log.csv and the per-question JSON files. The E1 finding is the most important one: with a plain prompt the model told a customer the car-loan rate was 10.75–19%, which is actually the personal-loan rate. The few-shot refusal example fixed it.</aside>
+</section>

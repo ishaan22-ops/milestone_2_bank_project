@@ -65,6 +65,9 @@ find this in the bank's documents"* message
 
 * **One command:** `docker compose up --build -d` starts 8 services, 6 PostgreSQL databases, Qdrant and
   RabbitMQ (16 containers) with health checks and `depends_on: service_healthy` ordering.
+* **Clean-clone check (2026-12-04):** a fresh `git clone` with only `.env` added, built with
+  `docker compose build --no-cache`, reached 16/16 healthy containers. `scripts/seed_documents.py` then
+  indexed 24 chunks from Blob and `scripts/smoke_test.py` passed 32/32 checks.
 * **Configuration:** environment variables only; `.env.example` documents every variable with placeholders.
 * **Verification:** `python scripts/smoke_test.py` runs the full demonstration script (32 checks) and
   `python -m pytest` runs 67 offline unit and contract tests.

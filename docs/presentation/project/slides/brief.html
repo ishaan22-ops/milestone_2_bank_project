@@ -1,0 +1,12 @@
+<section id="brief">
+<p class="eyebrow">The brief</p>
+<h2>Replace the monolith, and add an AI assistant the bank can trust</h2>
+<div class="cards">
+<div class="card rise d1"><h3>Microservices</h3><p class="txt">Eight services, each with its own codebase, container and data store. Events, not shared tables, connect them.</p></div>
+<div class="card rise d2"><h3>A useful assistant</h3><p class="txt">Answers product, fee and policy questions from approved documents in Azure Blob Storage, and explains a customer’s own transactions in plain language.</p></div>
+<div class="card hl rise d3"><h3>Safe by design</h3><p class="txt">No personal data leaks, no answer without a source, no actions or financial advice, and an audit trail for every request.</p></div>
+</div>
+<div class="spacer"></div>
+<p class="note">Constraints: Azure OpenAI only · documents read only from Azure Blob Storage · local vector database · one-command Docker Compose · no secrets in Git</p>
+<aside>Leadership asked for two things at once: a modern platform and an AI assistant. The hard part is the third card. A bank cannot ship an assistant that invents a fee or reveals another customer’s balance, so every design decision that follows is about making answers checkable.</aside>
+</section>

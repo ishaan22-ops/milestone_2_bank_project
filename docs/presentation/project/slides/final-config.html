@@ -1,0 +1,21 @@
+<section id="final-config">
+<p class="eyebrow">Recommended configuration</p>
+<h2>Every setting traces back to an experiment</h2>
+<table class="rise d1">
+<tr><th style="width:30%;">Setting</th><th style="width:38%;">Value</th><th>Evidence</th></tr>
+<tr><td>Chunk size / overlap</td><td><b>200 / 30 tokens</b>, page-bounded</td><td>E3</td></tr>
+<tr><td>Top-k</td><td><b>4</b></td><td>E4</td></tr>
+<tr><td>Similarity threshold</td><td><b>0.35</b></td><td>E6</td></tr>
+<tr><td>Prompt</td><td><b>rag_answer.v3</b>, structured + few-shot</td><td>E1</td></tr>
+<tr><td>Output</td><td><b>strict JSON schema</b> + citation check</td><td>E1, 100% valid</td></tr>
+<tr><td>Reasoning effort / output cap</td><td><b>minimal / 800 tokens</b></td><td>E2</td></tr>
+<tr><td>Grounding</td><td><b>RAG on</b>, no source means no answer</td><td>E5</td></tr>
+</table>
+<div class="spacer"></div>
+<div class="cards three-up" style="grid-template-columns:repeat(3,1fr);">
+<div class="card hl rise d2" style="padding:24px 32px;"><p class="label"><b style="color:#14213D;">14 / 14</b> RAG questions correct through the API</p></div>
+<div class="card hl rise d2" style="padding:24px 32px;"><p class="label"><b style="color:#14213D;">≈ $0.10</b> per 1,000 questions</p></div>
+<div class="card hl rise d2" style="padding:24px 32px;"><p class="label"><b style="color:#14213D;">≈ 2.3 s</b> typical answer latency</p></div>
+</div>
+<aside>Re-run the experiments before changing the model, the prompt, the embedding model or the document set; any of them changes these numbers.</aside>
+</section>

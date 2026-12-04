@@ -1,0 +1,12 @@
+<section id="governance">
+<p class="eyebrow">Governance and deployment</p>
+<h2>Every AI request leaves a trail, with no raw PII in it</h2>
+<div class="cards">
+<div class="card rise d1"><h3>Audit log</h3><p class="txt">Timestamp, user ID, correlation ID, prompt template and version, model deployment, token counts, sources with scores, guardrail outcome, tool calls, masked question.<br><br><b>27 sample records, 0 unmasked card numbers.</b></p></div>
+<div class="card rise d2"><h3>Rate limit and escalation</h3><p class="txt">10 AI requests per user per minute; the 11th gets 429 with retry-after.<br><br>“Speak to a human”, low confidence or invalid output escalates with a reference number, listed at GET /ai/escalations.</p></div>
+<div class="card hl rise d3"><h3>One-command deployment</h3><p class="txt">docker compose up --build -d starts 16 containers with health checks and startup order.<br><br>Proven from a clean clone with no build cache: 16 / 16 healthy, 32 / 32 smoke checks. Secrets only in a git-ignored .env.</p></div>
+</div>
+<div class="spacer"></div>
+<p class="note">Not built, and why (docs/06-governance.md): ML-based name detection, managed identity and Key Vault, distributed rate limiting, a human-review UI, encrypted audit retention.</p>
+<aside>67 offline unit and contract tests also run with pytest. The contract test fails if a secret, a shared database or a forbidden name ever enters the repository.</aside>
+</section>

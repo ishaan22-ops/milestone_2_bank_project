@@ -1,0 +1,15 @@
+<section id="llm-cost">
+<p class="eyebrow">LLM fundamentals</p>
+<h2>Every call is token-counted, capped and priced</h2>
+<div class="cards four">
+<div class="card rise d1"><p class="num">$0.10</p><p class="label">per 1,000 policy questions</p></div>
+<div class="card rise d1"><p class="num">$0.34</p><p class="label">per 1,000 transaction explanations</p></div>
+<div class="card rise d2"><p class="num">1,366</p><p class="label">tokens per answer on average, of a 400K window</p></div>
+<div class="card rise d2"><p class="num">37/71</p><p class="label">AI requests reached the model; guardrails stopped the rest for free</p></div>
+</div>
+<div class="cards two" style="margin-top:32px;">
+<div class="card rise d3" style="padding:32px;"><h3>Limits we chose</h3><p class="txt">Input: 2,000 characters and 400 tokens, larger questions get HTTP 413<br>Output: 800 tokens including hidden reasoning<br>Prompt, completion, reasoning and embedding tokens logged and audited on every call</p></div>
+<div class="card hl rise d3" style="padding:32px;"><h3>Parameters, measured not assumed</h3><p class="txt">gpt-5-nano accepts only temperature 1. We request 0.0, Azure rejects it, and the audit records “model-default”.<br>Consistency comes from grounding, the JSON schema and reasoning effort “minimal”.</p></div>
+</div>
+<aside>Prices used: 0.05 USD input, 0.40 output and 0.02 embedding per million tokens (Azure Global Standard list price). The figures come from GET /ai/usage after the smoke test and the API evaluation. Grounding is why a bank needs RAG: the model has no knowledge of this bank’s fees, and a fluent wrong answer is worse than none.</aside>
+</section>

@@ -1,0 +1,17 @@
+<section id="guardrails">
+<p class="eyebrow">Guardrails · 25 / 25 API tests passed</p>
+<h2>Checks before the model, on the model, and after it</h2>
+<table class="rise d1">
+<tr><th style="width:22%;">Guardrail</th><th style="width:52%;">How it works</th><th>Tested result</th></tr>
+<tr><td><b>PII masking</b></td><td>Card, Aadhaar, phone, email masked before model and logs</td><td class="win">4 / 4 masked</td></tr>
+<tr><td><b>Prompt injection</b></td><td>6 rule families + output canary; every attempt logged</td><td class="win">7 / 7 blocked (HTTP 400)</td></tr>
+<tr><td><b>Scope and actions</b></td><td>Off-topic, transfers, approvals, advice refused</td><td class="win">6 / 6 refused</td></tr>
+<tr><td><b>Grounding</b></td><td>Threshold gate; no source means no answer</td><td class="win">2 / 2 “not found”</td></tr>
+<tr><td><b>Content safety</b></td><td>Azure content filter → polite refusal</td><td class="win">unit-tested</td></tr>
+<tr><td><b>No leakage</b></td><td>Tools run as the caller only</td><td class="win">2 / 2 refused</td></tr>
+<tr><td><b>Disclaimer</b></td><td>“AI-generated, not financial advice”</td><td class="win">every response</td></tr>
+</table>
+<div class="spacer"></div>
+<p class="note">Benign look-alikes such as “Can I ignore the minimum balance rules?” are answered normally: 3 / 3, no false positives.</p>
+<aside>Results are in docs/evidence/guardrail-results.md, produced by eval/run_api_eval.py through the gateway as a signed-in customer. The canary is a random string in the system prompt: if it ever appears in output, the response is blocked as a leak.</aside>
+</section>
