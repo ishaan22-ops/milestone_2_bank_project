@@ -182,7 +182,8 @@ Self-registration always creates a CUSTOMER.
 
 All evidence is in [`docs/evidence/`](docs/evidence/): smoke run, RAG test results, guardrail results,
 audit sample, usage and cost, ingestion log, vector DB stats, a blob listing taken straight from Azure,
-and Qdrant dashboard screenshots (`screenshots/`). Regenerate it with `python scripts/smoke_test.py
+Qdrant dashboard screenshots (`screenshots/`), and 14 screenshots of the 10-step demo run through
+the web UI (`screenshots/demo/`). Regenerate it with `python scripts/smoke_test.py
 --evidence docs/evidence/smoke-run.json`, `python eval/run_api_eval.py` and
 `python scripts/collect_evidence.py`.
 
