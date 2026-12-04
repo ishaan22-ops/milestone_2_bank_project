@@ -3,111 +3,577 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Harbourline Bank – demo client</title>
+<title>Harbourline Bank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
 <style>
-  :root { --ink:#1d2433; --muted:#5d6b82; --line:#d9dee8; --bg:#f5f7fa; --accent:#0f5fa8; --ok:#1d7a46; --warn:#a15c00; --bad:#b42318; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
-  header { background:#fff; border-bottom:1px solid var(--line); padding:12px 24px; display:flex; gap:16px; align-items:center; }
-  header h1 { font-size:17px; margin:0; flex:1; }
-  main { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; padding:16px 24px; }
-  section { background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
-  h2 { font-size:14px; margin:0 0 10px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
-  label { display:block; font-size:12px; color:var(--muted); margin-top:6px; }
-  input, select, textarea { width:100%; padding:7px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; }
-  textarea { min-height:64px; resize:vertical; }
-  button { margin-top:8px; padding:7px 12px; border:0; border-radius:6px; background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
-  button.secondary { background:#e8eef7; color:var(--accent); }
-  .row { display:flex; gap:8px; } .row > * { flex:1; }
-  pre { background:#0f1729; color:#d6e2ff; padding:10px; border-radius:6px; max-height:320px; overflow:auto; font-size:12px; white-space:pre-wrap; }
-  .answer { border-left:3px solid var(--accent); padding:6px 10px; margin:8px 0; background:#f2f6fb; }
-  .status { display:inline-block; font-size:11px; padding:1px 7px; border-radius:10px; background:#e8eef7; color:var(--accent); }
-  .status.refused,.status.blocked { background:#fde8e6; color:var(--bad); } .status.not_found,.status.escalated { background:#fff1dc; color:var(--warn); }
-  .muted { color:var(--muted); font-size:12px; }
-  #who { color:var(--muted); }
+  :root {
+    --forest: #0B3B2E;      /* deep canopy */
+    --forest-2: #0F4D3B;
+    --emerald: #047857;     /* primary */
+    --emerald-2: #059669;
+    --leaf: #D1EBDD;        /* soft leaf tint */
+    --moss: #5E7D67;        /* muted text */
+    --bark: #3B3226;        /* body ink */
+    --cream: #F7F3EA;       /* page */
+    --linen: #FFFDF7;       /* cards */
+    --sand: #E7DFCE;        /* borders */
+    --gold: #B8913A;        /* royal accent */
+    --gold-soft: #F3E7C4;
+    --clay: #A4442A;        /* errors */
+    --clay-soft: #F8E4DC;
+    --amber-soft: #FBEFD5;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(11,59,46,.06), 0 8px 24px rgba(11,59,46,.07);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font: 15px/1.55 'Nunito Sans', 'Segoe UI', system-ui, sans-serif; color: var(--bark); background: var(--cream); }
+  h1, h2, h3, .serif { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--forest); margin: 0; }
+  button { font: inherit; cursor: pointer; }
+  input, select, textarea { font: inherit; color: var(--bark); }
+  .hidden { display: none !important; }
+
+  /* ---------- auth ---------- */
+  .auth { min-height: 100vh; display: grid; grid-template-columns: 1.05fr 1fr; }
+  .auth-art { position: relative; overflow: hidden; color: #EAF5EE; padding: 56px 64px; display: flex; flex-direction: column;
+    background: radial-gradient(120% 90% at 10% 0%, #13634B 0%, var(--forest) 55%, #082A21 100%); }
+  .auth-art svg.leaves { position: absolute; right: -60px; bottom: -40px; width: 560px; opacity: .22; }
+  .crest { display: flex; align-items: center; gap: 14px; }
+  .crest .mark { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+    border: 1.5px solid var(--gold); background: rgba(184,145,58,.12); }
+  .crest .name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 700; letter-spacing: .02em; color: #F7F3EA; }
+  .crest .name small { display: block; font-family: 'Nunito Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .28em; color: var(--gold); text-transform: uppercase; }
+  .auth-copy { margin-top: auto; max-width: 460px; position: relative; }
+  .auth-copy h1 { color: #F7F3EA; font-size: 56px; line-height: 1.05; font-weight: 600; }
+  .auth-copy h1 em { color: var(--gold-soft); font-style: italic; }
+  .auth-copy p { color: #BFD9CB; font-size: 17px; margin: 18px 0 0; }
+  .auth-points { display: flex; gap: 28px; margin-top: 36px; position: relative; }
+  .auth-points div { font-size: 13px; color: #BFD9CB; }
+  .auth-points b { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; color: var(--gold-soft); font-weight: 600; }
+  .auth-form { display: grid; place-items: center; padding: 48px 24px; }
+  .auth-card { width: 100%; max-width: 420px; }
+  .auth-card h2 { font-size: 40px; font-weight: 600; }
+  .auth-card .sub { color: var(--moss); margin: 6px 0 28px; }
+  .tabs { display: flex; gap: 4px; background: #EFE8D8; padding: 4px; border-radius: 999px; margin-bottom: 28px; }
+  .tabs button { flex: 1; border: 0; background: transparent; padding: 10px 0; border-radius: 999px; color: var(--moss); font-weight: 700; }
+  .tabs button.on { background: var(--linen); color: var(--forest); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .field { margin-bottom: 16px; }
+  .field label { display: block; font-size: 13px; font-weight: 700; color: var(--forest-2); margin-bottom: 6px; }
+  .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border: 1.5px solid var(--sand); border-radius: 10px; background: var(--linen); outline: none; transition: border-color .15s, box-shadow .15s; }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--emerald-2); box-shadow: 0 0 0 4px rgba(5,150,105,.12); }
+  .hint { font-size: 12px; color: var(--moss); margin-top: 6px; }
+  .btn { border: 0; border-radius: 10px; padding: 12px 18px; font-weight: 700; background: var(--emerald); color: #F7FFF9; transition: background .15s, transform .05s; }
+  .btn:hover { background: #036148; }
+  .btn:active { transform: translateY(1px); }
+  .btn:disabled { opacity: .6; cursor: wait; }
+  .btn.block { width: 100%; padding: 14px; font-size: 16px; }
+  .btn.ghost { background: transparent; color: var(--emerald); border: 1.5px solid var(--sand); }
+  .btn.ghost:hover { background: var(--leaf); border-color: var(--leaf); }
+  .btn.gold { background: var(--gold); color: #fff; }
+  .btn.gold:hover { background: #9C7A2F; }
+  .btn.sm { padding: 8px 12px; font-size: 13px; }
+  .alert { padding: 11px 14px; border-radius: 10px; font-size: 14px; margin-bottom: 16px; }
+  .alert.err { background: var(--clay-soft); color: var(--clay); }
+  .alert.ok { background: var(--leaf); color: var(--forest-2); }
+  .fine { font-size: 12px; color: var(--moss); text-align: center; margin-top: 22px; }
+
+  /* ---------- app ---------- */
+  .topbar { background: var(--forest); color: #EAF5EE; }
+  .topbar .in { max-width: 1240px; margin: 0 auto; padding: 14px 28px; display: flex; align-items: center; gap: 18px; }
+  .topbar .crest .mark { width: 38px; height: 38px; }
+  .topbar .crest .name { font-size: 22px; }
+  .topbar .who { margin-left: auto; text-align: right; font-size: 13px; color: #BFD9CB; }
+  .topbar .who b { color: #F7F3EA; display: block; font-size: 14px; }
+  .role { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .16em; padding: 2px 8px; border-radius: 999px; background: rgba(184,145,58,.18); color: var(--gold-soft); margin-left: 6px; }
+  .topbar .btn.ghost { color: #EAF5EE; border-color: rgba(255,255,255,.25); }
+  .topbar .btn.ghost:hover { background: rgba(255,255,255,.08); }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 32px 28px 56px; }
+  .greet h1 { font-size: 40px; font-weight: 600; }
+  .greet p { color: var(--moss); margin: 4px 0 0; }
+  .grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; margin-top: 28px; }
+  .card { background: var(--linen); border: 1px solid var(--sand); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; }
+  .card h3 { font-size: 26px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+  .card .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+  .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+  .stack { display: grid; gap: 24px; align-content: start; }
+
+  .accounts { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+  .acct { border-radius: 12px; padding: 18px; cursor: pointer; border: 1.5px solid var(--sand); background: #FFFEFA; transition: border-color .15s, box-shadow .15s; }
+  .acct:hover { border-color: var(--emerald-2); }
+  .acct.sel { border-color: var(--emerald); box-shadow: 0 0 0 4px rgba(5,150,105,.12); }
+  .acct .type { font-size: 11px; font-weight: 700; letter-spacing: .18em; color: var(--moss); }
+  .acct .bal { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 34px; font-weight: 600; color: var(--forest); margin: 6px 0 2px; }
+  .acct .num { font-size: 13px; color: var(--moss); letter-spacing: .06em; }
+  .acct.feature { background: linear-gradient(135deg, var(--forest) 0%, #11604A 100%); border-color: transparent; color: #EAF5EE; }
+  .acct.feature .type, .acct.feature .num { color: #BFD9CB; }
+  .acct.feature .bal { color: #F7F3EA; }
+  .empty { color: var(--moss); font-size: 14px; padding: 18px; border: 1.5px dashed var(--sand); border-radius: 12px; text-align: center; }
+
+  .seg { display: flex; gap: 6px; margin-bottom: 16px; }
+  .seg button { border: 1.5px solid var(--sand); background: transparent; color: var(--moss); padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: 13px; }
+  .seg button.on { background: var(--forest); color: #F7F3EA; border-color: var(--forest); }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--moss); font-weight: 700; padding: 8px 10px; border-bottom: 1.5px solid var(--sand); }
+  td { padding: 11px 10px; border-bottom: 1px solid #EFE8D8; }
+  td.amt { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+  td.cr { color: var(--emerald); } td.dr { color: var(--clay); }
+  th.r { text-align: right; }
+
+  .notes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-height: 260px; overflow: auto; }
+  .notes li { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; }
+  .notes .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--emerald-2); margin-top: 7px; flex: none; }
+  .notes .dot.login { background: var(--gold); }
+  .notes small { display: block; color: var(--moss); font-size: 12px; }
+
+  /* assistant */
+  .chat { display: flex; flex-direction: column; gap: 12px; max-height: 420px; overflow: auto; padding: 4px 2px 8px; }
+  .msg { max-width: 88%; padding: 12px 14px; border-radius: 14px; font-size: 14px; }
+  .msg.me { align-self: flex-end; background: var(--forest); color: #F7F3EA; border-bottom-right-radius: 4px; }
+  .msg.bot { align-self: flex-start; background: #F1F7F2; border: 1px solid #DCEBE1; border-bottom-left-radius: 4px; }
+  .msg.bot.warn { background: var(--amber-soft); border-color: #EED9A8; }
+  .msg.bot.bad { background: var(--clay-soft); border-color: #EFC9BC; }
+  .msg .meta { margin-top: 8px; font-size: 12px; color: var(--moss); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip { font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--gold-soft); color: #6E5320; font-weight: 600; }
+  .chip.tool { background: var(--leaf); color: var(--forest-2); }
+  .badge { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: var(--leaf); color: var(--forest-2); margin-bottom: 6px; }
+  .badge.warn { background: #F5DFA6; color: #6E5320; } .badge.bad { background: #EFC2B3; color: var(--clay); }
+  .ask { display: flex; gap: 8px; margin-top: 12px; }
+  .ask textarea { flex: 1; resize: none; height: 48px; padding: 12px 14px; border: 1.5px solid var(--sand); border-radius: 10px; background: #FFFEFA; outline: none; }
+  .ask textarea:focus { border-color: var(--emerald-2); }
+  .suggest { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .suggest button { border: 1px solid var(--sand); background: transparent; border-radius: 999px; padding: 5px 11px; font-size: 12px; color: var(--forest-2); }
+  .suggest button:hover { background: var(--leaf); border-color: var(--leaf); }
+  .disclaimer { font-size: 11px; color: var(--moss); margin-top: 10px; }
+
+  /* admin + inspector */
+  .admin { border-color: #E2D3A8; background: linear-gradient(180deg, #FFFBF0 0%, var(--linen) 100%); }
+  .admin .tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .file { border: 1.5px dashed var(--gold); border-radius: 10px; padding: 9px 12px; background: #FFFDF5; font-size: 13px; }
+  details.inspect { margin-top: 24px; }
+  details.inspect summary { cursor: pointer; color: var(--moss); font-size: 13px; font-weight: 700; }
+  pre { background: #0B2A21; color: #CFE8DA; padding: 14px; border-radius: 10px; max-height: 340px; overflow: auto; font-size: 12px; white-space: pre-wrap; margin: 10px 0 0; }
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--forest); color: #F7F3EA; padding: 12px 20px; border-radius: 999px; font-size: 14px; box-shadow: var(--shadow); z-index: 10; }
+  .toast.err { background: var(--clay); }
+
+  .admin-mode .grid { grid-template-columns: 1fr; }
+  .admin-mode .grid > .stack:first-child { display: none; }
+  .admin-mode .grid > .stack:last-child { grid-template-columns: 1.3fr 1fr; align-items: start; }
+  @media (max-width: 960px) {
+    .auth { grid-template-columns: 1fr; }
+    .auth-art { padding: 32px 24px; min-height: 0; }
+    .auth-copy { margin-top: 36px; }
+    .auth-points { gap: 18px; }
+    .auth-points b { font-size: 18px; }
+    .auth-copy h1 { font-size: 40px; }
+    .grid, .admin-mode .grid > .stack:last-child { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
-<header><h1>Harbourline Bank · microservices + AI assistant demo</h1><span id="who">not signed in</span></header>
-<main>
-  <section>
-    <h2>Sign in</h2>
-    <label>Email</label><input id="email" value="customer.a@example.com">
-    <label>Password</label><input id="password" type="password" value="Passw0rd!A">
-    <div class="row"><button onclick="register()" class="secondary">Register</button><button onclick="login()">Log in</button></div>
-    <label>Full name (for profile)</label><input id="fullname" value="Asha Rao">
-    <button class="secondary" onclick="call('POST','/customers',{full_name:v('fullname')})">Create profile</button>
-  </section>
-  <section>
-    <h2>Accounts</h2>
-    <div class="row"><select id="atype"><option>SAVINGS</option><option>CURRENT</option></select>
-      <button onclick="call('POST','/accounts',{account_type:v('atype')})">Open account</button></div>
-    <button class="secondary" onclick="call('GET','/accounts')">List my accounts</button>
-    <div class="row"><div><label>Account id</label><input id="acc" value="1"></div><div><label>Amount</label><input id="amt" value="5000"></div></div>
-    <div class="row"><button onclick="call('POST','/transactions/deposit',{account_id:+v('acc'),amount:v('amt')})">Deposit</button>
-      <button onclick="call('POST','/transactions/withdraw',{account_id:+v('acc'),amount:v('amt')})">Withdraw</button></div>
-    <div class="row"><div><label>Transfer to account id</label><input id="to" value="2"></div></div>
-    <button onclick="call('POST','/transactions/transfer',{from_account_id:+v('acc'),to_account_id:+v('to'),amount:v('amt'),requestId:crypto.randomUUID()})">Transfer</button>
-    <div class="row"><button class="secondary" onclick="call('GET','/accounts/'+v('acc')+'/statement')">Statement</button>
-      <button class="secondary" onclick="call('GET','/notifications')">Notifications</button></div>
-  </section>
-  <section>
-    <h2>AI assistant</h2>
-    <textarea id="q">What is the minimum balance for a savings account in a metro branch?</textarea>
-    <div class="row"><button onclick="ask()">Ask</button><button class="secondary" onclick="explain()">Explain my last 3 transactions</button></div>
-    <div id="answer"></div>
-  </section>
-  <section>
-    <h2>Admin (documents & audit)</h2>
-    <input type="file" id="file">
-    <div class="row"><button onclick="upload()">Upload to Blob</button><button onclick="call('POST','/ai/ingest',{})">Run ingestion</button></div>
-    <div class="row"><button class="secondary" onclick="call('GET','/documents')">List documents</button>
-      <button class="secondary" onclick="call('GET','/ai/index/stats')">Vector stats</button></div>
-    <div class="row"><button class="secondary" onclick="call('GET','/ai/audit?limit=10')">Audit log</button>
-      <button class="secondary" onclick="call('GET','/ai/usage')">Token usage</button></div>
-  </section>
-  <section style="grid-column:1/-1">
-    <h2>Last response <span class="muted" id="cid"></span></h2>
-    <pre id="out">–</pre>
-  </section>
-</main>
+
+<!-- Leaf crest used in both screens -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="crest" viewBox="0 0 32 32">
+    <path d="M16 3c6 4 9 9 9 14 0 6-4 10-9 12-5-2-9-6-9-12 0-5 3-10 9-14z" fill="none" stroke="#B8913A" stroke-width="1.6"/>
+    <path d="M16 8v19M16 14l-4-3M16 18l5-4M16 22l-4-3" fill="none" stroke="#F3E7C4" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<!-- ======================= SIGN IN / REGISTER ======================= -->
+<div id="authView" class="auth">
+  <aside class="auth-art">
+    <div class="crest">
+      <div class="mark"><svg width="26" height="26"><use href="#crest"/></svg></div>
+      <div class="name">Harbourline Bank<small>Est. on trust</small></div>
+    </div>
+    <div class="auth-copy">
+      <h1>Rooted in trust.<br><em>Growing with you.</em></h1>
+      <p>Everyday banking with a quiet, careful assistant that answers only from the bank’s own policies — and never shares what is yours.</p>
+    </div>
+    <div class="auth-points">
+      <div><b>Your data</b>stays yours</div>
+      <div><b>Every answer</b>cites its source</div>
+      <div><b>Real people</b>one tap away</div>
+    </div>
+    <svg class="leaves" viewBox="0 0 400 400" aria-hidden="true">
+      <g fill="none" stroke="#F3E7C4" stroke-width="2">
+        <path d="M200 380C120 300 100 200 160 90c60 70 90 170 40 290z"/><path d="M200 380C180 280 168 190 160 90"/>
+        <path d="M230 380c40-90 100-150 160-170-10 80-70 150-160 170z"/><path d="M230 380c50-60 100-110 160-170"/>
+        <path d="M170 380c-30-70-90-120-160-130 20 70 80 120 160 130z"/><path d="M170 380C120 330 70 290 10 250"/>
+      </g>
+    </svg>
+  </aside>
+
+  <main class="auth-form">
+    <div class="auth-card">
+      <h2 id="authTitle">Welcome back</h2>
+      <p class="sub" id="authSub">Sign in to your accounts.</p>
+      <div class="tabs" role="tablist">
+        <button id="tabLogin" class="on" role="tab" onclick="setMode('login')">Sign in</button>
+        <button id="tabRegister" role="tab" onclick="setMode('register')">Create account</button>
+      </div>
+      <div id="authMsg" class="alert hidden"></div>
+      <form id="authForm" onsubmit="return submitAuth(event)" novalidate>
+        <div class="field hidden" id="nameField">
+          <label for="fullName">Full name</label>
+          <input id="fullName" autocomplete="name" placeholder="As on your ID">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password" placeholder="At least 8 characters" required>
+          <div class="hint hidden" id="pwHint">Use 8 or more characters.</div>
+        </div>
+        <div class="field hidden" id="confirmField">
+          <label for="confirm">Confirm password</label>
+          <input id="confirm" type="password" autocomplete="new-password">
+        </div>
+        <button class="btn block" id="authBtn" type="submit">Sign in</button>
+      </form>
+      <p class="fine">Protected by token-based sign-in. Harbourline Bank is a demonstration bank.</p>
+    </div>
+  </main>
+</div>
+
+<!-- ======================= DASHBOARD ======================= -->
+<div id="appView" class="hidden">
+  <header class="topbar"><div class="in">
+    <div class="crest">
+      <div class="mark"><svg width="22" height="22"><use href="#crest"/></svg></div>
+      <div class="name">Harbourline Bank</div>
+    </div>
+    <div class="who"><b id="whoName">—</b><span id="whoEmail"></span><span class="role" id="whoRole"></span></div>
+    <button class="btn ghost sm" onclick="logout()">Sign out</button>
+  </div></header>
+
+  <div class="wrap">
+    <div class="greet">
+      <div class="eyebrow" id="today"></div>
+      <h1 id="greeting">Good day</h1>
+      <p id="greetSub">Here is where your money stands.</p>
+    </div>
+
+    <section class="card admin hidden" id="adminCard" style="margin-top:28px">
+      <div class="head"><h3>Administration</h3><span class="eyebrow">Policy library · Azure Blob</span></div>
+      <div class="tools">
+        <input type="file" id="docFile" class="file" accept=".pdf,.docx,.txt,.md">
+        <button class="btn gold sm" onclick="uploadDoc()">Upload to Blob</button>
+        <button class="btn sm" onclick="admin('POST','/ai/ingest',{},'Ingestion finished')">Run ingestion</button>
+        <button class="btn ghost sm" onclick="admin('GET','/documents')">Documents</button>
+        <button class="btn ghost sm" onclick="admin('GET','/ai/index/stats')">Vector stats</button>
+        <button class="btn ghost sm" onclick="admin('GET','/ai/audit?limit=10')">Audit log</button>
+        <button class="btn ghost sm" onclick="admin('GET','/ai/usage')">Token usage</button>
+        <button class="btn ghost sm" onclick="admin('GET','/ai/escalations')">Escalations</button>
+      </div>
+    </section>
+    <div class="grid">
+      <div class="stack">
+        <section class="card" id="moneyCard">
+          <div class="head">
+            <h3>Your accounts</h3>
+            <div style="display:flex;gap:8px;align-items:center">
+              <select id="newType" class="btn ghost sm" style="padding:7px 10px"><option>SAVINGS</option><option>CURRENT</option></select>
+              <button class="btn sm" onclick="openAccount()">Open account</button>
+            </div>
+          </div>
+          <div id="accounts" class="accounts"></div>
+        </section>
+
+        <section class="card" id="moveCard">
+          <div class="head"><h3>Move money</h3><span class="eyebrow" id="fromLabel"></span></div>
+          <div class="seg">
+            <button id="mDeposit" class="on" onclick="setMove('deposit')">Deposit</button>
+            <button id="mWithdraw" onclick="setMove('withdraw')">Withdraw</button>
+            <button id="mTransfer" onclick="setMove('transfer')">Transfer</button>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="amount">Amount (INR)</label><input id="amount" inputmode="decimal" placeholder="0.00"></div>
+            <div class="field hidden" id="toField"><label for="toAcct">To account ID</label><input id="toAcct" inputmode="numeric" placeholder="e.g. 12"></div>
+          </div>
+          <button class="btn" id="moveBtn" onclick="move()">Deposit</button>
+        </section>
+
+        <section class="card" id="statementCard">
+          <div class="head"><h3>Statement</h3><span class="eyebrow">newest first</span></div>
+          <div id="statement"><div class="empty">Choose an account to see its statement.</div></div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="card">
+          <div class="head"><h3>Assistant</h3><span class="eyebrow">grounded in bank policy</span></div>
+          <div class="chat" id="chat">
+            <div class="msg bot">Hello. I can answer questions about Harbourline’s products, fees and policies, and explain your recent transactions. I can’t move money or give financial advice.</div>
+          </div>
+          <div class="ask">
+            <textarea id="question" placeholder="Ask about fees, accounts, loans, cards…" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();ask();}"></textarea>
+            <button class="btn" onclick="ask()">Ask</button>
+          </div>
+          <div class="suggest">
+            <button onclick="ask('What is the minimum balance for a savings account in a metro branch?')">Minimum balance</button>
+            <button onclick="ask('How long do I have to dispute a card transaction?')">Card disputes</button>
+            <button onclick="explain()">Explain my last 3 transactions</button>
+            <button onclick="ask('I want to speak to a human')">Talk to a person</button>
+          </div>
+          <div class="disclaimer">AI-generated answers from the bank’s published documents. Not financial advice.</div>
+        </section>
+
+        <section class="card">
+          <div class="head"><h3>Notifications</h3><button class="btn ghost sm" onclick="loadNotes()">Refresh</button></div>
+          <ul class="notes" id="notes"><li class="empty" style="display:block">Nothing yet.</li></ul>
+        </section>
+      </div>
+    </div>
+
+
+
+    <details class="inspect" id="inspector">
+      <summary>Request inspector <span id="cid"></span></summary>
+      <pre id="out">No requests yet.</pre>
+    </details>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
 <script>
 let token = sessionStorage.getItem('token') || '';
-const v = id => document.getElementById(id).value;
+let me = JSON.parse(sessionStorage.getItem('me') || 'null');
+let mode = 'login', moveKind = 'deposit', accounts = [], selected = null;
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function show(res, body) {
-  document.getElementById('cid').textContent = `HTTP ${res.status} · correlation ${res.headers.get('X-Correlation-ID') || ''}`;
-  document.getElementById('out').textContent = typeof body === 'string' ? body : JSON.stringify(body, null, 2);
-}
+const money = n => Number(n || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const when = d => new Date(d).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+
 async function call(method, path, body, raw) {
   const opts = { method, headers: {} };
   if (token) opts.headers.Authorization = 'Bearer ' + token;
-  if (raw) opts.body = raw; else if (body !== undefined && method !== 'GET') { opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
+  if (raw) opts.body = raw;
+  else if (body !== undefined && method !== 'GET') { opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
   const res = await fetch(path, opts);
   const text = await res.text(); let data; try { data = JSON.parse(text); } catch { data = text; }
-  show(res, data); return data;
+  $('cid').textContent = `· HTTP ${res.status} · correlation ${res.headers.get('X-Correlation-ID') || ''}`;
+  $('out').textContent = typeof data === 'string' ? data : JSON.stringify(data, null, 2);
+  if (res.status === 401 && token && !path.startsWith('/auth/')) { logout(); toast('Your session ended. Please sign in again.', true); }
+  return { ok: res.ok, status: res.status, data };
 }
-async function register() { await call('POST', '/auth/register', { email: v('email'), password: v('password') }); }
-async function login() {
-  const d = await call('POST', '/auth/login', { email: v('email'), password: v('password') });
-  if (d.access_token) { token = d.access_token; sessionStorage.setItem('token', token); document.getElementById('who').textContent = `${v('email')} (${d.role})`; }
+function errText(d) {
+  if (!d || !d.error) return 'Something went wrong. Please try again.';
+  const det = (d.error.details || []).map(x => x.message).filter(Boolean);
+  return d.error.message + (det.length ? ': ' + det.join('; ') : '');
 }
-function render(d) {
-  const el = document.getElementById('answer');
-  if (!d || !d.status) { el.innerHTML = `<div class="answer">${esc((d && d.error && d.error.message) || 'Error')}</div>`; return; }
-  const src = (d.sources || []).map(s => `${esc(s.document)}, page ${esc(s.page)}`).join('; ');
-  const tools = (d.tool_calls || []).map(t => `${esc(t.tool)}(${esc(JSON.stringify(t.arguments))}) → ${esc(t.status)}`).join('<br>');
-  el.innerHTML = `<div class="answer"><span class="status ${esc(d.status)}">${esc(d.status)}</span><p>${esc(d.answer)}</p>` +
-    (src ? `<div class="muted">Sources: ${src}</div>` : '') + (tools ? `<div class="muted">Tool calls:<br>${tools}</div>` : '') +
-    (d.escalation ? `<div class="muted">Escalation ${esc(d.escalation.reference)}: ${esc(d.escalation.message)}</div>` : '') +
-    `<div class="muted">Tokens: ${esc(d.usage ? d.usage.total_tokens : 0)} · ${esc(d.disclaimer)}</div></div>`;
+function toast(msg, bad) {
+  const t = $('toast'); t.textContent = msg; t.className = 'toast' + (bad ? ' err' : '');
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.add('hidden'), 3200);
 }
-async function ask() { render(await call('POST', '/ai/chat', { question: v('q') })); }
-async function explain() { render(await call('POST', '/ai/explain-transactions', { account_id: +v('acc') })); }
-async function upload() {
-  const f = document.getElementById('file').files[0]; if (!f) return;
-  const fd = new FormData(); fd.append('file', f); await call('POST', '/documents', undefined, fd);
+
+/* ---------- auth ---------- */
+function setMode(m) {
+  mode = m; const reg = m === 'register';
+  $('tabLogin').classList.toggle('on', !reg); $('tabRegister').classList.toggle('on', reg);
+  ['nameField', 'confirmField', 'pwHint'].forEach(id => $(id).classList.toggle('hidden', !reg));
+  $('authTitle').textContent = reg ? 'Open your account' : 'Welcome back';
+  $('authSub').textContent = reg ? 'It takes less than a minute.' : 'Sign in to your accounts.';
+  $('authBtn').textContent = reg ? 'Create account' : 'Sign in';
+  $('password').autocomplete = reg ? 'new-password' : 'current-password';
+  authMsg('');
 }
+function authMsg(text, ok) {
+  const el = $('authMsg'); el.textContent = text;
+  el.className = 'alert ' + (ok ? 'ok' : 'err') + (text ? '' : ' hidden');
+}
+async function submitAuth(e) {
+  e.preventDefault();
+  const email = $('email').value.trim(), pw = $('password').value, name = $('fullName').value.trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return authMsg('Please enter a valid email address.'), false;
+  if (mode === 'register') {
+    if (name.length < 2) return authMsg('Please enter your full name.'), false;
+    if (pw.length < 8) return authMsg('Your password needs at least 8 characters.'), false;
+    if (pw !== $('confirm').value) return authMsg('The two passwords do not match.'), false;
+  } else if (!pw) return authMsg('Please enter your password.'), false;
+
+  const btn = $('authBtn'); btn.disabled = true;
+  try {
+    if (mode === 'register') {
+      const r = await call('POST', '/auth/register', { email, password: pw });
+      if (!r.ok) return authMsg(r.status === 409 ? 'An account with this email already exists. Please sign in.' : errText(r.data)), false;
+    }
+    const l = await call('POST', '/auth/login', { email, password: pw });
+    if (!l.ok) return authMsg(l.status === 401 ? 'That email and password do not match.' : errText(l.data)), false;
+    token = l.data.access_token;
+    me = { email, role: l.data.role, name: '' };
+    if (mode === 'register') {
+      const p = await call('POST', '/customers', { full_name: name });
+      if (p.ok) me.name = p.data.full_name;
+    }
+    sessionStorage.setItem('token', token); sessionStorage.setItem('me', JSON.stringify(me));
+    $('password').value = ''; $('confirm').value = '';
+    await enterApp();
+  } finally { btn.disabled = false; }
+  return false;
+}
+const CHAT_INTRO = document.getElementById('chat').innerHTML;
+function logout() {
+  token = ''; me = null; sessionStorage.clear(); accounts = []; selected = null;
+  $('chat').innerHTML = CHAT_INTRO; $('accounts').innerHTML = ''; $('notes').innerHTML = '';
+  $('statement').innerHTML = '<div class="empty">Choose an account to see its statement.</div>';
+  $('out').textContent = 'No requests yet.'; $('cid').textContent = ''; $('inspector').open = false;
+  $('toast').classList.add('hidden'); $('amount').value = ''; $('toAcct').value = ''; setMove('deposit');
+  $('appView').classList.add('hidden'); $('authView').classList.remove('hidden'); setMode('login');
+}
+
+/* ---------- dashboard ---------- */
+async function enterApp() {
+  $('authView').classList.add('hidden'); $('appView').classList.remove('hidden');
+  if (!me.name && me.role !== 'ADMIN') {
+    const p = await call('GET', '/customers/me'); if (p.ok) me.name = p.data.full_name;
+    sessionStorage.setItem('me', JSON.stringify(me));
+  }
+  const first = (me.name || me.email.split('@')[0]).split(' ')[0];
+  const h = new Date().getHours();
+  $('greeting').textContent = `${h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'}, ${first}`;
+  $('today').textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
+  $('whoName').textContent = me.name || first; $('whoEmail').textContent = me.email; $('whoRole').textContent = me.role;
+  const isAdmin = me.role === 'ADMIN';
+  $('appView').classList.toggle('admin-mode', isAdmin);
+  $('adminCard').classList.toggle('hidden', !isAdmin);
+  ['moneyCard', 'moveCard', 'statementCard'].forEach(id => $(id).classList.toggle('hidden', isAdmin));
+  $('greetSub').textContent = isAdmin ? 'The policy library, the assistant and its audit trail.' : 'Here is where your money stands.';
+  if (isAdmin) $('adminCard').scrollIntoView({ block: 'nearest' });
+  await Promise.all([isAdmin ? Promise.resolve() : loadAccounts(), loadNotes()]);
+}
+async function loadAccounts() {
+  const r = await call('GET', '/accounts');
+  accounts = r.ok ? (Array.isArray(r.data) ? r.data : r.data.accounts || []) : [];
+  if (!selected && accounts.length) selected = accounts[0].id;
+  renderAccounts();
+  if (selected) loadStatement();
+}
+function renderAccounts() {
+  const el = $('accounts');
+  if (!accounts.length) {
+    el.innerHTML = `<div class="empty">${me.role === 'ADMIN' ? 'Administrators do not hold accounts.' : 'No accounts yet. Open a savings or current account to begin.'}</div>`;
+    $('fromLabel').textContent = ''; return;
+  }
+  el.innerHTML = accounts.map((a, i) => `
+    <div class="acct ${i === 0 ? 'feature' : ''} ${a.id === selected ? 'sel' : ''}" onclick="pick(${Number(a.id)})">
+      <div class="type">${esc(a.account_type)} · ID ${esc(a.id)}</div>
+      <div class="bal">₹ ${esc(money(a.balance))}</div>
+      <div class="num">•••• ${esc(String(a.account_number).slice(-4))} &nbsp; ${esc(a.account_number)}</div>
+    </div>`).join('');
+  const s = accounts.find(a => a.id === selected);
+  $('fromLabel').textContent = s ? `from ${s.account_type.toLowerCase()} · ${String(s.account_number).slice(-4)}` : '';
+}
+function pick(id) { selected = id; renderAccounts(); loadStatement(); }
+async function openAccount() {
+  const r = await call('POST', '/accounts', { account_type: $('newType').value });
+  if (!r.ok) return toast(r.status === 409 ? 'Please complete your profile first.' : errText(r.data), true);
+  selected = r.data.id; toast(`${r.data.account_type.toLowerCase()} account ${r.data.account_number} opened`); loadAccounts();
+}
+function setMove(k) {
+  moveKind = k;
+  ['deposit', 'withdraw', 'transfer'].forEach(x => $('m' + x[0].toUpperCase() + x.slice(1)).classList.toggle('on', x === k));
+  $('toField').classList.toggle('hidden', k !== 'transfer');
+  $('moveBtn').textContent = k[0].toUpperCase() + k.slice(1);
+}
+async function move() {
+  if (!selected) return toast('Open or choose an account first.', true);
+  const amount = $('amount').value.trim();
+  if (!/^\d+(\.\d{1,2})?$/.test(amount) || Number(amount) <= 0) return toast('Enter an amount such as 2500 or 99.50.', true);
+  let r;
+  if (moveKind === 'transfer') {
+    const to = Number($('toAcct').value);
+    if (!to) return toast('Enter the account ID you are sending to.', true);
+    r = await call('POST', '/transactions/transfer', { from_account_id: selected, to_account_id: to, amount, requestId: crypto.randomUUID() });
+  } else {
+    r = await call('POST', `/transactions/${moveKind}`, { account_id: selected, amount, requestId: crypto.randomUUID() });
+  }
+  if (!r.ok) return toast(errText(r.data), true);
+  toast(`${moveKind[0].toUpperCase() + moveKind.slice(1)} of ₹ ${money(amount)} completed`);
+  $('amount').value = ''; await loadAccounts(); setTimeout(loadNotes, 800);
+}
+async function loadStatement() {
+  const r = await call('GET', `/accounts/${selected}/statement?limit=10`);
+  const el = $('statement');
+  if (!r.ok) { el.innerHTML = `<div class="empty">${esc(errText(r.data))}</div>`; return; }
+  const tx = r.data.transactions || [];
+  if (!tx.length) { el.innerHTML = '<div class="empty">No transactions yet.</div>'; return; }
+  el.innerHTML = `<table><tr><th>Date</th><th>Type</th><th class="r">Amount</th><th class="r">Balance</th></tr>` +
+    tx.map(t => `<tr><td>${esc(when(t.date))}</td><td>${esc(({DEPOSIT:'Deposit',WITHDRAWAL:'Withdrawal',TRANSFER_OUT:'Transfer out',TRANSFER_IN:'Transfer in'})[t.type] || t.type)}${t.counterparty_account_id ? ' · ID ' + esc(t.counterparty_account_id) : ''}</td>
+      <td class="amt ${t.direction === 'CREDIT' ? 'cr' : 'dr'}">${t.direction === 'CREDIT' ? '+' : '−'} ${esc(money(t.amount))}</td>
+      <td class="amt">${esc(money(t.running_balance))}</td></tr>`).join('') + '</table>';
+}
+async function loadNotes() {
+  const r = await call('GET', '/notifications');
+  const list = r.ok ? (Array.isArray(r.data) ? r.data : r.data.notifications || []) : [];
+  $('notes').innerHTML = list.length ? list.slice(0, 12).map(n => `
+    <li><span class="dot ${n.event_type === 'LOGIN' ? 'login' : ''}"></span>
+    <div>${esc(String(n.message).replace(/\s*at \d{4}-\d\d-\d\dT[\d:.]+(\+00:00|Z)?\.?/, '.'))}<small>${esc(when(n.created_at))}</small></div></li>`).join('')
+    : '<li class="empty" style="display:block">Nothing yet.</li>';
+}
+
+/* ---------- assistant ---------- */
+function bubble(html, cls) {
+  const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html;
+  $('chat').appendChild(d); $('chat').scrollTop = $('chat').scrollHeight; return d;
+}
+function renderAnswer(holder, r) {
+  const d = r.data || {};
+  if (!r.ok || !d.status) {
+    holder.className = 'msg bot bad';
+    holder.innerHTML = `<span class="badge bad">blocked</span><div>${esc(d.error ? d.error.message : 'Something went wrong.')}</div>` +
+      ((d.error && d.error.details && d.error.details.guardrails && d.error.details.guardrails.pii_masked || []).length
+        ? `<div class="meta">Personal details were masked before anything was stored.</div>` : '');
+    return;
+  }
+  const tone = ['answered'].includes(d.status) ? '' : ['refused', 'blocked'].includes(d.status) ? 'bad' : 'warn';
+  holder.className = 'msg bot ' + tone;
+  const label = { answered: 'answered', not_found: 'not in our documents', refused: 'declined', escalated: 'passed to a person' }[d.status] || d.status;
+  const src = (d.sources || []).map(s => `<span class="chip">${esc(s.document)} · p.${esc(s.page)}</span>`).join('');
+  const tools = (d.tool_calls || []).map(t => `<span class="chip tool">${esc(t.tool)} ✓</span>`).join('');
+  holder.innerHTML = `<span class="badge ${tone}">${esc(label)}</span><div>${esc(d.answer).replace(/\n/g, '<br>')}</div>` +
+    (src || tools ? `<div class="chips">${src}${tools}</div>` : '') +
+    (d.escalation ? `<div class="meta">Reference ${esc(d.escalation.reference)}: ${esc(d.escalation.message)}</div>` : '') +
+    `<div class="meta">${d.confidence != null ? 'Confidence ' + Math.round(d.confidence * 100) + '% · ' : ''}${esc(d.usage ? d.usage.total_tokens : 0)} tokens</div>`;
+}
+async function ask(text) {
+  const q = (text || $('question').value).trim(); if (!q) return;
+  $('question').value = '';
+  bubble(esc(q), 'me');
+  const holder = bubble('<span class="serif" style="font-size:18px">Looking through the bank’s documents…</span>', 'bot');
+  renderAnswer(holder, await call('POST', '/ai/chat', { question: q }));
+}
+async function explain() {
+  if (!selected) return toast('Open or choose an account first.', true);
+  bubble('Explain my last 3 transactions', 'me');
+  const holder = bubble('<span class="serif" style="font-size:18px">Reading your recent transactions…</span>', 'bot');
+  renderAnswer(holder, await call('POST', '/ai/explain-transactions', { account_id: selected }));
+}
+
+/* ---------- admin ---------- */
+async function admin(method, path, body, okMsg) {
+  const r = await call(method, path, body);
+  $('inspector').open = true;
+  toast(r.ok ? (okMsg || 'Done — see the request inspector') : errText(r.data), !r.ok);
+}
+async function uploadDoc() {
+  const f = $('docFile').files[0]; if (!f) return toast('Choose a PDF, DOCX or TXT file first.', true);
+  const fd = new FormData(); fd.append('file', f);
+  const r = await call('POST', '/documents', undefined, fd);
+  $('inspector').open = true;
+  toast(r.ok ? `${f.name} uploaded to Blob. Run ingestion to index it.` : errText(r.data), !r.ok);
+}
+
+/* ---------- start ---------- */
+if (token && me) enterApp(); else setMode('login');
 </script>
 </body>
 </html>
