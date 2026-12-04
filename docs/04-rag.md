@@ -87,8 +87,8 @@ Experiments E3, E4 and E6 ([05-experiments.md](05-experiments.md)) chose them:
 
 | Evidence | Where |
 |---|---|
-| Blob container with documents | `GET /documents` output in [`evidence/blob-container.md`](evidence/blob-container.md); portal screenshot: see README "Evidence to capture" |
+| Blob container with documents | [`evidence/blob-container.md`](evidence/blob-container.md): `GET /documents` output and a listing straight from Azure (`az storage blob list`) |
 | Ingestion logs | [`evidence/ingestion-log.txt`](evidence/ingestion-log.txt) (JSON log lines from ai-assistant-service) |
-| Vector DB collection and chunk count | [`evidence/vector-db-stats.json`](evidence/vector-db-stats.json); Qdrant dashboard at http://localhost:6333/dashboard |
+| Vector DB collection and chunk count | [`evidence/vector-db-stats.json`](evidence/vector-db-stats.json); [`evidence/screenshots/qdrant-collections.png`](evidence/screenshots/qdrant-collections.png), [`qdrant-bank-policies.png`](evidence/screenshots/qdrant-bank-policies.png) |
 | Re-ingestion without duplicates | smoke test check "re-ingestion does not duplicate chunks" ([`evidence/smoke-run.json`](evidence/smoke-run.json)) |
 | Ten+ test questions with cited answers, two "not found" | [`evidence/rag-test-results.md`](evidence/rag-test-results.md) |

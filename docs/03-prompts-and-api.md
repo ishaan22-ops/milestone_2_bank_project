@@ -108,7 +108,7 @@ full `tool_calls` trace (tool, arguments, status, latency) for the demo.
 
 The same tools and system prompt can be registered as an **Azure AI Foundry Agent** (Agent Service
 threads and runs, `requires_action` → `submit_tool_outputs`). Agent Service accepts only Entra ID tokens
-with the *Azure AI User* data-plane role. `AGENT_BACKEND=auto` therefore uses it when such credentials are
+with the *Foundry User* (formerly *Azure AI User*) data-plane role. `AGENT_BACKEND=auto` therefore uses it when such credentials are
 present (`AZURE_TENANT_ID/CLIENT_ID/CLIENT_SECRET`) and otherwise runs the identical loop through chat
 completions on the same Foundry deployment. The response field `agent_backend` shows which backend ran.
 

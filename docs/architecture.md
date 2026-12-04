@@ -175,7 +175,7 @@ It verifies with account-service that the account belongs to the caller, then ca
 with the caller's own JWT, so ownership is checked twice. A denied call returns `ACCESS_DENIED` to the
 model and is flagged in the audit log. The same agent definition can run in **Azure AI Foundry Agent
 Service** (persistent agent, threads and runs, `requires_action` → tool outputs) when the container has
-Entra ID credentials with the *Azure AI User* role. Otherwise it runs as a chat-completions tool loop
+Entra ID credentials with the *Foundry User* (formerly *Azure AI User*) role. Otherwise it runs as a chat-completions tool loop
 against the same Foundry model deployment (`AGENT_BACKEND=auto`).
 
 ## 6. Deployment view

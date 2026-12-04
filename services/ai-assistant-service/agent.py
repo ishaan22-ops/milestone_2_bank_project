@@ -12,7 +12,7 @@ returns ``ACCESS_DENIED`` to the model and is flagged in the audit log.
 
 Two interchangeable backends run the same tools and prompt:
   * ``foundry``    - Azure AI Foundry Agent Service (persistent agent + thread/run; needs Entra ID
-                      credentials with the "Azure AI User" role on the Foundry project)
+                      credentials with the "Foundry User" (formerly "Azure AI User") role on the Foundry project)
   * ``chat-tools`` - the same agent loop driven directly through the chat-completions tools API
                       on the Foundry model deployment (API-key auth)
 ``AGENT_BACKEND=auto`` uses Foundry Agent Service when it is reachable and falls back otherwise.

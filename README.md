@@ -79,11 +79,27 @@ Portal alternative: in **Azure AI Foundry** (ai.azure.com) create a project, the
 endpoints* deploy `gpt-5-nano` and `text-embedding-3-small`. In a **Storage account**, create the
 container `bank-policies`.
 
-**Optional, Foundry Agent Service backend for the transaction agent.** Agent Service accepts only Entra ID
-tokens. Create a service principal, give it the **Azure AI User** role on the Foundry resource, and set
-`AZURE_TENANT_ID`, `AZURE_CLIENT_ID` and `AZURE_CLIENT_SECRET` in `.env`. With `AGENT_BACKEND=auto`, the
-service uses Agent Service when it can authenticate. Otherwise it runs the same agent through chat
-completions with tool calling on the same deployment (the response field `agent_backend` tells you which).
+**Foundry Agent Service backend for the transaction agent.** Agent Service accepts only Entra ID tokens
+and needs the data-plane role **Foundry User** (formerly *Azure AI User*, role ID
+`53ca6127-db72-4b80-b1b0-d745d6d5456d`). Assigning a role needs **Owner** or **User Access Administrator**
+on the resource; *Contributor* is not enough.
+
+```bash
+az ad sp create-for-rbac --name bank-assistant-agent        # note appId, password, tenant -> .env
+az role assignment create --assignee <appId> --role 53ca6127-db72-4b80-b1b0-d745d6d5456d    --scope $(az cognitiveservices account show -n $FOUNDRY -g $RG --query id -o tsv)
+```
+
+Set `AZURE_TENANT_ID`, `AZURE_CLIENT_ID` and `AZURE_CLIENT_SECRET` in `.env` and run
+`docker compose up -d ai-assistant-service`. With `AGENT_BACKEND=auto`, the service uses Agent Service
+when the call succeeds and otherwise runs the same agent (same instructions, same two tools, same
+deployment) through chat-completions tool calling. The response field `agent_backend` (`foundry-agent`
+or `chat-tools`) and the audit log show which one answered.
+
+> **Current state of this deployment:** the service principal `bank-assistant-agent` exists and its
+> credentials are in the local `.env`. The role assignment is still pending, because the account used to
+> build the project has only Contributor. Azure currently answers `PermissionDenied: lacks the required
+> data action`, so `agent_backend` is `chat-tools`. Once an Owner runs the `az role assignment create` line
+> above (assignee `791463b7-96b0-4def-9962-772ee65e8c31`), Agent Service is used with no code change.
 
 ## 3. Configure
 
@@ -161,12 +177,17 @@ register, login and health. Errors are structured JSON:
 The ADMIN account is created at start-up from `BOOTSTRAP_ADMIN_EMAIL` / `BOOTSTRAP_ADMIN_PASSWORD`.
 Self-registration always creates a CUSTOMER.
 
-## 9. Evidence to capture for the submission
+## 9. Evidence for the submission
 
-The scripts above generate most evidence under `docs/evidence/`. Two items need a screenshot:
-1. **Azure portal → Storage account → Containers → `bank-policies`** showing the six documents
-   (authentication method *Access key*).
-2. **Qdrant dashboard → Collections → `bank_policies`** showing the point count.
+All evidence is in [`docs/evidence/`](docs/evidence/): smoke run, RAG test results, guardrail results,
+audit sample, usage and cost, ingestion log, vector DB stats, a blob listing taken straight from Azure,
+and Qdrant dashboard screenshots (`screenshots/`). Regenerate it with `python scripts/smoke_test.py
+--evidence docs/evidence/smoke-run.json`, `python eval/run_api_eval.py` and
+`python scripts/collect_evidence.py`.
+
+One item needs a signed-in browser and so cannot be scripted: a screenshot of **Azure portal → Storage
+account → Containers → `bank-policies`** (choose authentication method *Access key*). Save it as
+`docs/evidence/screenshots/azure-blob-container.png`.
 
 ## Troubleshooting
 
